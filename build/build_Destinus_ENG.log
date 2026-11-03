@@ -1,0 +1,2189 @@
+[INFO] Loaded C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\header.tex from C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\header.tex
+[INFO] Running filter pandoc-crossref
+[INFO] Completed filter pandoc-crossref in 15 ms
+[INFO] Running filter citeproc
+[INFO] Loaded C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\acta-astronautica.csl from C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\acta-astronautica.csl
+[INFO] Fetching http://www.zotero.org/styles/elsevier-with-titles...
+[INFO] Loaded refs_Destinus.bib from refs_Destinus.bib
+[INFO] Completed filter citeproc in 31 ms
+[INFO] Loaded img_Destinus/Rw_parameters.png from img_Destinus/Rw_parameters.png
+[INFO] Loaded img_Destinus/alumina_diameter.png from img_Destinus/alumina_diameter.png
+[INFO] Loaded img_Destinus/duct_size.png from img_Destinus/duct_size.png
+[INFO] Loaded img_Destinus/Reduction_sound_SST.png from img_Destinus/Reduction_sound_SST.png
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-777576647714b444\img_Destinus\Reduction_sound_SST.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-777576647714b444\img_Destinus\Rw_parameters.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-777576647714b444\img_Destinus\alumina_diameter.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-777576647714b444\img_Destinus\duct_size.png...
+[INFO] Not rendering RawBlock (Format "openxml") "<w:tcPr><w:vAlign w:val=\"center\"/></w:tcPr>"
+[INFO] [makePDF] Temp dir:
+  C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444
+[INFO] [makePDF] Command line:
+  lualatex "-halt-on-error" "-interaction" "nonstopmode" "-output-directory" "C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444" "C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.tex"
+[INFO] [makePDF] Relevant environment variables:
+  ("TEXINPUTS","C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444;")
+  ("TEXMFOUTPUT","C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444")
+  ("USERPROFILE","C:\\Users\\Masaya")
+[INFO] [makePDF] Source:
+  % Options for packages loaded elsewhere
+  \PassOptionsToPackage{unicode}{hyperref}
+  \PassOptionsToPackage{hyphens}{url}
+  \documentclass[
+  ]{ltjsarticle}
+  \usepackage{xcolor}
+  \usepackage{amsmath,amssymb}
+  \setcounter{secnumdepth}{5}
+  \usepackage{iftex}
+  \ifPDFTeX
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{textcomp} % provide euro and other symbols
+  \else % if luatex or xetex
+    \usepackage{unicode-math} % this also loads fontspec
+    \defaultfontfeatures{Scale=MatchLowercase}
+    \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+  \fi
+  \usepackage{lmodern}
+  \ifPDFTeX\else
+    % xetex/luatex font selection
+  \fi
+  % Use upquote if available, for straight quotes in verbatim environments
+  \IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+  \IfFileExists{microtype.sty}{% use microtype if available
+    \usepackage[]{microtype}
+    \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+  }{}
+  \makeatletter
+  \@ifundefined{KOMAClassName}{% if non-KOMA class
+    \IfFileExists{parskip.sty}{%
+      \usepackage{parskip}
+    }{% else
+      \setlength{\parindent}{0pt}
+      \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+  }{% if KOMA class
+    \KOMAoptions{parskip=half}}
+  \makeatother
+  \usepackage{longtable,booktabs,array}
+  \newcounter{none} % for unnumbered tables
+  \usepackage{calc} % for calculating minipage widths
+  % Correct order of tables after \paragraph or \subparagraph
+  \usepackage{etoolbox}
+  \makeatletter
+  \patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+  \makeatother
+  % Allow footnotes in longtable head/foot
+  \IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+  \makesavenoteenv{longtable}
+  \usepackage{graphicx}
+  \makeatletter
+  \newsavebox\pandoc@box
+  \newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+    \sbox\pandoc@box{#1}%
+    \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+    \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+    \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+    \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+    \else\usebox{\pandoc@box}%
+    \fi%
+  }
+  % Set default figure placement to htbp
+  \def\fps@figure{htbp}
+  \makeatother
+  % definitions for citeproc citations
+  \NewDocumentCommand\citeproctext{}{}
+  \NewDocumentCommand\citeproc{mm}{%
+    \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+  \makeatletter
+   % allow citations to break across lines
+   \let\@cite@ofmt\@firstofone
+   % avoid brackets around text for \cite:
+   \def\@biblabel#1{}
+   \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+  \makeatother
+  \newlength{\cslhangindent}
+  \setlength{\cslhangindent}{1.5em}
+  \newlength{\csllabelwidth}
+  \setlength{\csllabelwidth}{3em}
+  \newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+   {\begin{list}{}{%
+    \setlength{\itemindent}{0pt}
+    \setlength{\leftmargin}{0pt}
+    \setlength{\parsep}{0pt}
+    % turn on hanging indent if param 1 is 1
+    \ifodd #1
+     \setlength{\leftmargin}{\cslhangindent}
+     \setlength{\itemindent}{-1\cslhangindent}
+    \fi
+    % set entry spacing
+    \setlength{\itemsep}{#2\baselineskip}}}
+   {\end{list}}
+  \usepackage{calc}
+  \newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+  \newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+  \newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+  \newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+  \setlength{\emergencystretch}{3em} % prevent overfull lines
+  \providecommand{\tightlist}{%
+    \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+  \usepackage{luatexja}
+  \usepackage{luatexja-fontspec}
+  \setmainjfont{Meiryo}
+  \setmainfont{TeX Gyre Termes}
+  
+  \usepackage[version=3]{mhchem}
+  \usepackage{amsmath,amssymb}
+  \usepackage{caption}
+  \captionsetup{font=small,labelfont=bf}
+  \usepackage{graphicx}
+  
+  \usepackage[
+    top=10mm,
+    bottom=15mm,
+    left=20mm,
+    right=20mm
+  ]{geometry}
+  \usepackage{bookmark}
+  \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+  \urlstyle{same}
+  \hypersetup{
+    pdftitle={Destinus Project: Test Facility for Solid Motor},
+    hidelinks,
+    pdfcreator={LaTeX via pandoc}}
+  
+  \title{Destinus Project: Test Facility for Solid Motor}
+  \author{Masaya MUROHARA}
+  \date{Updated date: 2026-10-30}
+  
+  \begin{document}
+  \maketitle
+  
+  {
+  \setcounter{tocdepth}{3}
+  \tableofcontents
+  }
+  \section{Project Overview}\label{project-overview}
+  
+  The primary objective of this project is to assess the environmental
+  compliance and operational safety of a ground static-firing test
+  facility for Destinus’s solid rocket motors. The proposed methods
+  include a literature review, zero-dimensional model analysis, and 2D/3D
+  CFD simulations. Specific topics to be investigated include:
+  
+  \begin{enumerate}
+  \def\labelenumi{\arabic{enumi}.}
+  \tightlist
+  \item
+    Minimization of pollutant emissions through water injection
+  \item
+    Effects of the scrubber on thrust measurements
+  \item
+    Temporal variation of pressure inside the bunker
+  \item
+    Thermal loads imposed by the plume on bunker structures
+  \end{enumerate}
+  
+  Other activities include preliminary scrubber system design, scaling
+  laws, and proposals for additional mitigation measures.
+  
+  \subsection{References}\label{references}
+  
+  Both experimental/empirical correlations and CFD simulations are
+  important in this project. For the former, {[}1{]} is the principal
+  reference. This report considers three scales: small (22 kN), medium
+  (220 kN), and large (2000 kN). Destinus’s target thrust range is 5–120
+  kN, which is adequately covered by this reference. The findings may also
+  be applicable to future scale-up. In addition, an actual 10-second
+  firing test was conducted using the small-scale system.
+  
+  The following paper on acoustics is of interest, but I have not been
+  able to obtain it: * \url{https://arc.aiaa.org/doi/10.2514/1.43421}
+  
+  \section{Pollutants in the Plume and Their
+  Removal}\label{pollutants-in-the-plume-and-their-removal}
+  
+  Although this depends on the solid rocket motor (SRM) formulation, Al2O3
+  and HCl generally account for most of the pollutants in the plume. Of
+  these, HCl removal is particularly important, while Al2O3 can be removed
+  as a secondary effect.
+  
+  \subsection{HCl Removal}\label{hcl-removal}
+  
+  HCl is highly soluble in water and can therefore be absorbed using pure
+  water. However, simple absorption may allow HCl to be released again
+  during evaporation, so injection of an alkaline aqueous solution is
+  considered effective. In this project, CFD calculations will be
+  performed using pure water, while the use of an alkaline aqueous
+  solution will be considered as an additional mitigation measure. For HCl
+  absorption, liquid water must be present in the plume; in other words,
+  the plume temperature must be reduced to 100°C or below. Therefore, a
+  multistage injector arrangement is reasonable, with the first stage used
+  for plume cooling and the second and subsequent stages used for HCl
+  absorption. In this arrangement, the first stage is regarded as the
+  quenching section and the subsequent stages as the scrubbing section.
+  Defining the water injection ratio as
+  \(R_{\mathrm{w},i} = \dot{m}_{\mathrm{w}, i} / \dot{m}_{\mathrm{e}}\),
+  where \(\dot{m}_{\mathrm{e}}\) is the mass flow rate at the rocket
+  nozzle exit and \(\dot{m}_{\mathrm{w}, i}\) is the water injection rate
+  at stage \(i\), Fig.~\ref{fig:Rw_parameters} shows that the plume
+  temperature falls below 100°C for \(R_{\mathrm{w},1} > 5.6\), indicating
+  sufficient cooling. {[}1{]} Therefore, the first-stage water injection
+  ratio is set to \(R_{\mathrm{w},1} = 5.6\).
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Ejected water ratio vs.~plume density, temperature, and velocity}]{C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/img_Destinus/Rw_parameters.png}}
+  \caption{Ejected water ratio vs.~plume density, temperature, and
+  velocity}\label{fig:Rw_parameters}
+  \end{figure}
+  
+  For the scrubbing section, \(R_{\mathrm{w},>2} = 8.8\) is specified
+  under the assumption that 99.6\% of the HCl entering the section is
+  removed.
+  
+  Next, consider the absorption of HCl into water droplets. The absorption
+  of gaseous HCl into liquid droplets can be described by a film model.
+  Denoting the molar flux of HCl by \(N\), the overall mass transfer
+  coefficient by \(k_{\mathrm{g}}\), the partial pressure of HCl in the
+  plume by \(p_{\mathrm{g}}\), and the equilibrium partial pressure of HCl
+  by \(p_{\mathrm{e}}\), we obtain
+  
+  \[
+  N = k_{\mathrm{g}} \left( p_{\mathrm{g}} - p_{\mathrm{e}}\right)
+  \]\{\#fig:molar\_flux\}
+  
+  As noted above, because HCl is highly soluble in water, the liquid-side
+  mass transfer resistance can be neglected and the gas-side film
+  resistance can be treated as the overall resistance. Here, the mass
+  transfer described by the film model is provisionally referred to as
+  physical transfer. HCl absorbed into water through physical transfer
+  dissociates, reducing the concentration of molecular HCl in the liquid
+  phase. This allows droplets to absorb large amounts of HCl. However,
+  modeling dissociation in CFD would increase computational cost, so this
+  project considers physical transfer only. This provides a conservative
+  estimate.
+  
+  Consider a spherical particle in a gas flow, with gaseous species
+  dissolving into the particle. Under these conditions, the gas-to-droplet
+  mass transfer coefficient is expressed using the Sherwood number. For
+  the laminar regime (\(1 < Re < 500\)), the Frössling correlation is
+  used, whereas for the laminar and turbulent regimes
+  (\(1 < Re < 48000\)), the Geankoplis correlation is used. {[}1{]}
+  (published in 1978) used the Frössling correlation, possibly because the
+  Geankoplis correlation, reported in 1972, had not yet been extensively
+  validated. This project uses the Geankoplis correlation:
+  
+  \[
+  Sh = 2 + 0.552 Re^{0.53}Sc^{1/3}
+  \]\{eq:Geankoplis\_eq\}
+  
+  Here, \(Sh\), \(Re\), and \(Sc\) are the dimensionless Sherwood,
+  Reynolds, and Schmidt numbers, respectively, defined as
+  
+  \begin{equation}\protect\phantomsection\label{eq:Sh}{
+  Sh = \frac{k_{\mathrm{g}} d_{\mathrm{w}}}{D_{\mathrm{g}}}
+  }\end{equation}
+  
+  \[
+  Re = \frac{d_{\mathrm{w}} u_{\mathrm{G}} \rho_{\mathrm{G}}}{\mu_{\mathrm{G}}}
+  \]\{eq:Re\}
+  
+  \[
+  Sc = \frac{\mu_{\mathrm{G}}}{\rho_{\mathrm{G}} D_{\mathrm{g}}}
+  \]
+  
+  where \(k_{\mathrm{g}}\) is the gas-side mass transfer coefficient,
+  \(d_{\mathrm{w}}\) is the droplet diameter, and \(D_{\mathrm{g}}\) is
+  the gas-phase diffusion coefficient. The droplet diameter is given by
+  the Nakiyama-Tanasawa equation:
+  
+  \begin{equation}\protect\phantomsection\label{eq:nakiyama-tanasawa}{
+  d_{\mathrm{w}} \; \mathrm{[cm]} = \frac{1}{2u_{\mathrm{G}}} + 91.8 \left( \frac{Q_{\mathrm{L}}}{Q_{\mathrm{G}}} \right)^{1.5}
+  }\end{equation}
+  
+  Here, \(u\) is the velocity \(\mathrm{[m/s]}\), \(Q\) is the volumetric
+  flow rate \(\mathrm{[m^3/s]}\), and subscripts \(L\) and \(G\) denote
+  the bulk liquid and bulk gas, respectively. Among these parameters, the
+  diffusion coefficient \(D_{\mathrm{g}}\) of HCl in the plume is
+  problematic. Transport properties of such gas mixtures can be calculated
+  using the open-source software Cantera.
+  
+  Finally, the equilibrium partial pressure of HCl in water droplets must
+  be determined. Reliable values of the Henry’s law constant are still
+  lacking, and the available reference values are limited to T = 298.15 K
+  {[}2{]} {[}3{]}. In this project, the Henry’s law constant is taken as
+  \(H = 19 \; [\mathrm{mol/kg/bar}]\) and treated as constant.
+  Qualitatively, the Henry’s law constant decreases with increasing
+  temperature, so this assumption may overestimate the amount of HCl
+  absorbed.
+  
+  \subsection{Al2O3 Removal}\label{al2o3-removal}
+  
+  Al2O3 has a melting point of 2345 K and a boiling point of 3250 K. The
+  flame temperature at an SRM nozzle exit is generally around 2500 K, so
+  Al2O3 is present as a liquid at the nozzle exit and subsequently
+  solidifies as the plume cools. The size of Al2O3 particles in the plume
+  depends on their initial size and the flow field, but is generally
+  considered to be on the order of 10–100 um.
+  
+  In 1967, Radke et al.~provided an experimental/empirical expression for
+  the particle diameter downstream of the motor as a function of nozzle
+  diameter. {[}1{]}
+  
+  \begin{equation}\protect\phantomsection\label{eq:dp_plume}{
+  \begin{aligned}
+  d_{\mathrm{p}} &= A + BD_{\mathrm{t}} + CD_{\mathrm{t}}^2 + DD_{\mathrm{t}}^3 + ED_{\mathrm{t}}^4 + FD_{\mathrm{t}}^5  \\
+    A &= 1.439\\
+    B &= 6.2403 \times 10^{-1}\\
+    C &= -3.0535 \times 10^{-3}\\
+    D &= -4.278 \times 10^{-4}\\
+    E &= 8.6194 \times 10^{-6}\\
+    F &= -4.634 \times 10^{-8}\\
+  \end{aligned}
+  }\end{equation}
+  
+  Here, \(d_{\mathrm{p}}\) is the mass-mean particle diameter
+  \([\mathrm{\mu m}]\), and \(D_{\mathrm{t}}\) is the nozzle throat
+  diameter \([\mathrm{inch}]\). Particular care must be taken with these
+  units. The applicable range is \$0.24 ; {[}\mathrm{m}{]} \textless{}
+  D\_\{\mathrm{t}\}\textless2.26 ; {[}\mathrm{m}{]} \$. Their relationship
+  is shown in Fig.~\ref{fig:alumina_diameter}.
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Nozzle throat diameter vs.~Alumina mean mass diameter.}]{C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/img_Destinus/alumina_diameter.png}}
+  \caption{Nozzle throat diameter vs.~Alumina mean mass
+  diameter.}\label{fig:alumina_diameter}
+  \end{figure}
+  
+  Subsequent studies have reported a bimodal particle size distribution,
+  with one peak in the 1–20 um range and another in the submicron range.
+  Nevertheless, the general order of magnitude appears to be approximately
+  10–100 um. Al2O3 collection is mainly a secondary effect of HCl removal.
+  In other words, appropriate HCl removal appears to achieve simultaneous
+  removal of more than 99\% of Al2O3 on a mass basis. This is attributed
+  to alumina particles colliding with and being captured by water droplets
+  in the plume, as well as downstream filters installed for acid mist
+  removal.
+  
+  \section{System Design}\label{system-design}
+  
+  \subsection{Duct Cross-Sectional Area}\label{duct-cross-sectional-area}
+  
+  In the quenching section, it is important that sufficient water
+  evaporates to produce saturated vapor and that the plume velocity
+  decreases to approximately 100 m/s. This ensures sufficient cooling and
+  provides adequate residence time for HCl removal in the downstream
+  scrubbing section. For an SRM with a composite propellant, the duct
+  cross-sectional area \(A_{\mathrm{duct}}\) is given by
+  
+  \begin{equation}\protect\phantomsection\label{eq:duct_area}{
+  A_{\mathrm{duct}} = \frac{F [\mathrm{N}]}{40,000 [\mathrm{N/m^2}]}
+  }\end{equation}
+  
+  according to {[}1{]}. For the thrust range of 5–120 kN considered by
+  Destinus, the relationship is shown in Fig.~\ref{fig:duct_size}. Duct
+  dimensions are shown for both circular and square cross sections.
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={thrust vs.~duct\_size.}]{C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/img_Destinus/duct_size.png}}
+  \caption{thrust vs.~duct\_size.}\label{fig:duct_size}
+  \end{figure}
+  
+  \section{Noise Reduction by Water
+  Injection}\label{noise-reduction-by-water-injection}
+  
+  Noise from supersonic jets is mainly attributed to:
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    Acoustic fluctuations arising from mixing and shear between the jet
+    and the surrounding atmosphere
+  \item
+    Fluctuations associated with shock waves (shock cells) caused by
+    overexpansion or underexpansion
+  \item
+    Low-frequency noise associated with afterburning of unburned fuel in
+    the plume
+  \end{itemize}
+  
+  Naturally, this discussion is limited to plume-generated noise in free
+  space and does not account for acoustic reflection or attenuation inside
+  the bunker. When a rocket produces thrust \(F\) and ejects a plume at
+  nozzle exit velocity \(u_{\mathrm{e}}\), the total acoustic power
+  \(W_{\mathrm{a}}\) can be expressed in terms of the acoustic efficiency
+  \(\eta\) as
+  
+  \begin{equation}\protect\phantomsection\label{eq:acoustic_power}{
+  W_{\mathrm{a}} = \eta F u_{\mathrm{e}}
+  }\end{equation}
+  
+  Converting this to decibels gives
+  
+  \begin{equation}\protect\phantomsection\label{eq:acoustic_power_level}{
+  L_{\mathrm{w}} = 10 \log_{10}W_{\mathrm{a}} + 120, \; \mathrm{(re 10^{-12} watts)}
+  }\end{equation}
+  
+  The acoustic efficiency \(\eta\) is generally known to be approximately
+  0.005–0.01, with 0.005 apparently used most frequently. This scaling law
+  can be applied to both solid- and liquid-propellant rockets. Water
+  injection can attenuate acoustic power by rapidly cooling the plume,
+  shortening its supersonic region, and reducing shock cells, among other
+  effects. According to {[}4{]}, a reduction in acoustic power of
+  approximately 10 dB has been reported with a water injection ratio of
+  about \(R_{\mathrm{w}} = 2\). Denoting the acoustic power level by
+  \(L_{\mathrm{w}}\) and the acoustic powers before and after mitigation
+  by \(W_1\) and \(W_2\), respectively,
+  
+  \[
+  \Delta L_{\mathrm{w}} = 10 \log_{10}\left( \frac{W_1}{W_2} \right)
+  \]
+  
+  A reduction of 10 dB, i.e., \(\Delta L_{\mathrm{w}} = 10\), corresponds
+  to \(W_2 = 1/10 W_1\), meaning that the acoustic power is reduced by
+  90\%.
+  
+  Water can be injected at multiple locations, such as the quenching
+  section and above the deflector, to enhance noise suppression. However,
+  the detailed physics of acoustic suppression is not fully understood,
+  making quantitative evaluation of noise reduction through water
+  injection difficult {[}5{]}. Empirically, the maximum suppression effect
+  is reported to be approximately 20 dB {[}5{]}. In studies related to the
+  Space Shuttle, water injection at \(R_{\mathrm{w}} = 10\) achieved an
+  acoustic reduction of approximately
+  \(\Delta L_{\mathrm{w}} \approx 14\).
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Water injection ratio vs.~Reduction overall sound pressure level. It should be noted that the tested engines were 6.4\%-scale SSME+SRM.}]{C:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/img_Destinus/Reduction_sound_SST.png}}
+  \caption{Water injection ratio vs.~Reduction overall sound pressure
+  level. It should be noted that the tested engines were 6.4\%-scale
+  SSME+SRM.}\label{fig:acoustic_reduction_level}
+  \end{figure}
+  
+  \subsection{Water Injection Design}\label{water-injection-design}
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    An injection angle of approximately 45–60 degrees relative to the
+    plume axis is considered favorable. At 90 degrees, water penetrates
+    the plume more rapidly and cooling is enhanced, but low-frequency
+    noise also increases {[}6{]}.
+  \item
+    From the perspective of reducing shock cells, injection closer to the
+    nozzle exit is preferable. In this sense, water injection for noise
+    suppression can also serve as quenching injection. However, risks such
+    as thermal damage to injectors located too close to the nozzle have
+    not been considered.
+  \item
+    A water injection ratio of \(R_{\mathrm{w}} \sim 3-5\) is considered
+    appropriate. Increasing water flow generally improves noise reduction,
+    but the additional benefit becomes limited beyond a certain flow rate
+    {[}6{]}. This finding is somewhat inconsistent with
+    Fig.~\ref{fig:acoustic_reduction_level}, which shows continued noise
+    reduction up to approximately \(R_{\mathrm{w}} \approx 10\). Several
+    factors, including cost, ground facility configuration, and scale, may
+    explain this difference (for example, a small rocket with a lower
+    initial acoustic power level may require less effort to reduce noise).
+    In this project, the quenching section is already planned to operate
+    at \(R_{\mathrm{w}} = 5.6\), which falls within a reasonable range.
+  \item
+    Finer atomization of the injected water improves the suppression
+    effect. Increasing injection pressure is one way to enhance
+    atomization, but parasitic noise is reportedly generated at pressures
+    above approximately 10 bar. A pressure range of approximately 2–10 bar
+    is considered preferable, and 8 bar was used in the cited example.
+  \item
+    Orifice design: A flat-fan nozzle is adopted, with a V-shaped cut at
+    the outlet producing an elliptical opening. The spray angle is
+    selected such that the water coverage spans approximately 75\% of the
+    nozzle exit diameter. In addition, rounding the injector flow passage
+    inlet (with a radius approximately 1.5 times the passage diameter) and
+    setting the passage length to approximately six times its diameter can
+    improve injection flow reproducibility and suppress cavitation.
+  \item
+    Manifold design: Maintaining a velocity of 1 m/s inside the manifold
+    can reduce pressure losses and allow uniform distribution of water
+    flow rate and pressure among the injectors.
+  \end{itemize}
+  
+  \section{CFD}\label{cfd}
+  
+  In this project, frozen flow is assumed. Under this assumption, chemical
+  reactions within the plume are neglected, and afterburning is therefore
+  ignored. Although water injection and the resulting plume cooling are
+  known to substantially suppress afterburning,
+  
+  \section{Additional Mitigation
+  Measures}\label{additional-mitigation-measures}
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    Installation of a centrifugal separator or demister
+  \item
+    Use of alkaline water for injection
+  \item
+    Additional water injection from above the deflector
+  \end{itemize}
+  
+  \section{Notes}\label{notes}
+  
+  Water injectors are mainly used for two purposes: (1) reducing the plume
+  temperature and thereby reducing thermal loads on the test facility, and
+  (2) capturing chemical substances. In particular, for the second
+  purpose, substances such as calcium may be added to the injected water.
+  
+  A configuration consisting of a horizontal plume discharge, followed by
+  a deflector and a vertical tower with water injection, appears suitable
+  for a scrubber. I recall seeing this configuration in historical NASA
+  documentation. On the other hand, recent test facilities also seem to
+  frequently employ water injection immediately into a horizontal plume.
+  Perhaps this is simply because such a system is easier to manufacture.
+  
+  Is it relatively unusual to comprehensively address pollutants such as
+  Al2O3 and HCl together?
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    For the NASA Glenn Research Center facility built in 1957, documents
+    are available on its construction history and functions, but
+    apparently not as technical design documents.
+  \item
+    In studies of LOX/LH2 systems, the main exhaust products are described
+    as H2O/CO2, so the subject is not generally discussed in terms of
+    pollutants. Instead, the main concern is thermal loading from
+    high-temperature plumes (LOX/LH2 plume temperature \textgreater{} 3000
+    K, versus approximately 2500 K for SRM plumes).
+  \item
+    The main pollutants are HCl and Al2O3. Cases of more than 99\% Al2O3
+    collection have been reported; further investigation is needed. HCl is
+    apparently treated by KOH injection. However, based on what I have
+    read, KOH may not actually be essential, and pure water might suffice.
+    Perhaps the captured liquid can simply be treated afterward. Or
+    perhaps not? For absorption alone, pure water may be adequate, but
+    using alkaline water seems important to prevent acid gas from being
+    released again even if the water evaporates.
+  \item
+    The paper \emph{NUMERICAL SIMULATION OF WATER COOLING OF THE PLUME OF
+    AN EXPERIMENTAL SOLID ROCKET MOTOR} looks promising, but I cannot
+    download it.
+  \item
+    Installing a demister appears to be a viable further mitigation
+    strategy.
+  \item
+    The main paper by Saccone et al.~considers a mass flow rate of
+    approximately 0.2–1 kg/s, whereas Destinus’s target range is 2–53
+    kg/s. This substantial difference in scale should be kept in mind.
+  \item
+    If the injection velocity itself, rather than the water mass flow
+    rate, is important, the water flow may need to be restricted
+    considerably relative to mdot\_SRM, which could be problematic. Could
+    a restricted flow passage be used?
+  \item
+  \end{itemize}
+  
+  \section{Questions for Destinus}\label{questions-for-destinus}
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    I found a reference suggesting that calcium is added to water to
+    prevent acid mist formation. Is the current plan to use this kind of
+    alkaline water, or pure water?
+  \end{itemize}
+  
+  \protect\phantomsection\label{refs}
+  \begin{CSLReferences}{0}{0}
+  \bibitem[\citeproctext]{ref-Barbarika1978-pn}
+  \CSLLeftMargin{{[}1{]} }%
+  \CSLRightInline{H.F. Barbarika, S. Calvert, {EPA}-600/7-78-057: Design
+  criteria for rocket exhaust scrubbers, U.S. Environmental Protection
+  Agency, 1978.}
+  
+  \bibitem[\citeproctext]{ref-Sander2023-ki}
+  \CSLLeftMargin{{[}2{]} }%
+  \CSLRightInline{R. Sander, Compilation of henry’s law constants (version
+  5.0.0) for water as solvent, Atmos. Chem. Phys. 23 (2023) 10901–12440.}
+  
+  \bibitem[\citeproctext]{ref-UnknownUnknown-aq}
+  \CSLLeftMargin{{[}3{]} }%
+  \CSLRightInline{Hydrogen chloride, (n.d.).}
+  
+  \bibitem[\citeproctext]{ref-Eldred1971-rk}
+  \CSLLeftMargin{{[}4{]} }%
+  \CSLRightInline{K.M. Eldred, Acoustic loads generated by the propulsion
+  system, National Aeronautics; Space Administration, 1971.}
+  
+  \bibitem[\citeproctext]{ref-Keegan2001-pu}
+  \CSLLeftMargin{{[}5{]} }%
+  \CSLRightInline{W.B. Keegan, Dynamic environmental criteria, National
+  Aeronautics; Space Administration, 2001.}
+  
+  \bibitem[\citeproctext]{ref-Zolla2022-ol}
+  \CSLLeftMargin{{[}6{]} }%
+  \CSLRightInline{P.M. Zolla, M. Fiore, P.E. Lapenna, D. Bianchi, F.
+  Nasuti, A design strategy for water-based noise suppression systems in
+  liquid rocket engines firing tests, CEAS Space J. 15 (2022) 597–611.}
+  
+  \end{CSLReferences}
+  
+  \end{document}
+[INFO] [makePDF] LaTeX run number 1
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  No file input.aux.
+  (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 130.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  No file input.toc.
+  
+  LaTeX Warning: Reference `fig:Rw_parameters' on page 1 undefined on input line 
+  200.
+  
+  [1{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2<c:/Users/M
+  asaya/AppData/Local/Temp/media-777576647714b444/img_Destinus/Rw_parameters.png>
+  ]
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  
+  ! LaTeX Error: \mathrm allowed only in math mode.
+  
+  See the LaTeX manual or LaTeX Companion for explanation.
+  Type  H <return>  for immediate help.
+   ...                                              
+                                                    
+  l.320 ...e applicable range is \$0.24 ; {[}\mathrm
+                                                    {m}{]} \textless{}
+   75791 words of node memory still in use:
+     221 hlist, 20 vlist, 19 rule, 141 disc, 16 local_par, 1 dir, 78 math, 519 gl
+  ue, 164 kern, 56 penalty, 16 margin_kern, 1909 glyph, 23940 attribute, 65 glue_
+  spec, 2234 attribute_list, 1 temp, 1 if_stack, 5 write, 96 user_defined, 7 pdf_
+  dest nodes
+     avail lists: 1:19,2:16369,3:273,4:237,5:494,6:40,7:6933,8:46,9:103,10:15,11:
+  611
+  !  ==> Fatal error occurred, no output PDF file produced!
+  Transcript written on input.log.
+[INFO] [makePDF] Rerun needed
+  TOC is present
+[INFO] [makePDF] LaTeX run number 2
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.aux)
+  (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 130.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.toc) [1{c:/tex
+  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2<c:/Users/Masaya/App
+  Data/Local/Temp/media-777576647714b444/img_Destinus/Rw_parameters.png>]
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  
+  ! LaTeX Error: \mathrm allowed only in math mode.
+  
+  See the LaTeX manual or LaTeX Companion for explanation.
+  Type  H <return>  for immediate help.
+   ...                                              
+                                                    
+  l.320 ...e applicable range is \$0.24 ; {[}\mathrm
+                                                    {m}{]} \textless{}
+   75791 words of node memory still in use:
+     221 hlist, 20 vlist, 19 rule, 141 disc, 16 local_par, 1 dir, 78 math, 519 gl
+  ue, 164 kern, 56 penalty, 16 margin_kern, 1909 glyph, 23940 attribute, 65 glue_
+  spec, 2234 attribute_list, 1 temp, 1 if_stack, 5 write, 96 user_defined, 7 pdf_
+  dest nodes
+     avail lists: 1:21,2:16390,3:274,4:236,5:494,6:41,7:6932,8:46,9:103,10:15,11:
+  611
+  !  ==> Fatal error occurred, no output PDF file produced!
+  Transcript written on input.log.
+[INFO] [makePDF] Rerun needed
+  TOC is present
+[INFO] [makePDF] LaTeX run number 3
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.aux)
+  (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 130.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.toc) [1{c:/tex
+  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2<c:/Users/Masaya/App
+  Data/Local/Temp/media-777576647714b444/img_Destinus/Rw_parameters.png>]
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  
+  ! LaTeX Error: \mathrm allowed only in math mode.
+  
+  See the LaTeX manual or LaTeX Companion for explanation.
+  Type  H <return>  for immediate help.
+   ...                                              
+                                                    
+  l.320 ...e applicable range is \$0.24 ; {[}\mathrm
+                                                    {m}{]} \textless{}
+   75791 words of node memory still in use:
+     221 hlist, 20 vlist, 19 rule, 141 disc, 16 local_par, 1 dir, 78 math, 519 gl
+  ue, 164 kern, 56 penalty, 16 margin_kern, 1909 glyph, 23940 attribute, 65 glue_
+  spec, 2234 attribute_list, 1 temp, 1 if_stack, 5 write, 96 user_defined, 7 pdf_
+  dest nodes
+     avail lists: 1:21,2:16390,3:274,4:236,5:494,6:41,7:6932,8:46,9:103,10:15,11:
+  611
+  !  ==> Fatal error occurred, no output PDF file produced!
+  Transcript written on input.log.
+[INFO] [makePDF] Rerun needed
+  TOC is present
+[INFO] [makePDF] LaTeX run number 4
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.aux)
+  (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 130.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  (c:/Users/Masaya/AppData/Local/Temp/media-777576647714b444/input.toc) [1{c:/tex
+  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2<c:/Users/Masaya/App
+  Data/Local/Temp/media-777576647714b444/img_Destinus/Rw_parameters.png>]
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
+  e=base;script=latn;language=dflt;"!
+  
+  ! LaTeX Error: \mathrm allowed only in math mode.
+  
+  See the LaTeX manual or LaTeX Companion for explanation.
+  Type  H <return>  for immediate help.
+   ...                                              
+                                                    
+  l.320 ...e applicable range is \$0.24 ; {[}\mathrm
+                                                    {m}{]} \textless{}
+   75791 words of node memory still in use:
+     221 hlist, 20 vlist, 19 rule, 141 disc, 16 local_par, 1 dir, 78 math, 519 gl
+  ue, 164 kern, 56 penalty, 16 margin_kern, 1909 glyph, 23940 attribute, 65 glue_
+  spec, 2234 attribute_list, 1 temp, 1 if_stack, 5 write, 96 user_defined, 7 pdf_
+  dest nodes
+     avail lists: 1:21,2:16390,3:274,4:236,5:494,6:41,7:6932,8:46,9:103,10:15,11:
+  611
+  !  ==> Fatal error occurred, no output PDF file produced!
+  Transcript written on input.log.
+Error producing PDF.
+! LaTeX Error: \mathrm allowed only in math mode.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.320 ...e applicable range is \$0.24 ; {[}\mathrm
+
