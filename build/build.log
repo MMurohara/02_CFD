@@ -1,46 +1,23 @@
 [INFO] Loaded C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\header.tex from C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\header.tex
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 282 column 4
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 283 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 284 column 3
-[INFO] Parsing unescaped '^' at ..\iBio_project.md line 286 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 286 column 10
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 282 column 4
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 283 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 284 column 3
-[INFO] Parsing unescaped '^' at ..\iBio_project.md line 286 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 286 column 10
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 282 column 4
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 283 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 284 column 3
-[INFO] Parsing unescaped '^' at ..\iBio_project.md line 286 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 286 column 10
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 282 column 4
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 283 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 284 column 3
-[INFO] Parsing unescaped '^' at ..\iBio_project.md line 286 column 3
-[INFO] Parsing unescaped '&' at ..\iBio_project.md line 286 column 10
-[WARNING] Note with key 'meshing_approach' defined at ..\iBio_project.md line 359 column 1 but not used.
 [INFO] Running filter pandoc-crossref
 [INFO] Completed filter pandoc-crossref in 0 ms
 [INFO] Running filter citeproc
 [INFO] Loaded acta-astronautica.csl from acta-astronautica.csl
 [INFO] Fetching http://www.zotero.org/styles/elsevier-with-titles...
 [INFO] Loaded refs.bib from ..\refs.bib
-[INFO] Completed filter citeproc in 62 ms
-[INFO] Loaded img/Water_pressure_impact.png from ..\img/Water_pressure_impact.png
-[INFO] Loaded img/bubble_detachment_mapping.png from ..\img/bubble_detachment_mapping.png
-[INFO] Loaded img/Interphase_forces_in_bubble_flow.png from ..\img/Interphase_forces_in_bubble_flow.png
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-50af94e00deb067a\img\Interphase_forces_in_bubble_flow.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-50af94e00deb067a\img\Water_pressure_impact.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-50af94e00deb067a\img\bubble_detachment_mapping.png...
+[INFO] Completed filter citeproc in 31 ms
+[INFO] Loaded img/POL_flow_schematics.png from ..\img/POL_flow_schematics.png
+[INFO] Loaded img/POL_sorption_curve.png from ..\img/POL_sorption_curve.png
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-572a39cc8b91e7e2\img\POL_flow_schematics.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-572a39cc8b91e7e2\img\POL_sorption_curve.png...
 [INFO] Not rendering RawBlock (Format "openxml") "<w:tcPr><w:vAlign w:val=\"center\"/></w:tcPr>"
 [INFO] [makePDF] Temp dir:
-  C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a
+  C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2
 [INFO] [makePDF] Command line:
-  lualatex "-halt-on-error" "-interaction" "nonstopmode" "-output-directory" "C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a" "C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/input.tex"
+  lualatex "-halt-on-error" "-interaction" "nonstopmode" "-output-directory" "C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2" "C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.tex"
 [INFO] [makePDF] Relevant environment variables:
-  ("TEXINPUTS","C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a;")
-  ("TEXMFOUTPUT","C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a")
+  ("TEXINPUTS","C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2;")
+  ("TEXMFOUTPUT","C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2")
   ("USERPROFILE","C:\\Users\\Masaya")
 [INFO] [makePDF] Source:
   % Options for packages loaded elsewhere
@@ -81,6 +58,44 @@
   }{% if KOMA class
     \KOMAoptions{parskip=half}}
   \makeatother
+  \usepackage{color}
+  \usepackage{fancyvrb}
+  \newcommand{\VerbBar}{|}
+  \newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+  \DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+  % Add ',fontsize=\small' for more characters per line
+  \newenvironment{Shaded}{}{}
+  \newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+  \newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+  \newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+  \newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+  \newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+  \newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+  \newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+  \newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+  \newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+  \newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+  \newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+  \newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+  \newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+  \newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+  \newcommand{\ExtensionTok}[1]{#1}
+  \newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+  \newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+  \newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+  \newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+  \newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+  \newcommand{\NormalTok}[1]{#1}
+  \newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+  \newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+  \newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+  \newcommand{\RegionMarkerTok}[1]{#1}
+  \newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+  \newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+  \newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+  \newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+  \newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+  \newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
   \usepackage{longtable,booktabs,array}
   \newcounter{none} % for unnumbered tables
   \usepackage{calc} % for calculating minipage widths
@@ -164,13 +179,13 @@
   \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
   \urlstyle{same}
   \hypersetup{
-    pdftitle={Important Formulas for CFD},
+    pdftitle={Polyblock AG社とのFormFlex HXに関する研究開発について},
     hidelinks,
     pdfcreator={LaTeX via pandoc}}
   
-  \title{Important Formulas for CFD}
+  \title{Polyblock AG社とのFormFlex HXに関する研究開発について}
   \author{Masaya MUROHARA}
-  \date{Updated date: 2026-10-22}
+  \date{Updated date: 2026-11-04}
   
   \begin{document}
   \maketitle
@@ -179,585 +194,1456 @@
   \setcounter{tocdepth}{3}
   \tableofcontents
   }
-  \section{混相流のシミュレーション}\label{ux6df7ux76f8ux6d41ux306eux30b7ux30dfux30e5ux30ecux30fcux30b7ux30e7ux30f3}
+  \section{緒言}\label{ux7dd2ux8a00}
   
-  混相流のシミュレーションにおけるモデル化にあたって，以下を整理する必要がある．
-  1. 流れは均質（homogeneous）か非均質（Inhomogeneous）か 2.
-  異相界面を正確に描写する必要があるか否か 3.
-  ドメインに対して必要な空間・時間解像度はどの程度か
+  \subsection{背景}\label{ux80ccux666f}
   
-  \subsection{オイラー法とラグランジュ法}\label{ux30aaux30a4ux30e9ux30fcux6cd5ux3068ux30e9ux30b0ux30e9ux30f3ux30b8ux30e5ux6cd5}
+  建物分野は世界のエネルギー消費のうち30\%を占める．ここで空調機の負荷を下げることはCO2排出量抑制に対して地球規模の効果が見込まれる．現代の空調システムとしては一般
+  に熱交換器とエンタルピー交換器とがある．熱交換機は熱，すなわち顕熱のみを交換する一方で，エンタルピー交換器は水蒸気も交換する．これにより水蒸気が持つ潜熱の交換（顕熱＋潜熱でエンタルピー）の交換も可能になる．Polyblock社はエンタルピー交換器用核膜としてVAPOBLOCを製造・販売している．VAPOBLOCは吸湿性塩を含むPVA,セルロース，PVDF/PES，または特殊ポリマーなどが用いられる．この材料により水蒸気分圧による水蒸気拡散を可能にし，かつウイルスや細菌などの汚染物質をろ過できる．そのため，特に清潔さが重要な病院などにおいて一定のシェアを持つ．しかしながら，本製品は熱効率65-75\%，湿度効率60-70\%程度であり，一般的な熱交換器の90\%程度の熱効率に対抗できない．この原因として膜の機械的弱さがある．膜厚は150-200μm程度であり，圧力差による変形が起こる．この変形は作動環境に依存し，かつ動的に変化するため各顧客に導入するにあたっての設計は簡単ではない．これまでは，同社で保有するデータや逐次的な試験によって経験的な設計が行われてきた．変形を抑制するために，支持構造が用いられる．この支持構造は高い製造負荷や圧力損失，また支持構造のために流体最適化が不可能などの原因となってしまう．上記のような課題から現在は熱交換器が主流となっている．
+  Polyblock社は本課題を克服したFormFlex HXを開発した．FormFlex
+  HXは支持構造なしで3D形状を維持できる形状安定性を有している（特許番号：USP/EP3094940B1）．そのため支持構造が不要であり，圧力差による変形を考慮しなくてよい．また，本材料はスケーラブルであり住宅用装置から大型商業システムまで幅広く対応可能である．
+  FormFlex
+  HXは変形が起きないために設計が簡略化される．特に動的変化が起きないことはCFDの導入ハードルを著しく下げ，顧客に対して柔軟なソリューションを提案できる．また，支持構造をなくすことで製造時のCO2排出量を25-30\%減少させ，加えて廃棄物も削減することが可能である．
+  設計が簡略化されるとはいえ，設計空間は依然として広い．水分子の交換効率は一般に膜面積が大きくなるほどに向上するが，同時に膜面積の増加により圧力損失が高まる．また，流れは多くの場合層流であるため，タービュレータ等を導入して熱伝達の向上を図る必要がある．したがってこれらのトレードオフ問題を解かなくてはならない．すなわち，入力変数を膜面積や膜形状などの幾何条件にとり，目的関数をシステム全体の体積や効率，圧力損失とするようなメタモデルの構築が必要となる．
   
-  オイラー法は一つ一つのセルへの物理量（質量，運動量，エネルギーなど）の流入出のバランスを解く．すなわちある空間的な一点を常に観察し続けることに等しい．一方のラグランジュ法は混相流の中でも粒子が存在する場合に検討されることが多い．すなわち，一つ一つの粒子に加わる力を考慮し，各粒子の運動方程式を解く．いずれにおいても，オイラー法では運動量保存を解くため，ラグランジュ法では運動方程式を解くために粒子にかかる様々な力を考慮する．この力のモデル化において様々な近似モデルが存在し，モデルによって適用可能な条件や精度が変わってくる．
-  
-  混相流において，一般に連続相と分散相とに分けて考える．ここで連続相は水や空気など，ドメインのうち大多数を占める背景場である．一方の分散相は連続相内に拡散する粒子を指す．連続相は一般にオイラー法で解かれるが，分散相についてはオイラー法かラグランジュ法かは興味のある現象によって選択される．分散相でもオイラー法を選択する場合オイラー・オイラー（EL）法，分散相ではラグランジュ法を採用する場合はオイラー・ラグランジュ（EL）法と呼ばれる．
-  EE法は各セル内での混合率（気泡や固体粒子では体積分率）を定義し，全ドメインで連続的な分布を解く．一つ一つの粒子の運動を詳細に解かない代わりにドメイン全体を追うことになるので，ドメイン全体で副相の濃度が高いときに有効である．ただ，このためにオイラー法では界面がにじむ（物理的な境界を超えて物理量が隣り合うセルに影響を及ぼす）ことがある．オイラー法で界面を正確に解きたい場合，VOF（Volume
-  of
-  Fluid）が用いられる．この時は当然ながら界面を正確に解像できるだけの刻み幅にする必要がある．
-  オイラー法の中でも均質モデルと不均質モデルにさらに分類される．均質モデルでは各セル内の混相流は完全に平衡状態にある．すなわち，セル内でそれぞれの相の速度や温度，運動量などは等しい．一方不均質モデルでは各セル内で相ごとに異なる物理量を持つことができる．
-  一方のEL法は各粒子の運動方程式を解く．すなわち，粒子は体積を持たない質点として計算されるので粒子サイズに対してのセルサイズの要求はない．しかしながら粒子への力は連続相の場に強く影響を受けるため，連続相の場を十分に計算できるセルサイズである必要がある．また，ラグランジュ法では個々の粒子を追いかける関係から高濃度粒子の計算には多大な計算資源を要する．一般的にはここの粒子同士は影響を及ぼさない程度の希薄な分散流に適用される．
-  ここで気泡塔のシミュレーションを考える．気泡塔では液中での個々の気泡の動きが重要であることは間違いない．この場合はEL法が適している．一方で，気泡同士が衝突・分裂を繰り返しどんどん大きくなるシチュエーションや，液体上面の大気と液体との界面の揺れなどの比較的大きな気液界面の運動に興味がある場合，個々の微小な気泡の運動を解きつつ大きな界面の動きを解くことになり，計算コストが無駄に大きくなってしまう．このようなとき，ハイブリッドモデルが採用されることがある．すなわち，気泡のインジェクションや合体前の小さな気泡に対してはDPMをによるラグランジュ法を用い，液体上面においてはVOF法により界面挙動を計算する．この場合，Fluent上ではVOFとDPMはそれぞれ独立分散相を定義できてしまう．そのため，VOFにもDPMにも分散相の流入を定義してしまうと二重にカウントされる可能性があることに注意が必要である．また，DPMとVOFの情報の受け渡しにはUser
-  Define Functionなどで適切な設定をする必要がある．
-  
-  \section{気泡塔のシミュレーション}\label{ux6c17ux6ce1ux5854ux306eux30b7ux30dfux30e5ux30ecux30fcux30b7ux30e7ux30f3}
-  
-  気泡塔のシミュレーションは年々重要性を増しているが，計算条件，乱流モデル，各力の係数など設定項目が多岐にわたり，モデルの妥当性検証や計算結果ー実験結果間の差異の原因究明が非常に難しい．
-  
-  以下，水中に空気を注入することを考える．
-  
-  \subsection{クーラン数}\label{ux30afux30fcux30e9ux30f3ux6570}
-  
-  気泡塔のシミュレーションは非定常流れにより各時刻での気泡の動きを扱うことになる．そのため，クーラン数は非常に重要である．クーラン数\(C\)は
-  
-  \begin{equation}\protect\phantomsection\label{eq:Courant_number}{
-  C = \frac{v \Delta t}{\Delta x}
-  }\end{equation}
-  
-  として表される．ここで，\(v\)は流速，\(\Delta t\)は時間刻み幅，\(\Delta x\)はセルの代表長である．クーラン数は数値計算においてある時間刻みにおいて流れが何セル分進むかを表す無次元数である．数値計算において，「情報が伝播する速さ（\(\Delta x / \Delta t\)）は実際の現象で物理量が伝播する速さ\(v\)よりも早くなければならない」，すなわち\(C < 1\)を満たす必要があるというクーラン条件（CFL条件）を表現する重要な値である．たとえば時間刻みを0.01s，要素幅を5mm，流速の代表値を0.5m/sとすればクーラン数は1となる．もうすこし空間刻みを大きくするか時間刻みを小さくして0.5程度にしておくといいかもしれない．
-  
-  \subsection{気泡の運動}\label{ux6c17ux6ce1ux306eux904bux52d5}
-  
-  気泡塔における気泡の運動は主に3つのフェーズに分けられる．すなわち 1.
-  気体の供給による気泡の成長 2. 気泡のインジェクタからの離脱 3. 気泡の上昇
-  である．
-  
-  気泡塔において，気液両相は非圧縮性と仮定される．気泡が常温常圧と仮定すれば，気泡は大気圧の他に水圧の影響を受ける．気泡塔の高さを\(h\)とすれば水圧と大気圧の比を\(\rho_{\mathrm{l}} h g / P_0\)である．この比を気泡塔高さを変数としてプロットすればFig.~\ref{fig:Water_pressure_impact}のようになる．したがって気泡塔高さが10
-  mを超えてくると水圧の影響が大気圧を上回り始め圧縮性を考慮する必要が出てくると思われる．しかし，実験室レベルの1m前後の気泡塔であれば水圧による圧縮効果は無視でき，非圧縮性と仮定して差し支えない．
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Water pressure/atmospheric pressure vs.~height of water.}]{C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/img/Water_pressure_impact.png}}
-  
-  \subsubsection{気泡の成長}\label{ux6c17ux6ce1ux306eux6210ux9577}
-  
-  ここではインジェクタとしてある一つのオリフィスを考える．オリフィス径は\(d_{\mathrm{o}}\)とする．
-  
-  \subsubsection{気泡の離脱}\label{ux6c17ux6ce1ux306eux96e2ux8131}
-  
-  \paragraph{離脱時の気泡体積}\label{ux96e2ux8131ux6642ux306eux6c17ux6ce1ux4f53ux7a4d}
-  
-  気泡の離脱は大きく3つのフェーズに分けられる．すなわちSingle
-  period，Double periodおよびTriple
-  periodである．大まかに言えば，空気供給の流量および流速が大きいほどに，離脱する気泡同士の影響が大きくなる．この空気供給量の影響はオリフィスRe数
-  \(Re_{\mathrm{o}} = v_{\mathrm{g}} d_{\mathrm{o}} / \nu_{\mathrm{g}}\)
-  で整理される．ここで\(v_{\mathrm{g}}\)はオリフィスにおける気体の速度であり，\(\nu_{\mathrm{g}}\)は気体の動粘性係数である．
-  オリフィスRe数が大きいほど，生成される気泡も大きくなる．これは以下で定義される無次元体積\(\bar{V}\)で整理される．ここで無次元体積は以下の通り，離脱時の気泡体積\(V_{\mathrm{b}}\)および基準体積\(V_{0}\)の比として定義される．
-  
-  \begin{equation}\protect\phantomsection\label{eq:dimensionless_volume}{
-  \begin{aligned}
-  \bar{V} &= \frac{V_{\mathrm{b}}}{V_0}\\
-  V_0 &= \frac{\pi d_{\mathrm{o}} \sigma}{(\rho_{\mathrm{l}} - \rho_{\mathrm{g}}) g}
-  \end{aligned}
-  }\end{equation}
-  
-  ここで気泡体積はSingle
-  periodでは球状を仮定できるが，他のperiodでは必ずしも球状とならないため，その体積の決定は容易ではない．一般に気泡塔内の気泡は非圧縮性気体として考えられるため，以下のように求められる．
-  
-  \begin{equation}\protect\phantomsection\label{eq:def_bubble_volume}{
-  V_{\mathrm{b}} = \int_0^{t_{\mathrm{d}}} q \; dt
-  }\end{equation}
-  
-  ここで\(q\)はオリフィスにおける体積流量である．また，基準体積は浮力
-  \(F_{\mathrm{buoyancy}} =V_{\mathrm{b}} (\rho_{\mathrm{l}} - \rho_{\mathrm{g}})\)
-  と表面張力
-  \(F_{\mathrm{surface \; tension}} = \pi d_{\mathrm{o}} \sigma\)
-  が釣り合う体積であり，エトベス数が1のときの体積ともいえる．
-  
-  オリフィスRe数および無次元体積のマップをFig.~\ref{fig:bubble_detachment_mapping}に示す{[}1{]}．
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Map of Orifice Re vs.~Dimensionless bubble volume.}]{C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/img/bubble_detachment_mapping.png}}
-  
-  図において，Single periodのうちSingle
-  bubblingでは各気泡が前の気泡の影響を受けずに形成するため気泡の離脱周期は一定に保たれる．式Eq.~\ref{eq:def_bubble_volume}より離脱周期が一定の場合は気泡体積も一定となる．一方，それ以外のピリオドにおいては気泡間の相互作用により連続する気泡の離脱周期に差が生じる．その結果，それぞれ複数本の理論線が現れる．
-  
-  Single
-  periodでは生成・離脱していく気泡同士はある一定の間隔の距離を保って上昇していき，それぞれが衝突することはない．Single
-  periodのうち，\(Re_{\mathrm{o}} < 200\) の範囲（Single
-  bubbling）では連続する気泡はそれぞれで独立しており，相互作用は無視できる．一方，Single
-  periodのうち\(200 < Re_{\mathrm{o}} < 480\)の範囲（Pairing）では，前の気泡の影響をわずかながら受ける．これにより，2つの気泡は多少の体積の差をもって離脱していくが，それらが衝突することはない．\(480 < Re_{\mathrm{o}}\)において連続する2つまたは3つの気泡の衝突により合体が起こる．これにより離脱周期の分岐が起こる．気泡塔においては基本的に小さな気泡を大量に生成し，表面積を大きくしたいことが多い．そのため，Single
-  periodに合わせることが良いように思われる．
-  
-  \paragraph{離脱時の気泡速度}\label{ux96e2ux8131ux6642ux306eux6c17ux6ce1ux901fux5ea6}
-  
-  気泡塔における気泡の速度は離脱時，加速時，定常時のそれぞれで考える必要がある\footnote{Ansys
-    Fluentの混相流シミュレーションにおいて，EulerianやDPMモデルにおいては気泡の初速度を入力する．しかしながら，Deenらの実験{[}2{]}を再現しようとする研究{[}3–6{]}などでは気泡の初速に関する記載が一切なく，代わりに空塔速度が記載されている．室原の理解としては空塔速度は体積流量を代表面積で規格化した値であり気泡の速度としては不適切だと思われる．これについてはさらなる調査が必要である．}．
-  
-  \subsubsection{気泡の上昇}\label{ux6c17ux6ce1ux306eux4e0aux6607}
-  
-  \paragraph{終端速度}\label{ux7d42ux7aefux901fux5ea6}
-  
-  \paragraph{上昇中の気泡に働く力}\label{ux4e0aux6607ux4e2dux306eux6c17ux6ce1ux306bux50cdux304fux529b}
-  
-  気泡が上昇する際に考慮すべき力をFig.~\ref{fig:interphase_forces_in_bubble_flow}に示す{[}7{]}．これらは抗力と非抗力に分類され，非抗力のうちVirtual
-  mass force, wall lubrication force, Lift force, Turbulant dispersion
-  forceなどがある．Lubricationとは聞きなれない単語だが，「潤滑」という意味である．
-  
-  \begin{figure}
-  \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Illustration of the interphase forces in bubbly flow.}]{C:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/img/Interphase_forces_in_bubble_flow.png}}
-  \caption{Illustration of the interphase forces in bubbly
-  flow.}\label{fig:interphase_forces_in_bubble_flow}
-  \end{figure}
-  
-  \subparagraph{抗力}\label{ux6297ux529b}
-  
-  抗力は言葉の通り，気泡が液中を運動する際に液体から受ける抵抗力であり，気泡と液体の速度差に比例する．一般に抗力は
-  
-  \begin{equation}\protect\phantomsection\label{eq:drag_force}{
-  F_{\mathrm{D}}=\frac{3}{4} \frac{C_{\mathrm{D}}}{d_{\mathrm{b}}} \rho_{\mathrm{l}} \alpha_{\mathrm{l}} \alpha_{\mathrm{g}} |v_{\mathrm{g}} - v_{\mathrm{l}}| (v_{\mathrm{g}} - v_{\mathrm{l}})
-  }\end{equation}
-  
-  と表される．ここで\(C_{\mathrm{D}}\)は抗力係数，\(d_{\mathrm{b}}\)は気泡直径，\(\rho\)は質量密度，\(\alpha\)は体積分率，\(v\)は速度であり，添え字\(\mathrm{l}\)と\(\mathrm{g}\)はそれぞれ液相と気相を表す．このうち，抗力係数の決定に様々なモデルが提案されている．抗力係数はRe数や気泡形状に強く依存することが知られており，これらを整理するために気泡レイノルズ数およびエトベス数（Etoves
-  number）が導入される．
-  気泡レイノルズ数はその名の通り，気泡に関するRe数であり
-  
-  \begin{equation}\protect\phantomsection\label{eq:bubble_Re}{
-  Re_{\mathrm{b}} = \frac{\rho_{\mathrm{l}} |v_{\mathrm{g}} - v_{\mathrm{l}}| d_{\mathrm{b}}}{\mu_{\mathrm{l}}}
-  }\end{equation}
-  
-  である．ここで\(\mu\)は粘性係数である．また，エトベス数は
-  
-  \begin{equation}\protect\phantomsection\label{eq:bubble_Eo}{
-  Eo = \frac{F_{\mathrm{bouyancy}}}{F_{\mathrm{surface \;tension}}} = \frac{\Delta \rho g d_{\mathrm{b}}^2 }{\sigma}
-  }\end{equation}
-  
-  である．ここで\(\sigma\)は液相の表面張力を表し，常温常圧の水では0.072
-  N/mが用いられることが多い．ここで浮力は気泡形状を変形させようとする力であり，表面張力は気泡形状を球状に保とうとする力であると解釈される．正確には，エトベス数は形状を変形させようとする力と形状を保持しようとする力の比であり，液中の気泡においてはそれらを代表する力が浮力と表面張力であるといえる．\(Eo \ll 1\)において球状，\(Eo \approx 1-40\)程度で楕円形，\(Eo \gg 40\)で変形しているとみなされる．例えばDeenらの実験においては気泡は4
-  mmであるため\(Eo = 2.17\)であることから球に近い楕円形であったと推定される．さて，抗力係数に話を戻す．種々のモデルのうち，気泡塔のCFDモデルにおいてはIshii-Zuberモデルが採用されることが多いようである【REFを入れる】．Ishii-ZuberモデルはFraceらのモデルを簡略化したものであり，\(Eo\)が小さく気泡が球状の場合，抗力係数は気泡Re数の関数として表される．一方，変形が始まると抗力係数は気泡Re数に独立した定数として表される．すなわち，Ishii-Zuberモデルにおける抗力係数は以下の条件式で決定される．
-  
-  \begin{equation}\protect\phantomsection\label{eq:Cd_Ishii_Zuber}{
-  C_{\mathrm{D}} = \mathrm{max} ( \mathrm{min} (C_{\mathrm{D, ellipse}}, \; C_{\mathrm{D, cap}}), \; C_{\mathrm{D,sphere}})
-  }\end{equation}
-  
-  \begin{equation}\protect\phantomsection\label{eq:Cd_sphere}{
-  C_{\mathrm{D, sphere}} = \mathrm{max} \left(
-    \frac{24}{Re_{\mathrm{b}}} \left( 1 + 0.15Re_{\mathrm{b}}^{0.687} \right), \;
-    0.44
-  \right)
-  }\end{equation}
-  
-  \begin{equation}\protect\phantomsection\label{eq:Cd_ellipse}{
-  C_{\mathrm{D,ellipse}} = \frac{2}{3} Eo^{1/2}
-  }\end{equation}
-  
-  \begin{equation}\protect\phantomsection\label{eq:Cd_cap}{
-  C_{\mathrm{D,cap}} = \frac{8}{3}
-  }\end{equation}
-  
-  ここで，\(C_{\mathrm{D, sphere}}\)はShiller-Naumannモデルに等しい．また，\(C_{\mathrm{D, ellipse}}\)は\(Re_{\mathrm{b} > 1000}\)
-  の範囲でしか適用できないことに注意が必要である．
-  
-  \subparagraph{仮想質量力}\label{ux4eeeux60f3ux8ceaux91cfux529b}
-  
-  非抗力のうち，仮想質量力は気泡が液中で加速されるときに重要となる．液相に対して加速する気泡は加速度に比例する慣性力を受けるが，これはあたかも仮想的な質量があるかのようにふるまうためである．この力は相間の加速度の差に比例するため，定常流れにおいては一般に無視される{[}7{]}．一方，絞り部を通る流れなど加速度が大きい流れでは重要な役割を果たす．また，Fluentにおいては非定常気泡塔のような気相密度が液相密度に対して十分に小さいとき，特に重要であると但し書きがある{[}8{]}．仮想質量力は以下の式で与えられる．
-  
-  \begin{equation}\protect\phantomsection\label{eq:virtual_mass_force}{
-  F_{\mathrm{VM}} = C_{\mathrm{VM}} \alpha_{\mathrm{b}} \rho_{\mathrm{l}} \left(
-  \frac{d v_{\mathrm{b}}}{dt} - \frac{d v_{\mathrm{l}}}{dt}
-  \right)
-  }\end{equation}
-  
-  ここで，\(C_{\mathrm{VM}}\)は仮想質量力係数であり，典型的に0.5が与えられる．ただし，この値はポテンシャル流れ中の固体球に対する理論解として得られたものである{[}9{]}ことに注意する．そのため，気泡塔における気泡への適用においてはエトベス数により気泡が球状であることを確認したうえで\(C_{\mathrm{VM}}=0.5\)とするのが安全であろう．気泡形状が楕円または歪んでいるときの仮想質量力係数についてはさらなる調査が必要である．
-  
-  \section{気泡から水への酸素の移動}\label{ux6c17ux6ce1ux304bux3089ux6c34ux3078ux306eux9178ux7d20ux306eux79fbux52d5}
-  
-  気泡塔における気泡の供給はそもそも母液に酸素を供給することにある．例えば下水処理槽では汚物分解に有機生物を利用するため，酸素濃度を一定に保つ必要がある．また，水族館や養殖場で魚の飼育をする際にも水中酸素濃度は非常に重要である．ここでは気泡から水への酸素の移動に関する物理をまとめる．
-  一般的に採用される移動モデルはtwo-thin-film
-  modelである．このモデルにおいて，気泡中の酸素は気境膜ー気液界面ー液境膜を通過して液体に溶解する．境膜とは気液界面近傍にある境界層と考えればよく，気体側では圧力境界，液体側では濃度境界として表現される．酸素の移動はそれぞれの場所での移動容量係数を考えるが，一般的には酸素のような難溶解性気体の場合，液境膜部における移動容量係数が支配的であるため，液側物質移動容量係数\(k_{\mathrm{L}}a \approx\)総括物質移動容量係数\({K_{\mathrm{L}}a}\)として扱う．ここで\(k_{\mathrm{L}}\)は液境膜酸素移動係数{[}m/s{]}であり，\(a\)は気液接触面積{[}m-1{]}である．均一流において，気泡系\(d\)が既知であれば
-  
-  \begin{equation}\protect\phantomsection\label{eq:gas_surface_area}{
-  a = \frac{6 \varepsilon_{\mathrm{G}}}{d}
-  }\end{equation}
-  
-  である．\(\varepsilon_{\mathrm{G}}\)はガスホールドアップ（気泡塔の気体体積分率，ボイド率と同義）である．今回のような，均一流れかつ循環液流がない場合，ガスホールドアップは気泡のスリップ速度\(u_{\mathrm{s}}\)とガス空塔速度\(u_{\mathrm{G}}\)から，
-  
-  \begin{equation}\protect\phantomsection\label{eq:slip_vel}{
-  u_{\mathrm{s}} = \frac{u_{\mathrm{G}}}{\varepsilon_{\mathrm{G}}}
-  }\end{equation}
-  
-  とも表される．これらの値を用いて気液界面を通じた質量移動率\(S_{\mathrm{O_2}}\)は
-  
-  \begin{equation}\protect\phantomsection\label{eq:m_dot}{
-  S_{\mathrm{O_2}} =K_{\mathrm{L}}a \rho_{\mathrm{L}} \left(
-    y_{\mathrm{L}}^{*} - y_{\mathrm{L}}
-   \right)
-  }\end{equation}
-  
-  である．ここで\(y_{\mathrm{L}}\)は液中での酸素の質量分率であり\(y_{\mathrm{L}}^{*}\)は液中での酸素の飽和質量分率である．これらに\(\rho_{\mathrm{L}}\)を乗することで質量濃度差を駆動力とした表現である．したがってここでの質量移動率\(S_{\mathrm{O_2}}\)の単位は\(\mathrm{[kg \; m^{-3} \; s^{-1}]}\)であることに注意する．ここで以下が仮定されている．
+  \subsection{プロジェクト目標}\label{ux30d7ux30edux30b8ux30a7ux30afux30c8ux76eeux6a19}
   
   \begin{itemize}
-  \item
-    気泡から気液界面を介した液体への酸素移動は液境物質移動容量係数が支配的である．
-  \item
-    液境膜で母液に溶解した酸素は十分に速い速度で母液中を拡散し，母液中の酸素濃度は十分に早く拡散する．
-  \item
-    液体上面の自由界面での酸素移動は無視されている．
-  \end{itemize}
-  
-  \(y_{\mathrm{L}}^{*}\)は主にHenryの式によって求められる．ただ，Henry式の表現は質量分率やモル分率などのいくつかの表現があり，手元にあるHenryの式は液相中の飽和モル分率\(x_{\mathrm{L}}^{*}\)による表現であった．すなわち，Henry定数\(H\)を用いて
-  
-  \begin{equation}\protect\phantomsection\label{eq:henry}{
-  x_{\mathrm{L}}^{*} = \frac{p_{\mathrm{O_2}}}{H}
-  }\end{equation}
-  
-  である．ここで \(p_{\mathrm{O_2}}\)
-  は気泡側の酸素分圧である．ヘンリー定数は物質の組み合わせ（例：水と酸素）と温度によって決まる物性値である．化学便覧等によってまとめられている{[}10{]}．酸素については以下の式で求められる．ヘンリー定数の単位によく注意し，適宜単位変換を行う必要があることに注意する．
-  
-  \begin{equation}\protect\phantomsection\label{eq:Henry_t}{
-  \begin{aligned}
-  \ln (H/H_0) &= A(1-T_0/T) + B\ln (T/T_0) + C(T/T_0 - 1)\\
-  H_0 &= 4420 \times 10^6 \; \mathrm{Pa}\\
-  T_0 &= 298.15 \; \mathrm{K}\\
-  A &= 29.339\\
-  B &= -24.453\\
-  C &= 0
-  \end{aligned}
-  }\end{equation}
-  
-  ただし，適用可能な温度範囲は\(273 \; \mathrm{K} < T < 349 \; \mathrm{K}\)である．温度25度においては\(T = 298.15 \mathrm{K}\)として\(H = 4.36 \times 10^4 \; \mathrm{atm / (mol \; fraction \; at \; liquid \; side)} \approx 4.42 \times 10^9 \; \mathrm{Pa / (mol \; fraction \; at \; liquid \; side)}\)である．25度の水で1気圧の場合，気泡中の酸素分圧は0.21気圧であるから，Eq.~\ref{eq:henry}とEq.~\ref{eq:Henry_t}から飽和酸素濃度はモル分率で\(4.8 \times 10 ^{-6}\)であり，質量分率で約\(8.53 \times 10^{-6}\)となることが分かる．Fluentでは通常質量分率によって表現されるため，この変換が重要である．
-  
-  さて，\(K_{\mathrm{L}}a\)は様々な影響を受ける．空塔速度や気泡径，気泡形状や蛇行の有無などにより影響を受け，一般的には実験的に求められるようである（近年，2010年代以降，徐々に数値計算的なアプローチから求めることも行われている．これについては後述する）．すなわち，Eq.~\ref{eq:dC_dt}を積分することで
-  
-  \begin{equation}\protect\phantomsection\label{eq:dC_dt_int}{
-  {K_{\mathrm{L}}a} = \frac{1}{t_2 - t_1}
-  \ln \left(
-    \frac{C_{\mathrm{L}}^{*} - C_{\mathrm{1}}}{C_{\mathrm{L}}^{*} - C_{\mathrm{2}}}
-  \right)
-  }\end{equation}
-  
-  を得る．時刻\(t_1\)と\(t_2\)における溶存酸素濃度を濃度計（例えばDO-31P，東亜DKK）で測定することで\(K_{\mathrm{L}}a\)を求めることができる．ここで\(C_{\mathrm{L}}^{*}\)は飽和酸素濃度，\(C_{\mathrm{L}}\)は酸素濃度である．飽和酸素濃度はHenry則で求められ，温度と圧力の関数である．また，\(C_{\mathrm{L}} = \rho y_{L}\)である．
-  
-  酸素供給能力は，酸素移動効率OTE(Oxygen Transfer
-  Efficiency)で評価される．OTEは以下の式で表される．
-  
-  \begin{equation}\protect\phantomsection\label{eq:OTE}{
-  OTE = \frac{K_{\mathrm{L}} a C_{\mathrm{L}}^* V}
-  {G_{\mathrm{s}} \rho_{\mathrm{G}} O_{\mathrm{w}}}
-  }\end{equation}
-  
-  ここで，\(V\)は液相体積，\(G_{\mathrm{s}}\)は供給空気の体積流量，\(\rho_{\mathrm{G}}\)は空気密度，\(O_{\mathrm{w}}\)は空気中の酸素含有重量\((=0.233 \; \mathrm{O_2-kg/ Air-kg} )\)である．
-  
-  \subsection{\texorpdfstring{物質移動係数\(k_{\mathrm{L}}\)のモデル}{物質移動係数k\_\{\textbackslash mathrm\{L\}\}のモデル}}\label{ux7269ux8ceaux79fbux52d5ux4fc2ux6570k_mathrmlux306eux30e2ux30c7ux30eb}
-  
-  最も重要な物理量は物質移動係数\(k_{\mathrm{L}}\)であり，様々なモデルが提案されている．しかしながら，2022年時点においてもどのモデルがよいか統一した見解はまだ醸成されていないようである．もっとも簡単なモデルとして単一気泡モデルがある．これは文字通り単一の気泡からの物質移動のモデルであり，供給空気流量が小さく気泡塔がSingle
-  bubbling領域で作動する場合に有用と思われる．このモデルではSh数を用いて\(k_{\mathrm{L}}\)を表す．すなわち
-  
-  \begin{equation}\protect\phantomsection\label{eq:kL_by_Sh}{
-  k_{\mathrm{L}} = \frac{Sh D_{\mathrm{AB}}}{d}
-  }\end{equation}
-  
-  である．ここで\(Sh\)はシャーウッド数，\(D_{\mathrm{AB}}\)は液相中の対象成分の拡散係数{[}m2/s{]}，\(d\)は代表長さであり，一般に気泡径が用いられる．\(D_{\mathrm{AB}}\)は温度依存性があるが，25度の純水では\(1.97 \times 10^{-9} \mathrm{m^2/s}\)である．Sh数の相関式が難しく，FluentではRanz-Marshall型相関式が用いられるようである．Ranz-Marshallの式は球状物体から流体への熱・物質移動のアナロジーとして求められる．
-  
-  \begin{equation}\protect\phantomsection\label{eq:Sh}{
-  Sh = 2.0 + 0.6 Re^{1/2} Sc ^{1/3}
-  }\end{equation}
-  
-  ここでRe数はスリップ速度を用いて
-  
-  \begin{equation}\protect\phantomsection\label{eq:Re}{
-  Re = \frac{\rho_{\mathrm{L}} |u_{\mathrm{G}} - u_{\mathrm{L}}| d}{\mu_{\mathrm{L}}}
-  }\end{equation}
-  
-  である．また，Sc数は液相の物性値から求めれ，
-  
-  \begin{equation}\protect\phantomsection\label{eq:Sc}{
-  Sc = \frac{\mu_{\mathrm{L}}}{\rho_{\mathrm{L}} D_{\mathrm{AB}}}
-  }\end{equation}
-  
-  である．Eq.~\ref{eq:Sh}における各係数や乗数はモデルによって多少前後する．ここでは最も簡単なRanz-Marshall型相関式を記載しているが，実際には多くのSh数モデルが提案されている．気泡と水槽のサイズ比や気泡形状，気泡プルームの特性（単一気泡かダブル気泡かなど），気泡表面の振動の有無などが重要な条件とみられる．
-  
-  Higbieの非定常浸透モデルでは\(k_{\mathrm{L}}\)は以下の式で表される．
-  
-  \begin{equation}\protect\phantomsection\label{eq:kL_higbie}{
-  k_{\mathrm{L}} = 2 \sqrt{
-    \frac{D_{\mathrm{AB}} u_{\mathrm{s}}}
-    {\pi d}
-  }
-  }\end{equation} このモデルでは\(20 < Re \le 500\)
-  程度の範囲で利用可能である．また，特に気泡径が小さい（3.6mm以下）場合によく合うことが知られている．
-  
-  \subsection{オーダー確認}\label{ux30aaux30fcux30c0ux30fcux78baux8a8d}
-  
-  数値計算の妥当性を
-  簡単に確認するため，ここでオーダー計算をする．まず気泡レイノルズ数は
-  
-  \$\$
-  
-  \begin{aligned}
-  Re &= \frac{\rho_{\mathrm{L}} |u_{\mathrm{G}} - u_{\mathrm{L}}| d}{\mu_{\mathrm{L}}}\\
-    &\approx \frac{1000 \times 0.1　\times 4 \times 10^{-3}}{8.9 \times 10^{-4}} \\
-    &\approx 449\\
-  
-  Re^{1/2} &\approx 21.2
-  \end{aligned}
-  
-  \$\$\{\#eq:Re\_order\}
-  
-  次にSc数は
-  
-  \begin{equation}\protect\phantomsection\label{eq:Sc_order}{
-  \begin{aligned}
-  Sc &= \frac{\mu_{\mathrm{L}}}{\rho_{\mathrm{L}} D_{\mathrm{AB}}}\\
-    &\approx \frac{8.9 \times 10^{-4}}{1000 \times 2 \times 10^{-9}}\\
-    &\approx 445\\
-  Sc^{1/3} &\approx 7.6
-  \end{aligned}
-  }\end{equation}
-  
-  したがってSh数は
-  
-  \begin{equation}\protect\phantomsection\label{eq:Sh_order}{
-  \begin{aligned}
-  Sh &= 2.0 + 0.6 Re^{1/2} Sc ^{1/3}\\
-    &\approx 2 + 0.6 \times 21.2 \times 7.6\\
-    &\approx 98.7
-  \end{aligned}
-  }\end{equation}
-  
-  となる．以上より液側境界物質移動係数 \(k_L\) は
-  
-  \begin{equation}\protect\phantomsection\label{eq:kL_order}{
-  \begin{aligned}
-  k_{\mathrm{L}} &= \frac{Sh D_{\mathrm{AB}}}{d}\\
-    &\approx \frac{98.7 \times 2 \times 10^{-9}}{4 \times 10^{-3}}\\
-    &\approx 4.9 \times 10^{-5}
-  \end{aligned}
-  }\end{equation}
-  
-  である．また，気液接触面積 \(a\) は
-  
-  \begin{equation}\protect\phantomsection\label{eq:gas_surface_area_order}{
-  \begin{aligned}
-  a &= \frac{6 \varepsilon_{\mathrm{G}}}{d}\\
-    &\approx \frac{6 \times 0.1}{4 \times 10^{-3}}\\
-    &\approx 150
-  \end{aligned}
-  }\end{equation}
-  
-  である．ここで水中の飽和酸素質量分率は \(O(-6)\) から \(O(-5)\)
-  のオーダーである．下側として \(O(-6)\)
-  とすれば質量移動率\(S_{\mathrm{O_2}}\)は
-  
-  \begin{equation}\protect\phantomsection\label{eq:m_dot_order}{
-  \begin{aligned}
-  S_{\mathrm{O_2}} &=K_{\mathrm{L}}a \rho_{\mathrm{L}} \left(
-    y_{\mathrm{L}}^{*} - y_{\mathrm{L}}
-   \right)\\
-    &\approx 4.9 \times 10^{-5} \times 150 \times 1000 \times 10^{-6}\\
-    &\approx 7.4 \times 10^{-6} 
-  \end{aligned}
-  }\end{equation}
-  
-  となる．ただし，ここで質量移動率は \(\mathrm{[kg \; m^{-3} \; s^{-1}]}\)
-  であるから，質量流量にするためにはセル体積を乗ずる必要がある．サンプル問題においては0.15x0.15x0.45
-  m3のドメインを29x29x80に分割しているので，1セルの体積は約
-  \(1.5 \times 10^{-7} \; \mathrm{m^3}\)
-  である．したがってセル当たりの質量流量は \(O(-12)\) から \(O(-11)\)
-  程度のオーダーとなる．ただ，ここで気泡スリップ速度やボイド率を0.1程度と仮定しているため，もちろん気泡が少ない場所ではより低いオーダーとなる．
-  
-  \subsection{他成分の影響}\label{ux4ed6ux6210ux5206ux306eux5f71ux97ff}
-  
-  今回簡単なモデルとして，気泡から水への酸素の溶解のみを考えている．当然ながらこの場合気泡内の成分が抜けるのみなので気泡径は小さくなるまたは密度が減少する．今回のDeenらの実験を参考にしたモデルでは，気泡径が4
-  mmと固定しているため気泡密度が減少することになる．一方で気泡に対しては大気圧＋静水圧がかかるためここで力のバランスが崩れてしまう．シミュレーションを回す中でこのアンバランスによる破綻はおきていないため，大きな問題にはならないかも知れないが，水槽高さが高く，気泡の水中滞留時間が長い場合は問題が起きる可能性がある．本質的には窒素やCO2などの他の成分の移動もモデルに含める必要があると思われる．
-  
-  \section{Ansys
-  Fluentの注意点}\label{ansys-fluentux306eux6ce8ux610fux70b9}
-  
-  \subsection{境界条件の設定}\label{ux5883ux754cux6761ux4ef6ux306eux8a2dux5b9a}
-  
-  入口境界（BC）と出口境界をそれぞれ設定する．入口境界ではできる限り既知の物理量を与える．速度境界が一般的であるものの，質量流量境界のほうが数値安定性が高いらしい．一方出口境界はできる限り計算に対して拘束条件を課さないことを念頭に決める．一般には静圧条件を与えることが多いようだが，気泡塔においては連続相と分散相のそれぞれで考える必要がある．また，水面の自由表面における挙動を考える必要も出てくる．そのため，出口BCは特に重要である．
-  
-  さて，出口境界を決めるにあたって，当然ながらドメインの設定が先に来る．一般にはOpenドメインとClosedドメインの二つのアプローチがある{[}\^{}meshing\_approach){]}．
-  1.
-  Openドメイン：ドメイン中に液相と気相のそれぞれを設定する．この場合，気相部での流れもあるため，気相部を十分に大きく取る必要がある．気相上部のドメイン出口で古典的な出口条件を課す（おそらく静圧条件と思われる）．この出口条件においては当然ながら液相が逆流してくることはあり得ないので，volume
-  fractionとして気相のみとする．このOpenドメインでは水面の自由境界も計算されることになるため，数値不安定性に課題がある．
-  2.
-  Closedドメイン：ドメイン中をすべて液相で満たす．出口は実験の初期水面高さに設定する．非圧縮性仮定のもとで，ここに分散相を供給することになるが，ドメイン内は液相で満たされているために分散相の入る場所がなく保存則が成立しない．そのため，保存則に対して特別な取り扱いが必要となるが，これは商用ソフトを使用する場合はソフトによって自動的に実行される．Closedドメインでは出口境界としてdegassingまたはgas-only
-  outletにより分散相のみをドメインから排出するのが一般的なよう．この場合液相に対しては液面がドメイン出口に固定され，free
-  slip
-  wallとして扱われる．自由表面を解く必要がなく，気相部もないためにセル数を少なくでき，計算効率を高めることができる．また，このドメインにおいては出口境界で逆流が発生することがある．この際，気相が逆流してくることは物理モデルとしてあり得ないので，その点注意して設定する．すなわち，volume
-  fractionを液相のみとする．
-  
-  いずれのドメインや境界条件においても設定上の注意点はそれぞれあるものの，気泡塔計算において十分に長い計算時間（1000秒以上！）をとり時間平均などの処理を行えば出口境界条件は計算結果に影響しないことがわかっている．計算コストの観点からはClosedドメインでDegassing条件を与えるのが最もシンプルでよかろうと思われる{[}11{]}．
-  
-  \subsubsection{Degassing条件}\label{degassingux6761ux4ef6}
-  
-  Degassingの場合，気相のみ境界を通過し，液相についてはfree slip
-  wallの扱いになる．気相の通過はドメインから消失として表現される．これは隣接セル内の気相を液体に置き換えるまたはシンク項（これよくわからない）に消失させるような計算を行う．つまり，各セル内の堆積計算で完結しており，ドメインは完全に閉じた状態になっている．そのため，逆流という概念が存在しない．
-  
-  \subsection{ノードかセルか}\label{ux30ceux30fcux30c9ux304bux30bbux30ebux304b}
-  
-  Fluentはセル中心型のソフトであり，直接的に解かれている値はセル中心である．ノードの値を出力することもできるが，この値はセル中心間の補完値である．そのため，場の勾配が強い場合（衝撃波や剥離など）はセル中心の値とノードの値とで大きな差が出ることがある．気泡塔程度であればどちらでも大きな問題ではなかろうと思われる．
-  
-  \subsection{計算実行前に行うこと}\label{ux8a08ux7b97ux5b9fux884cux524dux306bux884cux3046ux3053ux3068}
-  
-  \begin{enumerate}
-  \def\labelenumi{\arabic{enumi}.}
   \tightlist
   \item
-    Check Case：Run calculationの前にCheck
-    Caseから今の設定での一般的な推奨設定を確認できる．推奨設定に従わなくても計算を回すことはできるが，特に知識が少ない現段階では基本的に従っておくことがよいだろう．また，物理的な不整合も指摘してくれる．
+    FormFlex HXのTRLを現在のTRL5からTRL7まで引き上げる．
   \item
-    Input summary：Input
-    summaryによってCaseファイルの設定を一覧で出力可能である．ただし，モデル内の詳細については出力できない様子．混相流に関してはConsoleに　/report/mphase-summary　と入力することで現在の計算設定に対しての推奨設定を出力してくれる．ただし，計算データが必要．summaryのあとに0,
-    1, 2のいずれかを入力することで詳細レベルを指定可能．
-  \item
-    Input summaryからModified Settings
-    Summaryを確認できる．ファイルを開いた時点をDefaultとして，そこからの変更を見れる．Consoleの上に表示されるGraphicsの横のタブのModiffied
-    Seetings Summaryに表示される．
-  \item
-    Autosave：計算が発散したときなどに原因究明が必要なので，発散前のdatファイルを保存することが望ましい．全部保存すると大変な量になる（1datファイルで数MBはある）ので，Retain
-    only the most recent
-    filesオプションをonにして，発散直前の3-5個だけ保存するようにする．個人的な設定としては保存頻度をtime
-    stepの1\%ずつにして，最後の5file分を保存するのがいいんじゃないかと思ってる．
-  \end{enumerate}
-  
-  \subsection{計算}\label{ux8a08ux7b97}
-  
-  \begin{enumerate}
-  \def\labelenumi{\arabic{enumi}.}
-  \item
-    .dat.h5ファイルがあればその値を初期値として計算を実行することができる．混相流計算において，例えばinhomogeneous
-    Eulerianは初期値に対して敏感なのでまずはhomogeneousのmixtureである程度計算を進めてからその値を初期値としてinhomogeneous
-    Eulerianを実行することが推奨されている．
-  \item
-    Fluentでは基本的にgauge
-    pressureで計算されており，基準圧力であるoperating
-    pressureがPhysics→Solver内のOperating
-    Conditionsで指定されている．ここで水面に基準圧力を設定する．デフォルトでは水槽底面に基準圧力が設定されているため，静水圧分だけのオフセットが出る．今回水高さは0.45mなので約4.4kPaのオフセットが乗ることになり，酸素溶解量にも数％の影響が出てしまう．
-  \item
-    Fluent内では標準で質量輸送はサポートされている．これを見つける前にudfを作成してしまったので標準機能がどこまで対応できるか不明である．
-  \item
-    混相流モデルでは物理的には気相が存在しないセル中でも気相速度成分のメモリが確保されている．このメモリに格納される数値として，数値不安定的な値がでることがある．例えば運動量保存を解いて速度を計算している場合，微小気相体積（例えばvolume
-    fractionが1E-10など）の際に数値計算的な不安定性により大きな速度が局所的に表れるなどである．このため，一定以下のvolume
-    fractionは例外処理により物理的整合性を保つことが望ましい．
-  \end{enumerate}
-  
-  \subsection{UDF}\label{udf}
-  
-  \begin{itemize}
-  \item
-    混相流モデルでは最上位のSuperdomainとその下に各相（primary
-    phaseやSecondary
-    phase）のSubdomainが存在する．各domainに対してthreadが存在し，Subdomainのthread（Sub-thread）はTHREAD\_SUB\_THREAD(Super-thread,
-    Sub-thread)関数によって取得される．
-  \item
-    質量移動をモデル化する際，UDFでは組み込み関数としてDEFINE\_MASS\_TRANSFERがあり，引数は以下に述べる通りである．Ansys
-    Fluentのソルバーは計算中、ドメイン内のすべてのセルを順番に走査（ループ）しており、DEFINE\_MASS\_TRANSFER
-    や DEFINE\_PROPERTY
-    のようなモデル固有のマクロは、「現在計算対象となっているセル」ごとに呼び出されるため，udfでloopをする必要がない．逆に各iterationの最初やon
-    demandなど計算プロシージャの中で一回しか呼び出されない関数は場合によってはloopする必要がある．
+    次世代EWTとして十分な性能を達成する．
   
     \begin{itemize}
     \tightlist
     \item
-      udf\_name：UDFが認識するための関数名．他の関数との衝突を避けるため，my\_などのprefixをつけることが推奨される．
+      温度効率80\%以上
     \item
-      cell：計算対象となるセル．
+      湿度効率70\%以上
     \item
-      thread：super domainのthread（Super thread）
+      圧力損失200Pa以下
     \item
-      from\_p\_index：相インデックス．Primary phaseが0，Secondary
-      phaseが1となる．fromとtoで成分移動の方向を指定する．例えば今回のように気泡から液相への移動を考える場合はfrom\_p\_index
-      = 1（secondary phase），to\_p\_index = 0 （primary phase）となる．
+      750Paの圧力差でも変形しないこと
     \item
-      from\_s\_index：成分インデックス．対象となる相が混合材料の場合に成分ごとのインデックスをして指定する．今回であれば気泡側がO2-N2でO2についての移動を考えるためインデックスとしては0．インデックスは混合材料のFluent
-      GUIで設定した成分の並び順で定義される．
-    \item
-      to\_p\_index
-    \item
-      to\_s\_index
+      製造コストの上昇を現行比で20\%以内に抑えること
     \end{itemize}
-  
-    このうち，コード上でユーザー側が指定すべき値は各定数（ヘンリー定数，液膜側物質移動係数，移動成分のモル質量など）およびudf\_nameのみである．他の引数はFluent側から自動で引き渡されるため，ハードコードする必要はない．物質移動では両相に対して定義されている相のみが対応となる．例えば液相にH2OとO2,気相にN2とO2の混合材料が定義されている場合，両相に定義されているO2のみの移動が計算される．
+  \item
+    システム設計のためのメタモデルの構築
   \end{itemize}
   
-  \subsection{UDM}\label{udm}
+  \section{理論}\label{ux7406ux8ad6}
   
-  UDFはUser Defined
-  Functionとして関数を定義する機能である．一方のUDMはUser Defined
-  MemoryとしてFluent標準ではサポートしていない物理量などを保存するためのメモリ領域を設定する機能である．これはFluent
-  GUIのuser-defined \textgreater{}
-  Memoryから必要数だけ設定できる．上限は500．通常，数10個程度のUDMであれば計算時間に影響を与えるほどではないとされている．
-  UDMの変数名はデフォルトでは0,1,2とナンバリングされているのみであり，UDF上でもこのように利用する．例えばn番目のUDMにアクセスするためにはC\_UDMI(cell,thread,n)というマクロを使用する．ただ，このままではGUI上では不便なので以下のようにUDF内で名前を定義できる．
+  \subsection{仮定}\label{ux4eeeux5b9a}
   
-  \begin{verbatim}
-  DEFINE_EXECUTE_ON_LOADING(setup_udm_names, libname)
-  {
-      Set_User_Memory_Name(0, "kl");
-      Set_User_Memory_Name(1, "mdot_from_bubble");
-      Set_User_Memory_Name(2, "Sh");
-      Set_User_Memory_Name(3, "y-o2-sat");
-      Set_User_Memory_Name(4, "y-o2-liq");
-      Set_User_Memory_Name(5, "y-o2-delta");
+  モデル化にあたって，以下を仮定する．
   
-      Message("\nUDM names have been updated for library: %s\n", libname);
+  \begin{enumerate}
+  \def\labelenumi{\arabic{enumi}.}
+  \item
+    流れ平面方向の水分子の移動は無視する．これは参考文献{[}1{]}の計算結果による．運転条件によってはこの過程が崩れることもあるため，Pe数が2以上であることを確認すること．
+  \item
+    熱・水分輸送は平衡状態である．
+  \item
+    膜における水分の拡散係数\(D_{\mathrm{m}}\)は定数である．
+  \item
+    吸湿，脱湿時の吸熱・放熱は定数であり，両者等しい値である．
+  \end{enumerate}
+  
+  \subsection{交換効率}\label{ux4ea4ux63dbux52b9ux7387}
+  
+  顕熱は温度交換効率，潜熱は湿度交換効率によって定義される．Fig.~\ref{fig:POL_flow_schematics}のように各流れを定義する．ただし，各略語は以下の通りである．
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    OA: Outer Air．屋外から全熱交換器へと送られる空気
+  \item
+    SA：Supply Air．全熱交換器を経て室内へ供給される空気
+  \item
+    RA：Return Air．室内から全熱交換器へと送られる空気
+  \item
+    EA：Exhausted Air．全熱交換器を経て室外へと排出される空気
+  \end{itemize}
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Shematic of a enthalpy exchanger element (corrugate/ cross flow) .}]{C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_flow_schematics.png}}
+  \caption{Shematic of a enthalpy exchanger element (corrugate/ cross
+  flow) .}\label{fig:POL_flow_schematics}
+  \end{figure}
+  
+  温度を\(T\)，湿度を\(\omega\)で表せば，それぞれの交換効率\(\eta_{\mathrm{t}}\)および\(\eta_{\mathrm{h}}\)は以下のように表せる．
+  
+  \begin{equation}\protect\phantomsection\label{eq:temperature_exchange_eff}{
+  \eta_{\mathrm{T}} = \frac{T_{\mathrm{OA}} - T_{\mathrm{SA}}}
+  {T_{\mathrm{OA}} - T_{\mathrm{RA}}}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:humid_exchange_eff}{
+  \eta_{\mathrm{h}} = \frac{\omega_{\mathrm{OA}} - \omega_{\mathrm{SA}}}
+  {\omega_{\mathrm{OA}} - \omega_{\mathrm{RA}}}
+  }\end{equation}
+  
+  Fluent上では空気中の水蒸気量は相対湿度ではなく質量分率で扱われるため，Eq.~\ref{eq:eq:humid_exchange_eff}は以下のようにも変形する．
+  
+  \begin{equation}\protect\phantomsection\label{eq:humid_exchange_eff_yho}{
+  \eta_{\mathrm{h}} = \frac{
+    Y_{\mathrm{OA}} (1-Y_{\mathrm{RA}}) (1-Y_{\mathrm{SA}}) - (1-Y_{\mathrm{OA}}) (1-Y_{\mathrm{RA}}) Y_{\mathrm{SA}}
   }
-  \end{verbatim}
+  {Y_{\mathrm{OA}} (1-Y_{\mathrm{RA}}) (1-Y_{\mathrm{SA}}) - (1-Y_{\mathrm{OA}}) Y_{\mathrm{RA}} (1-Y_{\mathrm{SA}}) 
+  }
+  }\end{equation}
   
-  ここで指定した名前はFluent
-  GUI上で有効である．ちなみにDEFINE\_EXECUTE\_ON\_LOADINGマクロはUDFをloadしたときに一度だけ自動で適用されるコードであり，ここで初期設定をまとめるのが良いと思われる．
+  \subsection{支配方程式}\label{ux652fux914dux65b9ux7a0bux5f0f}
+  
+  ある物理量\(\Phi\)に関する輸送方程式はEq.~\ref{eq:governing_eq_1}で表される．
+  
+  \begin{equation}\protect\phantomsection\label{eq:governing_eq_1}{
+  \frac{\partial \rho \Phi}{\partial t} + \nabla \cdot \left( \rho u \Phi \right) =
+  \nabla \cdot \left( \Gamma_{\Phi} \nabla\Phi \right) + S_{\Phi} 
+  }\end{equation}
+  
+  ここで左辺第一項は非定常項，第二項は移流項（対流項）であり，右辺第一項は拡散項，第二項は生成項である．また，\(u\)は流速\([\mathrm{m \; s^{-1}}]\)である．
+  Eq.~\ref{eq:eq:governing_eq_1}を物質輸送について考えると連続の式が得られる．非圧縮性流体を仮定して\(\partial \rho / \partial t = 0\)とすれば連続の式は
+  
+  \begin{equation}\protect\phantomsection\label{eq:continuity_flow}{
+  \nabla \cdot \left( \rho u \right) = 0
+  }\end{equation}
+  
+  である．Eq.~\ref{eq:continuity_flow}は全物質を考えているが，全熱交換器においては乾燥空気と水蒸気の質量輸送をそれぞれ分けて考える必要がある．すなわち
+  
+  \begin{equation}\protect\phantomsection\label{eq:continuity_flow_i}{
+  \nabla \cdot (\rho u Y_i) = -\nabla \cdot j_i
+  }\end{equation}
+  
+  となる．ここで\(j_i\)は質量フラックス\([\mathrm{kg \; m^{-2} \; s^{-1}}]\)である．ここで流速\(u\)は全質量の平均流速として定義しているため，乾燥空気と水蒸気のフラックスの和は0になる．
+  次にエネルギーの輸送について考える．比内部エネルギー\(e_{\mathrm{v}} = c_v T\)，運動エネルギー\(e_{\mathrm{k}} = u^2/2\)，圧力エネルギー\(e_{\mathrm{p}} = p/\rho\)をもちいて
+  
+  \begin{equation}\protect\phantomsection\label{eq:energy_conservation}{
+  \nabla \cdot \left( \rho u (e_{\mathrm{v}} + e_{\mathrm{k}} + e_{\mathrm{p}}) \right) =
+  \nabla \cdot \left( \lambda \nabla T - \sum_i h_i j_i \right)
+  }\end{equation}
+  
+  となる．ここで\(\lambda\)は熱伝導率，\(T\)は温度，\(h\)は比エンタルピーであり，\(h = e_{\mathrm{v}} + e_{\mathrm{k}} + e_{\mathrm{p}}\)である．Liuらの論文{[}2{]}においては膜の両表面で水蒸気の潜熱移動が打ち消しあうことから右辺第二項を0として扱っている．しかしながら，供給空気・排気空気主流も含めた熱交換器内の現象全体を扱う支配方程式として，膜表面のみでしか起きない潜熱移動を理由に第二項を0とするのは不適切と思われる．ここでは潜熱移動は膜表面の境界条件として与えることが適切であろう．つまり，膜表面において
+  
+  \begin{equation}\protect\phantomsection\label{eq:bc_energy}{
+  - \lambda_{\mathrm{m}} \frac{\partial T_{\mathrm{m}}}{\partial z} = \alpha_{\mathrm{h}} \left(T_{\mathrm{a}} - T_{\mathrm{m}} \right) + j_{\mathrm{v}} L_{\mathrm{v}}  
+  }\end{equation}
+  
+  である．ここで\(\alpha_{\mathrm{h}}\)は膜表面の熱伝達係数，\(j_{\mathrm{v}}\)は水蒸気の質量フラックス，\(L{\mathrm{v}}\)は水蒸気の吸湿・脱湿熱である．ここで，空気側から膜側への水蒸気フラックスを正としている．また，添え字は\(\mathrm{a}\)は空気，\(\mathrm{m}\)は膜，\(\mathrm{v}\)は水蒸気を表す．
+  
+  \subsection{\texorpdfstring{水分フラックスの\(\omega\)による表示}{水分フラックスの\textbackslash omegaによる表示}}\label{ux6c34ux5206ux30d5ux30e9ux30c3ux30afux30b9ux306eomegaux306bux3088ux308bux8868ux793a}
+  
+  本解析で最も重要になるのは水分の物質輸送に関するモデル化，すなわちEq.~\ref{eq:continuity_flow_i}における\(j\)のモデル化である．．これから説明するモデルは2001年にJ.L.
+  NiuおよびL.Z.
+  Zhangによって構築され{[}1{]}，その後2025年の最新論文{[}2{]}に至るまで採用されている．本モデルにおいて，空気中の絶対湿度\(\omega\)，空気中の相対湿度\(\phi\)および膜中の絶対湿度\(\theta\)の三つの水分表示が出てくる．それぞれの定義式は以下のとおりである．
+  
+  \begin{equation}\protect\phantomsection\label{eq:def_omega}{
+  \omega = \frac{m_{\mathrm{vapor}}}{m_{\mathrm{dry \, air}}}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:def_phi}{
+  \phi = \frac{p_{\mathrm{vapor}}}{p_{\mathrm{sat}}}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:def_theta}{
+  \theta = \frac{m_{\mathrm{vapor}}}{m_{\mathrm{dry \, membrane}}}
+  }\end{equation}
+  
+  ここで\(m\)は質量，\(p\)は圧力を示す．また，Fluentにおいては一般に構成化学種ごとの質量比\(Y\)が用いられる．すなわち
+  
+  \begin{equation}\protect\phantomsection\label{eq:def_Y}{
+  Y_{\mathrm{vapor}} = \frac{m_{\mathrm{vapor}}}{m_{\mathrm{dry \, air}} + m_{\mathrm{vapor}}}
+  }\end{equation}
+  である．以降，簡単のため添え字のvaporはv，membraneはm，airはaとして表す．空気中における絶対湿度\(\omega\)と相対湿度\(\phi\)，絶対湿度\(\omega\)と質量比\(Y\)はそれぞれ以下の式で変換可能である．
+  
+  \begin{equation}\protect\phantomsection\label{eq:p_to_omega}{
+  p_{\mathrm{v}} = \frac{\omega p_{\mathrm{tot}}}{\omega + 0.622}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:phi_to_omega}{
+  \begin{aligned}
+  \frac{\phi}{\omega} &= A - 1.61\phi \\
+    &\approx  A\\
+    A &= \exp \left( 5294/T\right) \times 10^{-6}
+  \end{aligned}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:omega_to_Y}{
+  \omega = \frac{Y_{\mathrm{v}}}{1-Y_{\mathrm{v}}}
+  }\end{equation}
+  
+  ここでEq.~\ref{eq:phi_to_omega}式の第二項は5\%以下であり，一般に無視される{[}1{]}．
+  ここまでに水分の表現が全部で4つ出てきた．全熱交換の分野では慣習として\(\omega\)を用いて表すことが多い．一方で数値計算分野においては\(Y\)を用いることが多い．2013年時点で「多孔質中の水分移動についてうまく計算できない．そのため，研究者ごとにコードを自作したり，UDFでFluentを回している．」という記述がみられる{[}3{]}．Fluentにおいて多孔質における流体領域は当時でも水蒸気移動（単なる移流拡散）は標準サポートされていたようなので，多孔質材のうち固体部分で吸着・拡散する水蒸気の取り扱いの話をしていると考えられる．{[}2{]}においても，2024R1のバージョンでも膜内での質量移動モデルを取り扱っておらず，UDFを用いたとの記述がある．したがって，本章ではまず\(\omega\)表記でのモデル化を行い，その後Fluentに対応付けるために\(Y\)を用いた形式に変換する．
+  まず膜の吸湿は平衡状態であることから，供給側空気から膜へのフラックス\(j_{\mathrm{s}}\)，膜内でのフラックス\(j_{\mathrm{m}}\)および膜から排気側空気へのフラックス\(j_{\mathrm{e}}\)は等しい．すなわち
+  
+  \begin{equation}\protect\phantomsection\label{eq:flux_equ}{
+  j_{\mathrm{s}} = j_{\mathrm{m}} = j_{\mathrm{e}}
+  }\end{equation}
+  
+  である．ここで，フラックスの単位は\([\mathrm{kg \; m^{-2} \; s^{-1}}]\)である．空気中における水分フラックス\(j_{\mathrm{s}}\)および\(j_{\mathrm{e}}\)は吸気側，排気側に関わらずフィックの法則で表される．すなわち
+  
+  \begin{equation}\protect\phantomsection\label{eq:fick_law}{
+  j_{\mathrm{s}} =j_{\mathrm{e}} = - \rho_{\mathrm{a}} D_{\mathrm{a}} \frac{\partial \omega}{\partial z}
+  }\end{equation}
+  
+  である．ここで，\(D\)は\(\omega\)に対する拡散係数{[}\(\mathrm{m^2 \; s^{-1}}\){]}であり，後述の\(Y\)への変換では異なる値になることに注意する．次に膜内のフラックス\(j_{\mathrm{m}}\)を考える．これを考えるにあたって，膜近傍空気の\(\omega\)と膜表面の\(\theta\)との関係を求める必要がある．この\(\theta\)は膜材料特性や湿度に強く依存し，実験的に求める必要がある．例えばVapor
+  absorption analyzer -
+  Hydrosorb-1000{[}4{]}などの分析器を用いる．この分析により，sorption
+  curve（吸着等温線）を取得する．sorption
+  cuveは横軸に相対湿度\(\phi\)をとり，縦軸に膜の絶対湿度\(\theta\)をとり，以下の式で表現される．
+  
+  \begin{equation}\protect\phantomsection\label{eq:sorption_curve}{
+  \theta = \frac{w_{\mathrm{max}}}
+  {1-C+C/\phi}
+  }\end{equation}
+  
+  ここで，\(w_{\mathrm{max}}\)は\(\phi\)が100\%の時の\(\theta\)である．\(C\)が主に膜や吸湿材のタイプを示す変数である．例えばもっともよく使用されるシリカゲルは\(C \approx 1\)であり，ポリマー材料は\(C \approx 10\)程度を示す．\(C\)ごとのsorption
+  curveをFig.~\ref{fig:POL_sorption_curve}に示す．
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Sorption curves with representative C numbers.}]{C:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_sorption_curve.png}}
+  \caption{Sorption curves with representative \(C\)
+  numbers.}\label{fig:POL_sorption_curve}
+  \end{figure}
+  
+  このsorption
+  curveを実験的に求めることで膜表面における\(\theta\)がわかった．この水分が膜中を拡散するとき，膜の拡散係数を\(D_{\mathrm{m}} \; [\mathrm{m^2 \; s^{-1}}]\)とすれば，膜内の水分のフラックスは
+  
+  \begin{equation}\protect\phantomsection\label{eq:vapor_flux_in_membrane}{
+  j_{\mathrm{m}} = - \rho_{\mathrm{m}} D_{\mathrm{m}}\frac{\partial \theta}{\partial z}
+  }\end{equation}
+  
+  としてあらわされる．例えば紙の拡散係数は約\(6 \times 10^{-12} \; \mathrm{m^2 \; s^{-1}}\)である．この式は\(\theta\)で表記されているため，\(\omega\)に変換する必要がある．変換のため，膜の厚みも考慮した膜抵抗\(r_{\mathrm{m}}\)を
+  
+  \begin{equation}\protect\phantomsection\label{eq:moisture_resistance}{
+  r_{\mathrm{m}} =\frac{\rho_{\mathrm{a}}}{\rho_{\mathrm{m}}} \frac{\delta}{D_{\mathrm{m}}} \psi
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:CMDR}{
+  \begin{aligned}
+  \psi &= \left(A\frac{\partial \theta}{\partial \phi} \right)^{-1}\\
+    &= \frac{\left( 1-C+C/\phi \right)^2 \phi^2}
+    {A w_{\mathrm{max}} C}
+  \end{aligned}
+  }\end{equation}
+  
+  として表す．ただし，ここでの\(A\)や\(\phi\)は供給空気側の値を用いる．\(\rho_{\mathrm{m}}D_{\mathrm{m}}\)をまとめて透湿係数\(K [\mathrm{kg \; m^{-1} \; s^{-1}}]\)として扱うこともある．詳細は参考文献{[}1{]}を参照のこと．ここで\(\psi\)はcoefficient
+  of moisture diffusive
+  resistanceと呼ばれる．Eq.~\ref{eq:phi_to_omega}を用いればこのCMDRは
+  
+  \begin{equation}\protect\phantomsection\label{eq:CMDR_rev}{
+  \begin{aligned}
+  \psi &= \left(A\frac{\partial \theta}{\partial \phi} \right)^{-1} \\
+    &=  \left( A \frac{\partial \theta}{\partial \omega} \frac{\partial \omega}{\partial \phi} \right) ^{-1} \\
+    &= \left( \frac{\partial \theta}{\partial \omega} \right)^{-1}
+  \end{aligned}
+  }\end{equation}
+  
+  と変形できる．すなわち，膜内の水分フラックスは式Eq.~\ref{eq:vapor_flux_in_membrane}，Eq.~\ref{eq:moisture_resistance}，Eq.~\ref{eq:CMDR_rev}を用いて
+  
+  \begin{equation}\protect\phantomsection\label{eq:vapor_flux_in_membrane_rev}{
+  j_{\mathrm{m}} = -\frac{\rho_{\mathrm{a}} \delta }{r_{\mathrm{m}}}\frac{\partial \omega}{\partial z}
+  }\end{equation} となる．
+  以上，式Eq.~\ref{eq:flux_equ}，Eq.~\ref{eq:fick_law}，およびEq.~\ref{eq:vapor_flux_in_membrane_rev}により，供給側空気から膜へ，膜内部から膜外部へ，膜から排気側空気への水分フラックスのすべてがあらわされた．
+  
+  Eq.~\ref{eq:flux_equ}を離散化したうえで解くことで，\(\omega_{\mathrm{m}}\)を空気の\(\omega_{\mathrm{a}}\)のみで表すことができる．離散化のため，以下の添え字を定義する．
+  
+  \begin{itemize}
+  \item
+    as: air at supply flow
+  \item
+    ms: membrane surface at supply side
+  \item
+    me: membrane surface at exhaust side
+  \item
+    ae: air at exhaust flow
+  \end{itemize}
+  
+  また，膜表面から隣接空間セル中心までの距離を\(\Delta z\)，膜厚さを\(\delta\)とする．これにより
+  
+  \begin{equation}\protect\phantomsection\label{eq:diff_flux_supply}{
+  j_{\mathrm{s}} = - \rho_{\mathrm{as}} D_{\mathrm{as}}
+  \frac{\omega_{\mathrm{ms}}-\omega_{\mathrm{as}}}{\Delta z_{\mathrm{s}}}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:diff_flux_membrane}{
+  j_{\mathrm{m}} = - \frac{\rho_{\mathrm{as}} \delta }{r_{\mathrm{m}}}
+  \frac{\omega_{\mathrm{me}}-\omega_{\mathrm{ms}}}{\delta}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:diff_flux_exhaust}{
+  j_{\mathrm{e}} = - \rho_{\mathrm{ae}} D_{\mathrm{ae}}
+  \frac{\omega_{\mathrm{ae}}-\omega_{\mathrm{me}}}{\Delta z_{\mathrm{e}}}
+  }\end{equation}
+  
+  である．\(j_{\mathrm{s}} + j_{\mathrm{e}} = 0\)，\(j_{\mathrm{s}} + j_{\mathrm{m}} = 0\)を解けば
+  
+  \begin{equation}\protect\phantomsection\label{eq:omega_me}{
+  \omega_{\mathrm{me}} = \omega_{\mathrm{ae}} + \alpha \left( 
+    \omega_{\mathrm{as}} - \omega_{\mathrm{ms}}
+  \right)\\
+  \alpha = \frac{\rho_{\mathrm{as}}}{\rho_{\mathrm{ae}}} \frac{D_{\mathrm{as}}}{D_{\mathrm{ae}}} \frac{\Delta z_{\mathrm{ae}}}{\Delta z_{\mathrm{as}}}
+  }\end{equation}
+  
+  および
+  
+  \begin{equation}\protect\phantomsection\label{eq:omega_ms}{
+  \omega_{\mathrm{ms}} =\frac{
+    \beta \omega_{\mathrm{ae}} + (\alpha \beta  + 1)\omega_{\mathrm{as}}
+  }{
+    \beta + \alpha \beta + 1
+  }\\
+  \beta = \frac{\rho_{\mathrm{m}}}{\rho_{\mathrm{as}}} \frac{D_{\mathrm{m}}}{D_{\mathrm{as}}} \frac{\Delta z_{\mathrm{as}}}{\delta} \frac{1}{\psi}
+  }\end{equation}
+  
+  を得る．この2式により膜表面の\(\omega\)がそれぞれ空気の\(\omega\)で表すことができる．
+  
+  \subsubsection{\texorpdfstring{水分フラックスの\(Y\)による表示}{水分フラックスのYによる表示}}\label{ux6c34ux5206ux30d5ux30e9ux30c3ux30afux30b9ux306eyux306bux3088ux308bux8868ux793a}
+  
+  ここまでに出てきた変数のうち，物性値として定数とおけるものは各密度\(\rho\)および各拡散係数\(D\)である．このうち，Fluentで保持されている拡散係数のデータは質量分率勾配を基準としたものである．ここまで，熱交換器分野の慣習に従って\(\omega\)を用いてフィックの法則を表していたが，これをFluentに対応する形に書き換えれば
+  
+  \begin{equation}\protect\phantomsection\label{eq:fick_law_in_Y}{
+  \begin{aligned}
+  j &= - \rho D \frac{\partial \omega}{\partial z}\\
+    &= - \rho D \frac{\partial Y}{\partial z} \frac{\partial \omega}{\partial Y}\\
+    &= - \rho \frac{D}{(1-Y)^2} \frac{\partial Y}{\partial z}
+  \end{aligned}
+  }\end{equation}
+  と書き換えられる．そこで\(Y\)基準での拡散係数を\(D'\)とすれば,\(D' = D / (1-Y)^2\)を用いて
+  
+  \begin{equation}\protect\phantomsection\label{eq:fick_law_in_Y_rev}{
+  \begin{aligned}
+  j = - \rho D' \frac{\partial Y}{\partial z}
+  \end{aligned}
+  }\end{equation}
+  が得られる．すなわち，質量比\(Y\)基準と絶対湿度\(\omega\)基準の拡散係数では補正がかかることに注意する．この補正は一般に数\%程度になる．この拡散係数\(D'\)を用いて式Eq.~\ref{eq:omega_me}およびEq.~\ref{eq:omega_ms}を書き換えれば
+  
+  \begin{equation}\protect\phantomsection\label{eq:Y_me}{
+  \begin{aligned}
+  Y_{\mathrm{me}} &= Y_{\mathrm{ae}} + \alpha' \left( 
+    Y_{\mathrm{as}} - Y_{\mathrm{ms}}
+  \right)\\
+  \alpha' &= \frac{\rho_{\mathrm{as}}}{\rho_{\mathrm{ae}}} \frac{D'_{\mathrm{as}}}{D'_{\mathrm{ae}}} \frac{\Delta z_{\mathrm{ae}}}{\Delta z_{\mathrm{as}}}
+  \end{aligned}
+  }\end{equation}
+  
+  および
+  
+  \begin{equation}\protect\phantomsection\label{eq:Y_ms}{
+  \begin{aligned}
+  Y_{\mathrm{ms}} &=\frac{
+    \beta' Y_{\mathrm{ae}} + (\alpha' \beta'  + 1)Y_{\mathrm{as}}
+  }{
+    \beta' + \alpha' \beta' + 1
+  }\\
+  \beta' &= \frac{\rho_{\mathrm{m}}}{\rho_{\mathrm{as}}} \frac{D'_{\mathrm{m}}}{D'_{\mathrm{as}}} \frac{\Delta z_{\mathrm{as}}}{\delta} \frac{1}{\psi}
+  \end{aligned}
+  }\end{equation}
+  
+  を得る．ここまで，\(\omega\)を出発点として話を進めてきたが，一般的にはここでの\(D'\)が物理拡散係数のデータとして与えられていると考えるべきである．そのうえで\(\omega\)などに変換する必要があれば，都度微分係数を変換していくことになる．空気ー水蒸気系の二成分拡散係数はMarrero
+  and Masonが経験式としてまとめている．すなわち
+  
+  \begin{equation}\protect\phantomsection\label{eq:D_in_air}{
+  D_{v,a} = 1.87 \times 10^{-10} \frac{T^{2.072}}{p_{\mathrm{tot}}}
+  }\end{equation}
+  である．ただし，本経験式において圧力\(p\)の単位は{[}atm{]}，温度の単位は{[}K{]}であることに注意する．また，本経験式の適用範囲は\(280 \; \mathrm{K} < T < 450 \; \mathrm{K}\)である{[}5{]}．この値を\(D'_{\mathrm{a}}\)として利用する．
+  
+  \subsection{重要な物理量の推定}\label{ux91cdux8981ux306aux7269ux7406ux91cfux306eux63a8ux5b9a}
+  
+  \subsubsection{\texorpdfstring{熱伝達係数\(h\)}{熱伝達係数h}}\label{sec:heat-transfer}
+  
+  熱伝達係数は一般に運転条件や流路形状，材料特性，境界条件，流れの発達状況など複雑な要素が絡み合っているため，ある特定の値を得ることは難しい．しかしながら，その重要性から種々の経験式が提案されており，Nu数を用いた形で表されている．Nu数は
+  
+  \begin{equation}\protect\phantomsection\label{eq:Nusselt_number}{
+  \mathrm{Nu} = \frac{h d_{\mathrm{e}}}{\lambda}
+  }\end{equation}
+  
+  である．ここで\(d_{\mathrm{e}}\)は流路有効径（代表長さ，または水力直径），\(h\)は流体の熱伝達係数，\(\lambda\)は流体の熱伝導率である．Nu数の経験式は{[}6{]}によくまとめられている．このNu数から\(h=\mathrm{Nu} \lambda / d_{\mathrm{e}}\)として\(h\)を求める．Fluentにおいては、通常、残差が収束するようにEq.~\ref{eq:eq:energy_conservation}で示したエネルギー方程式が解かれ、その結果として\(h\)やNu数を出力できる．そのため、境界条件として等温や等熱流束を設定した場合にこれらを与えることはない（ただし、境界条件で『Convection』を選択した場合は熱伝達率を直接入力する）．しかしながら，計算結果を代表的なNu数の理論値や相関式と比較することは、計算結果の妥当性を判断する上で非常に有効な手段である．以下，全熱交換に関連が強い代表的なNu数を紹介する．
+  
+  \paragraph{平板間，長方形ダクト，同心円管ダクトにおける層流}\label{ux5e73ux677fux9593ux9577ux65b9ux5f62ux30c0ux30afux30c8ux540cux5fc3ux5186ux7ba1ux30c0ux30afux30c8ux306bux304aux3051ux308bux5c64ux6d41}
+  
+  十分に発達した流れにおいて，等温かつ両平板の温度が等しい時\(Nu= 7.54\)，両平板の温度が異なる時\(Nu = 4\)である．Zhangら{[}4{]}は\(Nu = 7.54\)を採用している．
+  一方，等熱流束条件かつ両平板における熱流束が等しい場合は\(Nu = 8.235\)である．ただし，いずれの場合も管表面における粘性散逸は無視している．また，この流路形状において平板間距離を\(a\)とすれば\(d_{\mathrm{e}} = 2a\)である．全熱交換エレメント内の流路が十分に薄く長い場合は流れの大部分が十分に発達しているとみなせるため，この値を採用できる．
+  
+  \paragraph{Hausenの式とSiedel-Tateの式{[}7{]}}\label{hausenux306eux5f0fux3068siedel-tateux306eux5f0fzhang1999-iz}
+  
+  上記のNu数は十分に発達した流れを前提としていた．一方，助走区間も考慮に入れる場合，Re数，Pr数も考慮に入れる必要が出てくる．ここで
+  
+  \begin{equation}\protect\phantomsection\label{eq:Reynolds_number}{
+  Re = \frac{u d_{\mathrm{e}}}{\nu}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:Prandtl_number}{
+  Pr = \frac{\mu c_{\mathrm{p}}}{\lambda}
+  }\end{equation}
+  
+  である．ただし，\(\nu\)は動粘性係数（kinematic
+  viscosity），\(\mu\)は粘性係数（dynamic
+  viscosity），\(c_{\mathrm{p}}\)は比熱である．また，流路長さを\(L\)として用いて，\(Re Pr d_{\mathrm{e}} / L\)を考える．このパラメータは温度境界層の発達状況を示すものであり，十分に小さい場合は発達流であり，大きい場合は入口効果が支配的ということを示す．Hausenの式は層流かつ\(Re Pr d_{\mathrm{e}} / L<100\)程度で有効であり，Siedel-Tateの式は層流かつ\(Re Pr d_{\mathrm{e}} / L \gg 100\)で有効である．Hausenの式とSiedel-Tateの式はそれぞれ
+  
+  \begin{equation}\protect\phantomsection\label{eq:hausen_eq}{
+  Nu = 3.658 + \frac{0.085 Re Pr d_{\mathrm{e}} / L}{1+0.047\left( Re Pr d_{\mathrm{e}} / L \right)^{0.67}}
+  \left( \frac{\mu_{\mathrm{b}}}{\mu_{\mathrm{s}}} \right) ^ {0.14}
+  }\end{equation}
+  
+  \[
+  Nu = 1.86\left( Re Pr d_{\mathrm{e}} / L \right)^{0.33}
+  \left( \frac{\mu_{\mathrm{b}}}{\mu_{\mathrm{s}}} \right) ^ {0.14}
+  \]\{eq:siedel\_tate\_eq\}
+  
+  である．ただし粘性係数の添え字は\(\mathrm{b}\)がバルク部，\(\mathrm{s}\)が表面近傍を示す．おそらくバルク部と膜表面部の温度の違いが粘性係数に反映されると思われるが，熱交換エレメントにおいては温度差はせいぜい10度程度であることから粘性係数の補正項は1に近似できると思われる．流れが発達するにつれて局所的な\(Re Pr d_{\mathrm{e}} / x\)は徐々に小さくなる．十分に発達した，すなわち\(Re Pr d_{\mathrm{e}} / x \ll 1\)において，等温境界条件では\(Nu = 3.658\)，等熱流束境界条件において\(Nu = 4.364\)に漸近することが知られている．
+  なお，Hausenの式とSiedel-Tateの式は主に円管流れに対して用いられる．長方形ダクトにおいて，高さを\(B\)，幅を\(H\)とすれば代表長さとして\(d_{\mathrm{e}}=4BH/2(B+H)\)を用いる．ただし，アスペクト比が大きく平行平板間流れに近い薄い長方形流路では，十分発達層流のNu数は円管の値ではなく，平行平板流れに対する値に近づくと考えらえる．そのため，全熱交換エレメントの流路が十分に薄く長い場合には，境界条件に応じて\(Nu=7.54\)や\(Nu=8.235\)などを用いる方が適切な場合がある．
+  
+  \subsubsection{\texorpdfstring{対流物質移動係数\(k\)}{対流物質移動係数k}}\label{ux5bfeux6d41ux7269ux8ceaux79fbux52d5ux4fc2ux6570k}
+  
+  流体内の物質移動は主に熱移動のアナロジーとして考えられる．すなわち，対流熱伝達係数\(h\)がNu数で表されるように，滞留物質移動係数\(k\)はSh数（Sherwood
+  number）で表現される．
+  
+  \begin{equation}\protect\phantomsection\label{eq:Sh_number}{
+  Sh = \frac{k D_{\mathrm{e}}}{D_{\mathrm{a}}}
+  }\end{equation}
+  
+  ここで\(D_{\mathrm{e}}\)は有効直径，\(D_{\mathrm{a}}\)は対象物質の拡散係数である．空気中における水蒸気の拡散係数はEq.~\ref{eq:D_in_air}で求められる．
+  
+  \paragraph{平板型流路におけるSh数}\label{ux5e73ux677fux578bux6d41ux8defux306bux304aux3051ux308bshux6570}
+  
+  完全発達な層流を仮定すれば，Sh数は流速に依存せず，膜と流体の物性に応じた定数をとり，おおむね7.03-7.51の範囲となる．（Zhang
+  2012, table1）．
+  
+  \paragraph{直交波型三角チャネルにおけるSh数}\label{ux76f4ux4ea4ux6ce2ux578bux4e09ux89d2ux30c1ux30e3ux30cdux30ebux306bux304aux3051ux308bshux6570}
+  
+  平板膜を波型に折り曲げて直交型に配置した構造では，近似式として
+  
+  \[
+  Sh = 0.266 Re^{0.539} Sc^{0.333}
+  \]
+  
+  が得られている．ただし，Re数が100-6000の範囲に適用される．また，Sc数は\(Sc = \nu / D_{\mathrm{a}}\)で表される流体固有の物性値であり，空気中の水蒸気では通常\(Sc \approx 0.6 - 0.7\)の範囲である．同一作動条件の平板型流路と比較してSh数が22\%向上したとの報告もある．
+  
+  \subsection{解析的評価}\label{seq:analytical_assessment}
+  
+  \subsubsection{総括熱抵抗と総括膜抵抗}\label{ux7dcfux62ecux71b1ux62b5ux6297ux3068ux7dcfux62ecux819cux62b5ux6297}
+  
+  膜周辺に注目すれば，熱や水蒸気の移動は流体境界層から膜表面への流入，膜内の移動，膜表面から流体境界層への流出として考えられる．これをまとめた熱および水蒸気の移動係数を総括熱移動係数\(U \; [\mathrm{W/m^2/K}]\)および総括湿度移動係数\(K\)と呼ぶ．まず，総括熱移動係数について，以下の式で表される．
+  
+  \begin{equation}\protect\phantomsection\label{eq:total_heat_transfer_coefficient}{
+  U = \left(
+    \frac{1}{h_{\mathrm{s}}} + \frac{\delta}{\lambda_{\mathrm{m}}} + \frac{1}{h_{\mathrm{e}}}
+  \right)^{-1}
+  }\end{equation}
+  
+  ここで\(h_{\mathrm{s}}\)は吸気側の対流熱伝達係数，\(h_{\mathrm{e}}\)は排気側の対流熱伝達係数，\(\delta\)は膜厚，\(\lambda_{\mathrm{m}}\)は膜の熱伝導率である．この総括熱移動係数の逆数を総括熱抵抗\(R_{\mathrm{heat}}\)とよぶ．一般に，膜厚がマイクロメートルオーダーと非常に小さいために膜の熱抵抗（右辺第二項）が占める割合は1\%前後であり，無視される．すなわち，
+  
+  \begin{equation}\protect\phantomsection\label{eq:R_heat_approx}{
+  R_{\mathrm{heat}} \approx \frac{1}{h_{\mathrm{s}}} + \frac{1}{h_{\mathrm{e}}}
+  }\end{equation}
+  
+  となる．顕熱交換率を向上させることを考えれば，膜自体の性能は無関係に対流熱伝達係数を向上させることが重要である．熱伝達係数についてはsec.~\ref{sec:heat-transfer}で述べられている通り，Nu数により整理される．もっとも簡単な平板型流路（Parallel-plates）による層流完全発達流ではNuは定数で与えられる．そのため，水力直径\(d_{\mathrm{e}}\)を小さくすることで対流熱伝達係数を向上することができる．一方，この熱伝達係数をさらに向上させるため，流路内にフィンを設けるPlate-fin型エレメントも一般的である．流体の旋回や収縮・拡大によってスワールを生成しRe数を増大させ，Nu数も向上させることができる．これにより対流熱伝達率の約22\%の向上が報告されている．
+  
+  総括湿度移動係数および総括膜抵抗は上記熱抵抗とのアナロジーで求めることができる．すなわち，総括湿度移動係数\(K\)は
+  
+  \begin{equation}\protect\phantomsection\label{eq:total_moisture_transfer_coefficient}{
+  K = \left(
+    \frac{1}{k_{\mathrm{s}}} + r_{\mathrm{m}} + \frac{1}{k_{\mathrm{e}}}
+  \right)^{-1}
+  }\end{equation}
+  
+  であり，総括膜抵抗\(R_{\mathrm{moisture}}\)は\(R_{\mathrm{moisture}}=K^{-1}\)である．ここで\(k\)は対流湿度移動係数であり，\(r_{\mathrm{m}}\)はEq.~\ref{eq:moisture_resistance}で表される膜抵抗である．総括熱抵抗では膜の項は無視できたが，総括膜抵抗においては膜抵抗は無視できない．膜の材質や作動条件に影響されるが，膜抵抗は総括膜抵抗のうち10-35\%程度を占めるとされる．したがって，膜材質の改善で10-35\%，流れ場の改善で65-90\%の膜抵抗の改善余地があると言える．総括膜抵抗のうち，対流湿度移動係数はEq.~\ref{eq:eq:Sh_number}で表されるSh数で整理される．
+  総括熱抵抗および総括膜抵抗における対流移動係数はどちらも結局は境界層を薄くすることで改善が可能であり，このために様々な形状によりRe数を向上させる取り組みがされている．ただし，Re数が向上する場合，同時に圧力損失も増大してしまうことに注意が必要である．
+  
+  \paragraph{伝熱単位数}\label{ux4f1dux71b1ux5358ux4f4dux6570}
+  
+  全熱交換において，顕熱・潜熱それぞれの交換能力を空気流量に対して無次元化した指標を伝熱単位数（NTU）と呼び，性能概算に利用される．このNTUにより顕熱・潜熱効率の両者を推定することができる．それぞれのNTUは
+  
+  \begin{equation}\protect\phantomsection\label{eq:NTU_sen}{
+  NTU_{\mathrm{sen}} = \frac{A_{\mathrm{tot}} U} {(\dot{m} c_{\mathrm{p}})_{\mathrm{min}}}
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:NTU_lat}{
+  NTU_{\mathrm{lat}} = \frac{\rho_{\mathrm{a}} A_{\mathrm{tot}} K} {(\dot{m})_{\mathrm{min}}}
+  }\end{equation}
+  
+  である．ここで，それぞれの分母は吸気側・排気側の小さいほうの値を用いる．また，\(A_{\mathrm{tot}}\)は総交換面積である．潜熱と顕熱のそれぞれについて熱容量率\(R_1=(\dot{m} c_{\mathrm{p}})_{\mathrm{min}} / (\dot{m} c_{\mathrm{p}})_{\mathrm{max}}\)および流量率\(R_2 = (\dot{m})_{\mathrm{min}} / (\dot{m})_{\mathrm{max}}\)を用いて，顕熱効率と潜熱効率が以下の経験式により求められる．すなわち，
+  
+  並行流について
+  
+  \begin{equation}\protect\phantomsection\label{eq:eff_concurrent_flow}{
+  \eta = \frac{
+    1-\exp[-NTU(1+R)]
+  }{1+R}
+  }\end{equation}
+  
+  対向流について
+  
+  \begin{equation}\protect\phantomsection\label{eq:eff_counter_flow_Rsmall}{
+  \eta = \frac{
+    1-\exp[-NTU(1-R)]
+  }{
+    1-R\exp[-NTU(1-R)]} \; when \; R < 1 \\
+  }\end{equation}
+  
+  \begin{equation}\protect\phantomsection\label{eq:eff_counter_flow_R1}{
+  \eta = \frac{NTU}{1+NTU} \; when \; R = 1 \\
+  }\end{equation}
+  
+  直交流について
+  
+  \begin{equation}\protect\phantomsection\label{eq:eff_sen_cross}{
+  \eta = 1- \exp \left[ 
+    \frac{\exp (-R \; NTU^{0.78}) -1}
+    {R \; NTU^{-0.22}}
+  \right]
+  }\end{equation}
+  
+  である．ここで，NTUおよびRは潜熱・顕熱にあわせて対応するものを用いる．
+  
+  \section{流路形状の設計}\label{ux6d41ux8defux5f62ux72b6ux306eux8a2dux8a08}
+  
+  \subsection{全体的な効率}\label{ux5168ux4f53ux7684ux306aux52b9ux7387}
+  
+  ここまでの理論はすべてある局所的な場所における熱・物質移動である．全体的な設計を考える場合，エレメントの平均的な値と考慮する必要がある．例えばある質量流量をエレメントに供給したとき，各流路の長さや形状の違いにより各流路の質量流量には偏りができる．これを偏流という．この偏流によりエレメント内の流路ごとに交換効率が異なる．
+  また，局所交換効率の向上は主にRe数の向上によってなされる．ただし，単なる流速の向上では流路内の滞留時間が短くなり，交換量の総量が低下し，全体的な交換効率の低下となる可能性もある．これらによく留意した形状設計が必要となる．
+  
+  \section{形状最適化の方法}\label{ux5f62ux72b6ux6700ux9069ux5316ux306eux65b9ux6cd5}
+  
+  全熱交換器は性能に対する形状の影響が非常に強い．形状を入力変数として，目的関数である顕熱・潜熱交換効率の最大化および圧力損失の最小化を実現するような最適形状を求める．各効率はsec.~\ref{sec:analytical_assessment}で述べたように，Nu数・Sh数での評価での代替も考えられる．素直な最適化としてはすべての形状パターンを洗い出し，全探索することがあるが，1ケース数時間以上かかるCFD計算をすべてのケースに対して実行することは現実的ではない．そこで，このようなDesign
+  Optimizationにたいして，Surrogate ModelingとOptimization
+  algorithmsが用いられる．Surrogate
+  Modeling（代理モデル）とは，1ケースの計算コストが高いCFDを近似するようなモデルである．代表例としてGaussian
+  Process Regression（GPR）やNeural
+  Networkなどがある．これらのモデルにより少数のCFD計算結果から広く適用できる関数を得る．Surrogate
+  Modelingにより得られたモデルは近似式であるためにCFD計算そのものよりは粗い結果になるが，それでも低い計算コストで大量のパラメータ空間を探索できるようになる．Optimization
+  Algotithmsはそのまま最適化のためのアルゴリズムである．例えば設計パラメータが10個あり，それぞれに変数候補が10個ある場合，探索候補は\(10^{10}\)となる．1パラメータ当たり1
+  msで計算したとしても，この計算には3年以上かかることになり非現実的である．そこで，最適化アルゴリズムにより効率的に探索し，できるだけ少ない数の試行で大域的最適解を見つけ出す．最適化アルゴリズムにはMulti-Objective
+  Genetic Algorithm（MOGA）やNSGA-2などがある．
+  
+  \subsection{Surrogate modeling}\label{surrogate-modeling}
+  
+  \subsection{膜の性能評価について}\label{ux819cux306eux6027ux80fdux8a55ux4fa1ux306bux3064ux3044ux3066}
+  
+  上記理論からモデル化のために測定が必要な物理量は以下のとおりである．
+  
+  \begin{enumerate}
+  \def\labelenumi{\arabic{enumi}.}
+  \item
+    Sorption curve:
+    膜近傍空気の相対湿度\(\phi\)と膜内吸湿量\(\theta\)を結ぶ最重要な曲線．本曲線における温度や圧力の影響は調査が必要だが，\(\phi\)に温度依存性がある以上，WP1で定義される運転条件ごとに曲線を取得することが望ましい．
+  \item
+    膜内水分拡散係数\(D'_\mathrm{m}\)：一般に拡散係数は温度や含水量の関数であるが，定数として扱われることが多い．温度や含水量の影響については調査が必要である．測定において\(D'_{\mathrm{m}}\)単体の測定が難しい場合，膜全体としての透湿性能を測定するのでも十分である．これはおそらく測定方法によるが，\(r_{\mathrm{m}}\)，\(r'_{\mathrm{m}}\)，\(\rho_{\mathrm{m}} D_{\mathrm{m}}\)，\(\rho_{\mathrm{m}} D'_{\mathrm{m}}\)のいずれかに対応するものである．
+  \item
+    膜厚\(\delta\)：\(\delta\)は\(r_{\mathrm{m}}\)に一次の影響を与えるため，この誤差がそのまま膜抵抗の誤差としてのることになる．\(\delta\)は一般に10μm程度のオーダーであり，厳密な測定が必要となる．また，乾燥時と吸湿時でどの程度変化するかを確認する．
+  \item
+    膜密度\(\rho_{\mathrm{m}}\)：乾燥状態の見かけ密度を測定する．見かけ密度は空隙も含んだ値であり，素材そのものの質量よりも小さくなる．これに素材そのものの密度を考慮することで空隙率も得ることができる．
+  \item
+    熱伝導率\(k_{\mathrm{m}}\)：膜の顕熱移動を表す熱伝導率を測定する．ただし，この測定の重要性は低い．総括熱抵抗は空気から膜への熱伝達率とこの熱伝導率の両者を考慮されるが，一般に膜熱伝導率が総括熱抵抗に与える影響は小さく，例えば紙から金属などに変更したとしても5\%程度しか改善されないとされている．そのため，膜間の顕熱交換で支配的な要素は熱伝達率であり，熱伝導率は補助的である{[}8{]}．
+  \end{enumerate}
+  
+  \subsection{Fluentにおける注意点}\label{fluentux306bux304aux3051ux308bux6ce8ux610fux70b9}
+  
+  \subsubsection{膜近傍の刻み幅}\label{ux819cux8fd1ux508dux306eux523bux307fux5e45}
+  
+  本モデルにおいて，膜近傍における熱と物質輸送が非常に重要であることは自明である．すなわち，膜近傍における温度・速度・濃度（または水蒸気質量分率）境界層を適切に解像しないと計算精度が悪化する．このことはLiu{[}2{]}らも述べており，膜が十分に薄いという条件において，少なくとも膜法線方向に膜厚以下に刻み幅をとることが推奨されている．
+  
+  \subsubsection{CMDRの計算}\label{cmdrux306eux8a08ux7b97}
+  
+  UDFでCMDRを計算するにあたって，Eq.~\ref{eq:CMDR}をそのままコーディングするとエラーの恐れがある．というのも，湿度が低い時，特に計算初期において\$\(\phi \approx 0\)の場合，\(C/\phi\)が発散し，CMDRも発散してしまう．そこで式変形して
+  
+  \begin{equation}\protect\phantomsection\label{eq:CMDR_rev}{
+  \psi = \frac{\left( (1-C) \phi +C \right)^2}
+    {A w_{\mathrm{max}} C}
+  }\end{equation}
+  
+  とする．これにより発散の可能性を減らすことができる．加えて，初期状態では流体に湿度が定義されておらず，流入してくる湿気空気がドメイン全体に広がるまで収束を待つ必要がある．発散を防ぐという面でも，収束を早めるという面でも，初期条件として流体に流入条件と同様の温度と湿度をパッチすることが有効と考えられる．
+  
+  \section{スケジュール}\label{ux30b9ux30b1ux30b8ux30e5ux30fcux30eb}
+  
+  \subsection{WP2：2026年6月1日から2026年11月30日まで}\label{wp22026ux5e746ux67081ux65e5ux304bux30892026ux5e7411ux670830ux65e5ux307eux3067}
+  
+  WP2ではFormFlex
+  HXを用いたプロトタイプを製作し，分析・測定を行う．測定自体はルツェルン応用大学で行う．このプロトタイプは現行品をFormFlex
+  HXに置き換えたものであり，二次元的なものである．既存のCADや材料，製造情報をまとめる必要がある．
+  
+  \section{疑問}\label{ux7591ux554f}
+  
+  \subsection{調査項目}\label{ux8abfux67fbux9805ux76ee}
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    従来のmenbraneで圧力差によって変形しやすいとはどれくらいの圧力差か？
+  \item
+    熱交換機において熱交換効率はどのように定義されるか？また，一般的な効率はどの程度で，理論上可能な最大の交換効率はどの程度か？
+  \item
+    FormFlex HXの特許はどこが先進的か？
+  \item
+    従来の膜はどのような素材であり，なぜ変形しやすいか？一方，FormFlex
+    HXはなぜ変形しないか？また，最小曲げ半径や許容引張り・曲げ応力はどの程度か？製造・成型方法は？
+  \item
+    各国における環境規制が本クライアントの市場制圧において重要そう．EUにおけるErP指令とは？北米におけるASHRAE90.1とは？その他，NYCECC，RLT装置に対する73\%効率要求とは？
+  \item
+    FormFlex
+    HXは細菌やウイルスを通さないとあるが，それはどの膜もそうなのでは？逆に熱以外に何を通す？
+  \item
+    現在の空調市場では熱交換器のほうがエンタルピー交換器よりも優勢らしい．どれくらいの市場レンジなのか？
+  \end{itemize}
+  
+  \subsection{Mariusに聞くこと}\label{mariusux306bux805eux304fux3053ux3068}
+  
+  \begin{itemize}
+  \tightlist
+  \item
+    ZHAW側のチームメンバーは誰か？Marius, Cristian,
+    Masayaであってるか？また，これまでは昌弥はMariusのもとで仕事していたがこのプロジェクトでもそうか？それともCristianの指示の下で進めるか？
+  \item
+    Proposalを読んでいるが，ZHAWの中での役割分担まではわからない．これは今後ZHAW内で週例MTGをしたりするのか？
+  \item
+    とりあえず今週と来週は先行研究調査に使おうと思うが大丈夫か？それともCristianに指示を仰いだ方がいいか？これまで一人で進めていたので，今回どれだけチームで協力する体制になるのかわからないことが不安．
+  \item
+    プロジェクトのフォルダが見つからなかった．まだ作成されていないのかそれともいつもとは違うディレクトリにあるのか？
+  \item
+    まずは5点の作動点の決定が重要という印象を受けた．これについてはPolyblockが指示してくるのか，それもとZHAWからも提案するのか？
+  \end{itemize}
+  
+  \section{Polyblock
+  AG社について}\label{polyblock-agux793eux306bux3064ux3044ux3066}
+  
+  1982年創業の熱交換器，エンタルピー交換器，排熱回収器などを扱うメーカー．Winterthurに拠点を置き，これらの機械及び関連部品の製造を行っている．対象はビル，病院，学校，集合住宅，向上などに向けた空調システムや排熱・CO2回収などである．最初はガレージ発のスタートアップらしい．現坐剤の従業員数は正確な値はわからないが数十人規模と推定される．
+  
+  \section{ここまでの作業メモ}\label{ux3053ux3053ux307eux3067ux306eux4f5cux696dux30e1ux30e2}
+  
+  以下、\textbf{昨日から今日までの作業ログ兼・来週再開用メモ}として整理します。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \section{膜式全熱交換器 Fluent UDF
+  デバッグまとめ}\label{ux819cux5f0fux5168ux71b1ux4ea4ux63dbux5668-fluent-udf-ux30c7ux30d0ux30c3ux30b0ux307eux3068ux3081}
+  
+  対象：水蒸気 mass flux UDF、全抵抗モデル、relaxation factor、収束安定化
+  
+  \subsection{1.
+  最初の問題意識}\label{ux6700ux521dux306eux554fux984cux610fux8b58}
+  
+  当初、膜境界で水蒸気移動をUDFで与えたところ、\texttt{continuity\ residual}
+  が大きく跳ね、高温側・低温側の \texttt{Y\_H2O}
+  が非物理的に大きく変化した。
+  
+  特に、初期条件として
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{hot side  : Y\_H2O ≈ 0.0206}
+  \NormalTok{cold side : Y\_H2O ≈ 0.0117}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  を与えているにもかかわらず、計算後に
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{Y\_H2O = 0.1 以上}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  のような値が膜近傍で出た。
+  
+  まず疑ったことは、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. H2O mass fraction の入力ミス}
+  \NormalTok{2. species mass flux の符号規約ミス}
+  \NormalTok{3. psi / beta / y\_mem の NaN}
+  \NormalTok{4. dz が小さすぎることによる過大flux}
+  \NormalTok{5. heat generationなしによるエネルギー不整合}
+  \NormalTok{6. 離散化・pseudo time・初期流れ場の影響}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  だった。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{2.
+  入力条件と物性値の確認}\label{ux5165ux529bux6761ux4ef6ux3068ux7269ux6027ux5024ux306eux78baux8a8d}
+  
+  温湿度条件から、空気中の水蒸気質量分率を再計算した。
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{27°C, RH 54\%  → Y\_H2O ≈ 0.0119}
+  \NormalTok{35°C, RH 59\%  → Y\_H2O ≈ 0.0206}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  したがって、hot側 \texttt{Y\_H2O\ ≈\ 0.02}、cold側
+  \texttt{Y\_H2O\ ≈\ 0.0117} は妥当。
+  
+  一時は \texttt{0.02} と入れるべきところを \texttt{0.2}
+  と入力した可能性を疑ったが、確認したところ入力は正しく \texttt{0.02}
+  だった。
+  
+  また、Operating Pressure は Fluent 側で
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{Operating Pressure = 101325 Pa}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  になっていることを確認した。UDF内で
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{C\_P}\OperatorTok{(}\NormalTok{c}\OperatorTok{,}\NormalTok{ t}\OperatorTok{)} \OperatorTok{+}\NormalTok{ RP\_Get\_Real}\OperatorTok{(}\StringTok{"operating{-}pressure"}\OperatorTok{)}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  として絶対圧に変換している方針は妥当。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{3. species mass flux
+  の符号規約}\label{species-mass-flux-ux306eux7b26ux53f7ux898fux7d04}
+  
+  GUIで \texttt{wall-28} と \texttt{wall-28-shadow} の mass flux
+  符号を確認した結果、当初想定していた
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{positive = outward from fluid domain}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  ではなく、実際には boundary condition としては
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{positive = into fluid domain}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  として扱う必要があると判断した。
+  
+  したがって、物理フラックスを
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j \textgreater{} 0 : hot → membrane → cold}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と定義すると、Fluentに渡す値は、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{cold side wall{-}28        : +j}
+  \NormalTok{hot side wall{-}28{-}shadow : {-}j}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  である。
+  
+  UDF内では現在、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j\_h }\OperatorTok{=} \OperatorTok{{-}} \OperatorTok{(}\NormalTok{Y\_h }\OperatorTok{{-}}\NormalTok{ Y\_c}\OperatorTok{)} \OperatorTok{/}\NormalTok{ R\_tot}\OperatorTok{;}
+  \NormalTok{j\_c }\OperatorTok{=}   \OperatorTok{(}\NormalTok{Y\_h }\OperatorTok{{-}}\NormalTok{ Y\_c}\OperatorTok{)} \OperatorTok{/}\NormalTok{ R\_tot}\OperatorTok{;}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  としており、この符号は現在の理解では正しい。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{4. NaN問題と psi
+  の式変形}\label{nanux554fux984cux3068-psi-ux306eux5f0fux5909ux5f62}
+  
+  初期のCSV出力で、一部faceにおいて
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{y\_mem\_h = NaN}
+  \NormalTok{y\_mem\_c = NaN}
+  \NormalTok{psi     = NaN}
+  \NormalTok{beta    = NaN}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  が発生した。
+  
+  原因は、相対湿度 \texttt{phi} がゼロ近傍になったとき、CMDR式の中に
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{C / phi}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  のような項があり、\texttt{phi\ =\ 0} で発散していたこと。
+  
+  これを、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{(1 {-} C) * phi + C}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  の形に式変形し、分母に \texttt{phi} が来ない形にしたことで NaN
+  は解消した。
+  
+  現在の CMDR は概ね以下：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{term }\OperatorTok{=} \OperatorTok{(}\FloatTok{1.0} \OperatorTok{{-}}\NormalTok{ C\_mem}\OperatorTok{)} \OperatorTok{*}\NormalTok{ phi }\OperatorTok{+}\NormalTok{ C\_mem}\OperatorTok{;}
+  \NormalTok{psi }\OperatorTok{=} \FloatTok{1.0e6} \OperatorTok{*}\NormalTok{ term }\OperatorTok{*}\NormalTok{ term }\OperatorTok{/}\NormalTok{ exp}\OperatorTok{(}\FloatTok{5294.0} \OperatorTok{/}\NormalTok{ T}\OperatorTok{)} \OperatorTok{/}\NormalTok{ W\_max }\OperatorTok{/}\NormalTok{ C\_mem}\OperatorTok{;}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{5.
+  旧モデル：dzベースの膜面flux}\label{ux65e7ux30e2ux30c7ux30ebdzux30d9ux30fcux30b9ux306eux819cux9762flux}
+  
+  当初のモデルでは、膜面近傍セルと膜表面値の差から、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j\_h = rho\_h D\_h (Y\_h {-} Y\_mem\_h) / dz\_h}
+  \NormalTok{j\_c = {-}rho\_c D\_c (Y\_mem\_c {-} Y\_c) / dz\_c}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  としていた。
+  
+  ここで \texttt{dz} は膜面face中心から隣接セル中心までの距離。
+  
+  確認したところ、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{dz ≈ 5e{-}6 m}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  だった。
+  
+  当初は 2 mm を100分割しているのでセル高さ20 µm、壁面から中心まで10
+  µmのはずと考えたが、実際には片側流路が1
+  mm/100分割相当になっているか、実メッシュ上で第1セル中心距離が5
+  µmになっている可能性が高いと判断した。
+  
+  この場合、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{rho D / dz ≈ 1 * 2.6e{-}5 / 5e{-}6 ≈ 5.2 kg/m2/s}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  となり、\texttt{ΔY\ =\ 0.01} 程度でも
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j ≈ 0.05 kg/m2/s}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  が出る。実際、旧モデルでは局所的に
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j = E{-}2〜E{-}1 kg/m2/s}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  が発生し、これが \texttt{Y\_H2O} の急上昇と収束悪化の主因と判断した。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{6. relaxation factor
+  の導入}\label{relaxation-factor-ux306eux5c0eux5165}
+  
+  旧モデルでは、fluxが強すぎるため、まず数値安定化として relaxation factor
+  を導入した。
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j\_used }\OperatorTok{=}\NormalTok{ FLUX\_RELAX }\OperatorTok{*}\NormalTok{ j\_model}\OperatorTok{;}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  旧モデルでは、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{FLUX\_RELAX = 0.001 → 安定}
+  \NormalTok{FLUX\_RELAX = 0.01  → 安定}
+  \NormalTok{FLUX\_RELAX = 0.1   → ある程度安定}
+  \NormalTok{FLUX\_RELAX = 1.0   → residuals高止まり、不安定}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  だった。
+  
+  この時点で、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{relaxation factor は物理係数ではなく、数値安定化・continuation用}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と整理した。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{7.
+  物理モデル改善：Sh/Nu/Leベースの全抵抗モデル}\label{ux7269ux7406ux30e2ux30c7ux30ebux6539ux5584shnuleux30d9ux30fcux30b9ux306eux5168ux62b5ux6297ux30e2ux30c7ux30eb}
+  
+  \texttt{dz}
+  に強く依存する旧モデルをやめ、物理的な境界層抵抗を入れるため、全抵抗モデルへ移行した。
+  
+  現在の基本式は、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j = (Y\_h {-} Y\_c) / R\_tot}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  ここで、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{R\_tot = R\_h + R\_m + R\_c}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  各抵抗は、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{R\_h = 1 / (rho\_h h\_m,h)}
+  \NormalTok{R\_c = 1 / (rho\_c h\_m,c)}
+  \NormalTok{R\_m = psi delta\_mem / (rho\_mem D\_mem)}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  物質伝達係数は、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{Sh = Nu Le\^{}({-}1/3)}
+  \NormalTok{h\_m = Sh D\_v / d\_h}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  としている。
+  
+  UDFでは現在、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{Sh }\OperatorTok{=}\NormalTok{ Nu }\OperatorTok{*}\NormalTok{ pow}\OperatorTok{(}\NormalTok{Le}\OperatorTok{,} \OperatorTok{{-}}\FloatTok{1.0}\OperatorTok{/}\FloatTok{3.0}\OperatorTok{);}
+  \NormalTok{k  }\OperatorTok{=}\NormalTok{ D\_v }\OperatorTok{*}\NormalTok{ Sh }\OperatorTok{/} \DecValTok{2} \OperatorTok{/}\NormalTok{ delta\_channel}\OperatorTok{;}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  としている。これは、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{d\_h = 2 * delta\_channel}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と解釈するならOK。\texttt{delta\_channel\ =\ 2\ mm}
+  をすでに水力直径として使うならここは修正が必要。
+  
+  現在の代表値では、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{R\_h, R\_c ≈ E1}
+  \NormalTok{R\_m      ≈ E2}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  であり、膜抵抗支配になっている。これは物理的には不自然ではない。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{8. 最新UDFの状態}\label{ux6700ux65b0udfux306eux72b6ux614b}
+  
+  最新の \texttt{BC\_membrane\_rev1(7).c} では、mass
+  transfer部分は全抵抗モデルに更新されている。CSV出力もBCと同じ式を使うように統合した。
+  
+  現在のmass flux本体は概ねOK。
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{R\_tot }\OperatorTok{=}\NormalTok{ func\_total\_mass\_transfer\_resistance}\OperatorTok{(}\NormalTok{rho\_h}\OperatorTok{,}\NormalTok{ rho\_c}\OperatorTok{,}\NormalTok{ k\_h}\OperatorTok{,}\NormalTok{ k\_c}\OperatorTok{,}\NormalTok{ psi}\OperatorTok{);}
+  
+  \NormalTok{j\_h }\OperatorTok{=} \OperatorTok{{-}} \OperatorTok{(}\NormalTok{y\_h2o\_h }\OperatorTok{{-}}\NormalTok{ y\_h2o\_c}\OperatorTok{)} \OperatorTok{/}\NormalTok{ R\_tot}\OperatorTok{;}
+  \NormalTok{j\_c }\OperatorTok{=}   \OperatorTok{(}\NormalTok{y\_h2o\_h }\OperatorTok{{-}}\NormalTok{ y\_h2o\_c}\OperatorTok{)} \OperatorTok{/}\NormalTok{ R\_tot}\OperatorTok{;}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  ただし、来週再開時に注意すること：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. コメントがまだ古い}
+  \NormalTok{   positive flux is outward from each fluid domain}
+  \NormalTok{   と書かれているが、実装は positive = into fluid domain}
+  
+  \NormalTok{2. heat generation側は旧モデルのまま}
+  \NormalTok{   mass transferと不整合なので、まだhookしない方がよい}
+  
+  \NormalTok{3. export\_wall\_face\_zone は現在 wall{-}28 出力専用に近い}
+  \NormalTok{   wall{-}28{-}shadowも出力するならhot/cold対応分岐を戻す}
+  
+  \NormalTok{4. コメントに全角ピリオドが残っている可能性}
+  \NormalTok{   Fluent compileで文字コード問題になるなら削除する}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{9.
+  全抵抗モデルでの計算結果}\label{ux5168ux62b5ux6297ux30e2ux30c7ux30ebux3067ux306eux8a08ux7b97ux7d50ux679c}
+  
+  全抵抗モデル導入後、明らかに旧モデルより安定した。
+  
+  特に、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{旧モデル：relaxation 0.3以上で崩れやすい}
+  \NormalTok{全抵抗モデル：relaxation 0.1〜0.3なら比較的安定}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  となった。
+  
+  ただし、relaxationなし、または高い係数ではまだ膜近傍の \texttt{Y\_H2O}
+  が大きく変化する。
+  
+  1 iterationだけでは、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{hot側 Y\_H2O は下がる方向}
+  \NormalTok{cold側 Y\_H2O は上がる方向}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  であり、方向性は正しい。
+  
+  しかし10 iteration程度回すと、条件によっては
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{cold側 Y\_H2O が 0.1以上}
+  \NormalTok{hot側 Y\_H2O も 0.05程度}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  まで上がるケースがあり、まだfluxが局所セルに対して強い可能性がある。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{10. relaxation factor
+  の再評価：全抵抗モデル版}\label{relaxation-factor-ux306eux518dux8a55ux4fa1ux5168ux62b5ux6297ux30e2ux30c7ux30ebux7248}
+  
+  全抵抗モデルで、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{relaxation = 0.1 : 安定}
+  \NormalTok{relaxation = 0.3 : 安定}
+  \NormalTok{relaxation = 0.5 : residuals悪化}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  という結果になった。
+  
+  0.5にすると、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{continuity が上昇}
+  \NormalTok{h2o residual も上昇}
+  \NormalTok{velocity / energy もじわじわ悪化}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  した。
+  
+  このため、現状では
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{0.3 が実用上の上限候補}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と考えている。
+  
+  来週試すなら、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{0.30 → 0.35 → 0.40 → 0.45 → 0.50}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  のように細かく刻む価値はある。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{11.
+  離散化条件の検討}\label{ux96e2ux6563ux5316ux6761ux4ef6ux306eux691cux8a0e}
+  
+  当初の離散化は、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{Pressure{-}Velocity Coupling : Coupled}
+  \NormalTok{Pressure                   : Second Order}
+  \NormalTok{Density                    : Second Order Upwind}
+  \NormalTok{Momentum                   : Second Order Upwind}
+  \NormalTok{h2o                        : Second Order Upwind}
+  \NormalTok{Energy                     : Second Order Upwind}
+  \NormalTok{Pseudo Time Method          : Global Time Step または Off}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  で試した。
+  
+  h2oの局所的な振動・オーバーシュートを疑い、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{h2o : First Order Upwind}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  も試したが、0.5での不安定化にはあまり改善が見られなかった。
+  
+  この結果から、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{主因は高次離散化によるspeciesオーバーシュートではなく、}
+  \NormalTok{膜面mass fluxと流れ場・密度場の連成の強さ}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と判断した。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{12. Pseudo Time Method
+  の検討}\label{pseudo-time-method-ux306eux691cux8a0e}
+  
+  Pseudo Time
+  Methodは、定常計算に仮想的な時間項を加えて安定に定常解へ近づける方法。
+  
+  試したこと：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{Pseudo Time = Local Time}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  しかし、あまり改善は見られなかった。
+  
+  したがって、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{pseudo timeの設定だけで0.5を安定化するのは難しそう}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と判断。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{13. heat generation rate
+  について}\label{heat-generation-rate-ux306bux3064ux3044ux3066}
+  
+  現時点では、heat generation rateはまだ入れていない。
+  
+  理由：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. mass transfer単体の挙動を先に安定化したい}
+  \NormalTok{2. heat generationを同時に入れると原因切り分けが難しい}
+  \NormalTok{3. 現在のheat generation UDFは旧モデル由来のjを使っており、mass transferと不整合}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  ただし、物理的には水分移動には潜熱移動が伴うため、最終的には必ず必要。
+  
+  将来入れる場合は、旧モデルの
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j\_h = rho D (Y {-} Y\_mem) / dz}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  ではなく、全抵抗モデルの
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{j = (Y\_h {-} Y\_c) / R\_tot}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と同じ \texttt{j} を使うべき。
+  
+  潜熱項は、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{q\textquotesingle{}\textquotesingle{} = j L\_w       [W/m2]}
+  \NormalTok{q\textquotesingle{}\textquotesingle{}\textquotesingle{} = j L\_w / delta\_mem  [W/m3]}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  となる。
+  
+  ただし Heat Generation Rate の符号規約は species mass flux
+  と別なので、片側ずつ検証が必要。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{14.
+  現在の作業方針}\label{ux73feux5728ux306eux4f5cux696dux65b9ux91dd}
+  
+  現時点では、heat generationは一旦無視し、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{全抵抗モデル + relaxation factor}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  で水分移動だけを安定化する方針。
+  
+  現在の暫定結論：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{0.1〜0.3 : 使える}
+  \NormalTok{0.5     : 不安定}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  次の試行として、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{UDFなしで流れ場を先に作る}
+  \NormalTok{→ その後 UDFをhook}
+  \NormalTok{→ 0.1 → 0.3 → 0.35 → 0.4 → ...}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  を試す予定。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{15.
+  流れ場初期化の検討}\label{ux6d41ux308cux5834ux521dux671fux5316ux306eux691cux8a0e}
+  
+  流れ場が未発達な状態で膜mass fluxを入れると、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{膜面からH2Oが入る}
+  \NormalTok{しかし対流で運ばれない}
+  \NormalTok{膜近傍セルに蓄積}
+  \NormalTok{Y\_H2Oが急上昇}
+  \NormalTok{continuity / density / velocityが乱れる}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  可能性がある。
+  
+  そのため、次に試すべき手順：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. UDFなし、またはmass flux = 0で計算}
+  \NormalTok{2. 本番と同じinlet速度・温度・湿度条件でinitialize}
+  \NormalTok{3. 速度場・温度場・species場を100〜300 itr程度なじませる}
+  \NormalTok{4. case/data保存}
+  \NormalTok{5. UDFをhook}
+  \NormalTok{6. relaxation = 0.1から開始}
+  \NormalTok{7. 0.3 → 0.35 → 0.4 → 0.5 と刻む}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  このテストで、
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{UDFなし予備計算後に0.5が安定する}
+  \NormalTok{→ 初期流れ場の影響が大きい}
+  
+  \NormalTok{それでも0.5が不安定}
+  \NormalTok{→ 膜mass flux境界条件そのものが主因}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  と判断できる。
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \subsection{16.
+  来週再開時のおすすめ手順}\label{ux6765ux9031ux518dux958bux6642ux306eux304aux3059ux3059ux3081ux624bux9806}
+  
+  来週は以下の順で再開するのがよい。
+  
+  \subsubsection{Step
+  1：最新UDFの整理}\label{step-1ux6700ux65b0udfux306eux6574ux7406}
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. コメントの符号規約を修正}
+  \NormalTok{2. 全角文字を削除}
+  \NormalTok{3. 未使用変数を削除}
+  \NormalTok{4. heat generation profileはhookしない}
+  \NormalTok{5. mass flux profileのみhook}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \subsubsection{Step
+  2：UDFなしでベース場作成}\label{step-2udfux306aux3057ux3067ux30d9ux30fcux30b9ux5834ux4f5cux6210}
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. mass flux UDFを外す}
+  \NormalTok{2. inlet条件は本番通り}
+  \NormalTok{3. 100〜300 itr回す}
+  \NormalTok{4. residualと速度場を確認}
+  \NormalTok{5. case/data保存}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \subsubsection{Step 3：UDF hook}\label{step-3udf-hook}
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{1. h2o\_membrane\_mass\_flux を wall{-}28 / wall{-}28{-}shadow 両方へhook}
+  \NormalTok{2. relaxation = 0.1}
+  \NormalTok{3. 50〜100 itr}
+  \NormalTok{4. CSV出力}
+  \NormalTok{5. Y\_H2O, j, R\_h, R\_m, R\_c, R\_totを確認}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \subsubsection{Step
+  4：relaxationを刻む}\label{step-4relaxationux3092ux523bux3080}
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{0.1 → 0.2 → 0.3 → 0.35 → 0.4 → 0.45 → 0.5}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  各段階で確認するもの：
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{continuity residual}
+  \NormalTok{h2o residual}
+  \NormalTok{Y\_H2O min/max}
+  \NormalTok{hot outlet Y\_H2O}
+  \NormalTok{cold outlet Y\_H2O}
+  \NormalTok{j\_c / j\_h の最大・最小・平均}
+  \NormalTok{H2O mass balance}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \subsubsection{Step 5：限界判定}\label{step-5ux9650ux754cux5224ux5b9a}
+  
+  \begin{Shaded}
+  \begin{Highlighting}[]
+  \NormalTok{0.4〜0.5でも安定}
+  \NormalTok{→ 次はheat generation整合化へ進む}
+  
+  \NormalTok{0.3以上で不安定}
+  \NormalTok{→ 現状は0.3を暫定採用し、モデル改善へ}
+  \end{Highlighting}
+  \end{Shaded}
+  
+  \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+  
+  \section{現時点の一言まとめ}\label{ux73feux6642ux70b9ux306eux4e00ux8a00ux307eux3068ux3081}
+  
+  \textbf{旧dzベースモデルは硬すぎた。Sh/Nu/Leベースの全抵抗モデルにしたことで大幅に安定化した。ただし、全抵抗モデルでもrelaxation
+  0.5ではまだ不安定で、現状では0.3程度が実用上の安定上限。次はUDFなしで流れ場を先に作ってからUDFをhookし、0.35〜0.5を再評価する。heat
+  generationはmass
+  transfer単体が安定してから、全抵抗モデルの同じjを使って実装する。}
   
   \protect\phantomsection\label{refs}
   \begin{CSLReferences}{0}{0}
-  \bibitem[\citeproctext]{ref-Zhang2001-es}
+  \bibitem[\citeproctext]{ref-Niu2001-es}
   \CSLLeftMargin{{[}1{]} }%
-  \CSLRightInline{L. Zhang, M. Shoji, Aperiodic bubble formation from a
-  submerged orifice, Chem. Eng. Sci. 56 (2001) 5371–5381.}
+  \CSLRightInline{J.L. Niu, L.Z. Zhang, Membrane-based enthalpy exchanger:
+  Material considerations and clarification of moisture resistance, J.
+  Memb. Sci. 189 (2001) 179–191.}
   
-  \bibitem[\citeproctext]{ref-Deen2000-pw}
+  \bibitem[\citeproctext]{ref-Liu2025-mz}
   \CSLLeftMargin{{[}2{]} }%
-  \CSLRightInline{N. Deen, B. Hjertager, T. Solberg, Comparison of {PIV}
-  and {LDA} measurement methods applied to the gasliquid flow in bubble
-  column, (2000).}
+  \CSLRightInline{Y. Liu, D.-C. Mo, S.-S. Lyu, Vortex-induced turbulence
+  optimized membrane enthalpy exchanger: Dynamic humidity modulation and
+  coupled heat–mass transfer enhancement, Energies 18 (2025) 2892.}
   
-  \bibitem[\citeproctext]{ref-Deen2001-ed}
+  \bibitem[\citeproctext]{ref-Al-Waked2013-nv}
   \CSLLeftMargin{{[}3{]} }%
-  \CSLRightInline{N.G. Deen, T. Solberg, B.H. Hjertager, Large eddy
-  simulation of the {Gas–Liquid} flow in a square cross-sectioned bubble
-  column, Chem. Eng. Sci. 56 (2001) 6341–6349.}
+  \CSLRightInline{R. Al-Waked, M.S. Nasif, G. Morrison, M. Behnia, {CFD}
+  simulation of air to air enthalpy heat exchanger, Energy Convers. Manag.
+  74 (2013) 377–385.}
   
-  \bibitem[\citeproctext]{ref-Yang2022-ke}
+  \bibitem[\citeproctext]{ref-Zhang2008-sa}
   \CSLLeftMargin{{[}4{]} }%
-  \CSLRightInline{H. Yang, J. Xue, L. Li, X. Li, P. Lin, Z. Zhu, Modeling
-  of bubbly flow using a combined volume of fluid and discrete bubble
-  model: Investigation on interphase forces, J. Appl. Fluid Mech. 15
-  (2022).}
+  \CSLRightInline{L. Zhang, C. Liang, L. Pei, Heat and moisture transfer
+  in application scale parallel-plates enthalpy exchangers with novel
+  membrane materials, J. Memb. Sci. 325 (2008) 672–682.}
   
-  \bibitem[\citeproctext]{ref-Xue2017-gb}
+  \bibitem[\citeproctext]{ref-Kreith1999-od}
   \CSLLeftMargin{{[}5{]} }%
-  \CSLRightInline{J. Xue, F. Chen, N. Yang, W. Ge, {Eulerian–Lagrangian}
-  simulation of bubble coalescence in bubbly flow using the spring-dashpot
-  model, Chin. J. Chem. Eng. 25 (2017) 249–256.}
+  \CSLRightInline{F. Kreith, R.F. Boehm, Heat and mass transfer, CRC
+  Press, Boca Raton, 1999.}
   
-  \bibitem[\citeproctext]{ref-Subburaj2023-bv}
+  \bibitem[\citeproctext]{ref-Rohsenow1998-gx}
   \CSLLeftMargin{{[}6{]} }%
-  \CSLRightInline{R. Subburaj, Y. Tang, N.G. Deen, An improved lift model
-  for euler-lagrange simulations of bubble columns, Chem. Eng. Sci. 265
-  (2023) 118182.}
+  \CSLRightInline{W.M. Rohsenow, J.P. Hartnett, Y.I. Cho, Handbook of heat
+  transfer, McGraw-Hill, New York, NY, 1998.}
   
-  \bibitem[\citeproctext]{ref-Wang2016-uc}
+  \bibitem[\citeproctext]{ref-Zhang1999-iz}
   \CSLLeftMargin{{[}7{]} }%
-  \CSLRightInline{Q. Wang, W. Yao, Computation and validation of the
-  interphase force models for bubbly flow, Int. J. Heat Mass Transf. 98
-  (2016) 799–813.}
+  \CSLRightInline{L.Z. Zhang, Y. Jiang, Heat and mass transfer in a
+  membrane-based energy recovery ventilator, J. Memb. Sci. 163 (1999)
+  29–38.}
   
-  \bibitem[\citeproctext]{ref-Ansys2025-qg}
+  \bibitem[\citeproctext]{ref-undated-uj}
   \CSLLeftMargin{{[}8{]} }%
-  \CSLRightInline{I. Ansys, Ansys fluent theory guide, ANSYS, Canonsburg,
-  PA, 2025.}
-  
-  \bibitem[\citeproctext]{ref-2018-nc}
-  \CSLLeftMargin{{[}9{]} }%
-  \CSLRightInline{佐々木翔平., 気泡塔内ガスホールドアップに関する研究, PhD
-  thesis, 神戸大学, 2018.}
-  
-  \bibitem[\citeproctext]{ref-1999-jx}
-  \CSLLeftMargin{{[}10{]} }%
-  \CSLRightInline{化学工学会, Henry constant table (japanese), 丸善,
-  1999.}
-  
-  \bibitem[\citeproctext]{ref-Schlegel2025-ud}
-  \CSLLeftMargin{{[}11{]} }%
-  \CSLRightInline{F. Schlegel, S. Hänsch, B. Krull, R. Meller, S.P. Kota,
-  Comparison of upper boundary treatments for bubble column simulations
-  with the two-fluid model, Exp. Comput. Multiph. Flow 7 (2025) 227–244.}
+  \CSLRightInline{外川一., 全熱交換用紙, (n.d.) 32.}
   
   \end{CSLReferences}
   
@@ -766,7 +1652,7 @@
 [INFO] [makePDF] LaTeX output
   This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
    restricted system commands enabled.
-  (c:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/input.tex
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.tex
   LaTeX2e <2025-11-01>
   L3 programming layer <2026-01-19>
    (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
@@ -1062,7 +1948,8 @@
   (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
   (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
   Couldn't patch \@startsection
-  ) (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  ) (c:/texlive/2025/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
   (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
   (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
   (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
@@ -1115,7 +2002,7 @@
   (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
   (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
   
-  Package microtype Warning: Unable to apply patch `footnote' on input line 130.
+  Package microtype Warning: Unable to apply patch `footnote' on input line 168.
   
   *geometry* driver: auto-detecting
   *geometry* detected driver: luatex
@@ -1124,67 +2011,1403 @@
   No file input.toc.
   [1{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
   
-  LaTeX Warning: Reference `fig:Water_pressure_impact' on page 2 undefined on inp
-  ut line 179.
-  
-  [2<c:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/img/Water_pressure
-  _impact.png>]
-  
-  LaTeX Warning: Reference `fig:bubble_detachment_mapping' on page 3 undefined on
-   input line 218.
+  LaTeX Warning: Reference `fig:POL_flow_schematics' on page 2 undefined on input
+   line 233.
   
   
-  Overfull \hbox (90.21516pt too wide) in paragraph at lines 218--220
-  []|\JY3/Meiryo(0)/m/n/10 オ |リ |フ |ィ |ス \TU/TeXGyreTermes(0)/m/n/10 Re
-   |\JY3/Meiryo(0)/m/n/10 数 |お |よ |び |無 |次 |元 |体 |積 |の |マ |
-  ッ |プ |を \TU/TeXGyreTermes(0)/m/n/10 Fig. []|\JY3/Meiryo(0)/m/n/10 に |
-  示 |す \TU/TeXGyreTermes(0)/m/n/10 [1][] [] 
-  
-  LaTeX Warning: Reference `eq:def_bubble_volume' on page 3 undefined on input li
-  ne 222.
-  
-  [3<c:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/img/bubble_detachm
-  ent_mapping.png>]
-  
-  LaTeX Warning: Reference `fig:interphase_forces_in_bubble_flow' on page 4 undef
-  ined on input line 242.
-  
-  [4<c:/Users/Masaya/AppData/Local/Temp/media-50af94e00deb067a/img/Interphase_for
-  ces_in_bubble_flow.png>] [5]
-  
-  LaTeX Warning: Reference `eq:henry' on page 6 undefined on input line 368.
+  LaTeX Warning: Reference `eq:eq:humid_exchange_eff' on page 2 undefined on inpu
+  t line 266.
   
   
-  LaTeX Warning: Reference `eq:Henry_t' on page 6 undefined on input line 368.
+  LaTeX Warning: Reference `eq:governing_eq_1' on page 2 undefined on input line 
+  278.
+  
+  [2<c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_flow_schem
+  atics.png>]
+  
+  LaTeX Warning: Reference `eq:eq:governing_eq_1' on page 3 undefined on input li
+  ne 286.
+  
+  
+  LaTeX Warning: Reference `eq:continuity_flow' on page 3 undefined on input line
+   292.
+  
+  
+  LaTeX Warning: Reference `eq:continuity_flow_i' on page 3 undefined on input li
+  ne 316.
+  
+  [3]
+  
+  LaTeX Warning: Reference `eq:phi_to_omega' on page 4 undefined on input line 35
+  5.
+  
+  
+  LaTeX Warning: Reference `fig:POL_sorption_curve' on page 4 undefined on input 
+  line 381.
+  
+  [4]
+  
+  LaTeX Warning: Reference `eq:phi_to_omega' on page 5 undefined on input line 41
+  3.
+  
+  [5<c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_sorption_c
+  urve.png>]
+  
+  LaTeX Warning: Reference `eq:vapor_flux_in_membrane' on page 6 undefined on inp
+  ut line 423.
+  
+  
+  LaTeX Warning: Reference `eq:moisture_resistance' on page 6 undefined on input 
+  line 423.
+  
+  
+  LaTeX Warning: Reference `eq:CMDR_rev' on page 6 undefined on input line 423.
+  
+  
+  LaTeX Warning: Reference `eq:flux_equ' on page 6 undefined on input line 428.
+  
+  
+  LaTeX Warning: Reference `eq:fick_law' on page 6 undefined on input line 428.
+  
+  
+  LaTeX Warning: Reference `eq:vapor_flux_in_membrane_rev' on page 6 undefined on
+   input line 428.
+  
+  
+  LaTeX Warning: Reference `eq:flux_equ' on page 6 undefined on input line 430.
   
   [6]
   
-  LaTeX Warning: Reference `eq:dC_dt' on page 7 undefined on input line 370.
+  LaTeX Warning: Reference `eq:omega_me' on page 7 undefined on input line 500.
   
   
-  LaTeX Warning: Reference `eq:Sh' on page 7 undefined on input line 418.
+  LaTeX Warning: Reference `eq:omega_ms' on page 7 undefined on input line 500.
   
-  [7]
   
-  ! Package amsmath Error: \begin{aligned} allowed only in math mode.
+  LaTeX Warning: Reference `eq:eq:energy_conservation' on page 7 undefined on inp
+  ut line 542.
   
-  See the amsmath package documentation for explanation.
-  Type  H <return>  for immediate help.
-   ...                                              
-                                                    
-  l.438 R
-         e &= \frac{\rho_{\mathrm{L}} |u_{\mathrm{G}} - u_{\mathrm{L}}| d}{\mu...
+  [7] [8]
   
-   34461 words of node memory still in use:
-     75 hlist, 3 vlist, 253 rule, 2 disc, 8 local_par, 1 dir, 8 math, 353 glue, 1
-  4 kern, 55 penalty, 1 sub_mlist, 1 margin_kern, 329 glyph, 11777 attribute, 65 
-  glue_spec, 1096 attribute_list, 1 if_stack, 3 write, 38 user_defined, 3 pdf_des
-  t, 2 pdf_colorstack nodes
-     avail lists: 1:47,2:52364,3:467,4:245,5:168,6:26,7:9675,8:77,9:4417,10:52,11
-  :49
-  !  ==> Fatal error occurred, no output PDF file produced!
+  LaTeX Warning: Reference `eq:D_in_air' on page 9 undefined on input line 587.
+  
+  
+  LaTeX Warning: Reference `sec:heat-transfer' on page 9 undefined on input line 
+  622.
+  
+  [9]
+  
+  LaTeX Warning: Reference `eq:moisture_resistance' on page 10 undefined on input
+   line 632.
+  
+  
+  LaTeX Warning: Reference `eq:eq:Sh_number' on page 10 undefined on input line 6
+  32.
+  
+  [10]
+  
+  LaTeX Warning: Reference `sec:analytical_assessment' on page 11 undefined on in
+  put line 690.
+  
+  [11]
+  
+  LaTeX Warning: Reference `eq:CMDR' on page 12 undefined on input line 730.
+  
+  [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22]
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
+  
+  LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+  
+  )
+   3782 words of node memory still in use:
+     11 hlist, 2 vlist, 7 rule, 1 local_par, 5 glue, 4 kern, 2 penalty, 3 glyph, 
+  1393 attribute, 65 glue_spec, 139 attribute_list, 1 write, 14 user_defined node
+  s
+     avail lists: 1:31,2:65810,3:479,4:357,5:252,6:58,7:8669,8:93,9:3737,10:52,11
+  :164
+  <c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.otf><c:/t
+  exlive/2025/texmf-dist/fonts/opentype/public/lm/lmsans10-regular.otf><c:/texliv
+  e/2025/texmf-dist/fonts/opentype/public/lm-math/latinmodern-math.otf><c:/Window
+  s/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/
+  texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm-
+  math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex
+  -gyre/texgyretermes-bold.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haran
+  oaji/HaranoAjiGothic-Medium.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive/2025/t
+  exmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
+  Output written on input.pdf (22 pages, 738238 bytes).
+  Transcript written on input.log.
+[INFO] [makePDF] Rerun needed
+  LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+  TOC is present
+[INFO] [makePDF] LaTeX run number 2
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux
+  
+  LaTeX Warning: Label `eq:CMDR_rev' multiply defined.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 168.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.toc [1{c:/texl
+  ive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]) [2] [3<c:/Users/Masaya
+  /AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_flow_schematics.png>]
+  
+  LaTeX Warning: Reference `eq:eq:humid_exchange_eff' on page 4 undefined on inpu
+  t line 266.
+  
+  
+  LaTeX Warning: Reference `eq:eq:governing_eq_1' on page 4 undefined on input li
+  ne 286.
+  
+  [4] [5] [6<c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_so
+  rption_curve.png>] [7] [8]
+  
+  LaTeX Warning: Reference `eq:eq:energy_conservation' on page 9 undefined on inp
+  ut line 542.
+  
+  [9] [10]
+  
+  LaTeX Warning: Reference `eq:eq:Sh_number' on page 11 undefined on input line 6
+  32.
+  
+  [11]
+  
+  LaTeX Warning: Reference `sec:analytical_assessment' on page 12 undefined on in
+  put line 690.
+  
+  [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23]
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
+  
+  LaTeX Warning: There were multiply-defined labels.
+  
+  )
+   3782 words of node memory still in use:
+     11 hlist, 2 vlist, 7 rule, 1 local_par, 5 glue, 4 kern, 2 penalty, 3 glyph, 
+  1393 attribute, 65 glue_spec, 139 attribute_list, 1 write, 14 user_defined node
+  s
+     avail lists: 1:53,2:65810,3:618,4:756,5:274,6:135,7:7218,8:93,9:3066,10:52,1
+  1:164
+  <c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.otf><c:/t
+  exlive/2025/texmf-dist/fonts/opentype/public/lm-math/latinmodern-math.otf><c:/W
+  indows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-
+  gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/publi
+  c/tex-gyre/texgyretermes-bold.otf><c:/texlive/2025/texmf-dist/fonts/opentype/pu
+  blic/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm/lmsans10-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haran
+  oaji/HaranoAjiGothic-Medium.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive/2025/t
+  exmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
+  Output written on input.pdf (23 pages, 747521 bytes).
   Transcript written on input.log.
 [INFO] [makePDF] Rerun needed
   TOC is present
-[INFO] [makePDF] LaTeX run number 2
-[INFO] ^C
+[INFO] [makePDF] LaTeX run number 3
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux
+  
+  LaTeX Warning: Label `eq:CMDR_rev' multiply defined.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 168.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.toc [1{c:/texl
+  ive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]) [2] [3<c:/Users/Masaya
+  /AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_flow_schematics.png>]
+  
+  LaTeX Warning: Reference `eq:eq:humid_exchange_eff' on page 4 undefined on inpu
+  t line 266.
+  
+  
+  LaTeX Warning: Reference `eq:eq:governing_eq_1' on page 4 undefined on input li
+  ne 286.
+  
+  [4] [5] [6<c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_so
+  rption_curve.png>] [7] [8]
+  
+  LaTeX Warning: Reference `eq:eq:energy_conservation' on page 9 undefined on inp
+  ut line 542.
+  
+  [9] [10]
+  
+  LaTeX Warning: Reference `eq:eq:Sh_number' on page 11 undefined on input line 6
+  32.
+  
+  [11]
+  
+  LaTeX Warning: Reference `sec:analytical_assessment' on page 12 undefined on in
+  put line 690.
+  
+  [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23]
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
+  
+  LaTeX Warning: There were multiply-defined labels.
+  
+  )
+   3782 words of node memory still in use:
+     11 hlist, 2 vlist, 7 rule, 1 local_par, 5 glue, 4 kern, 2 penalty, 3 glyph, 
+  1393 attribute, 65 glue_spec, 139 attribute_list, 1 write, 14 user_defined node
+  s
+     avail lists: 1:53,2:65810,3:617,4:739,5:274,6:135,7:7218,8:93,9:3066,10:52,1
+  1:164
+  <c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.otf><c:/t
+  exlive/2025/texmf-dist/fonts/opentype/public/lm-math/latinmodern-math.otf><c:/W
+  indows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-
+  gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/publi
+  c/tex-gyre/texgyretermes-bold.otf><c:/texlive/2025/texmf-dist/fonts/opentype/pu
+  blic/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm/lmsans10-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haran
+  oaji/HaranoAjiGothic-Medium.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive/2025/t
+  exmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
+  Output written on input.pdf (23 pages, 747525 bytes).
+  Transcript written on input.log.
+[INFO] [makePDF] Rerun needed
+  TOC is present
+[INFO] [makePDF] LaTeX run number 4
+[INFO] [makePDF] LaTeX output
+  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
+   restricted system commands enabled.
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.tex
+  LaTeX2e <2025-11-01>
+  L3 programming layer <2026-01-19>
+   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
+  Document Class: ltjsarticle 2025-05-26 ltjsclasses 
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-core.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexbase/luatexbase.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/ctablestack/ctablestack.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+  (c:/texlive/2025/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+  (c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/everyhook/everyhook.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/svn-prov/svn-prov.sty))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-base.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltj-latex.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjfont.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/tuenc.def))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjdefs.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujisv.lua)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/jfm-ujis.lua))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjcore.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-luatex.def)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-atbegshi.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty))))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/luatexja-compat.sty))
+  (c:/texlive/2025/texmf-dist/tex/platex/jsclasses/jslogo.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+  For additional information on amsmath, use the `?' option.
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-fontspec.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+  (c:/texlive/2025/texmf-dist/tex/lualatex/lualatex-math/lualatex-math.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty)
+   (c:/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/upquote/upquote.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-luatex.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basicmath' on input line 75.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `12\jsc@mpt '
+  (microtype)                in font set `basictext' on input line 82.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `9\jsc@mpt '
+  (microtype)                in font set `footnotesize' on input line 92.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `8\jsc@mpt '
+  (microtype)                in font set `scriptsize' on input line 97.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  
+  Package microtype Warning: Could not parse font size `10\jsc@mpt '
+  (microtype)                in font set `normalfont' on input line 100.
+  
+  )) (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-microtype.sty
+  
+  Package luatexja Warning: LuaTeX-ja's patch against the microtype package 
+  (luatexja)                (lltjp-microtype.sty, 2019-11-08) may not work.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/latex/parskip/parskip.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+  Couldn't patch \@startsection
+  ) (c:/texlive/2025/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/tools/calc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/footnotehyper/footnotehyper.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec.sty
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/addons/luatexja-fontspec-29e.st
+  y)) (c:/texlive/2025/texmf-dist/tex/latex/mhchem/mhchem.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/chemgreek/chemgreek.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty)
+  
+  Package caption Warning: Unknown document class (or package),
+  (caption)                standard defaults will be used.
+  See the caption package documentation for explanation.
+  
+  (c:/texlive/2025/texmf-dist/tex/latex/caption/ltcaption.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+  (c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+  (c:/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+  (c:/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+  (c:/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/hyperref/hluatex.def
+  (c:/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+  (c:/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+  (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+  (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
+  (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux
+  
+  LaTeX Warning: Label `eq:CMDR_rev' multiply defined.
+  
+  ) (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+  [Loading MPS to PDF converter (version 2006.09.02).]
+  ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd)
+  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd)
+  
+  Package microtype Warning: Unable to apply patch `footnote' on input line 168.
+  
+  *geometry* driver: auto-detecting
+  *geometry* detected driver: luatex
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+  (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.toc [1{c:/texl
+  ive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]) [2] [3<c:/Users/Masaya
+  /AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_flow_schematics.png>]
+  
+  LaTeX Warning: Reference `eq:eq:humid_exchange_eff' on page 4 undefined on inpu
+  t line 266.
+  
+  
+  LaTeX Warning: Reference `eq:eq:governing_eq_1' on page 4 undefined on input li
+  ne 286.
+  
+  [4] [5] [6<c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/img/POL_so
+  rption_curve.png>] [7] [8]
+  
+  LaTeX Warning: Reference `eq:eq:energy_conservation' on page 9 undefined on inp
+  ut line 542.
+  
+  [9] [10]
+  
+  LaTeX Warning: Reference `eq:eq:Sh_number' on page 11 undefined on input line 6
+  32.
+  
+  [11]
+  
+  LaTeX Warning: Reference `sec:analytical_assessment' on page 12 undefined on in
+  put line 690.
+  
+  [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23]
+  (c:/Users/Masaya/AppData/Local/Temp/media-572a39cc8b91e7e2/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
+  
+  LaTeX Warning: There were multiply-defined labels.
+  
+  )
+   3782 words of node memory still in use:
+     11 hlist, 2 vlist, 7 rule, 1 local_par, 5 glue, 4 kern, 2 penalty, 3 glyph, 
+  1393 attribute, 65 glue_spec, 139 attribute_list, 1 write, 14 user_defined node
+  s
+     avail lists: 1:53,2:65810,3:617,4:739,5:274,6:135,7:7218,8:93,9:3066,10:52,1
+  1:164
+  <c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.otf><c:/t
+  exlive/2025/texmf-dist/fonts/opentype/public/lm-math/latinmodern-math.otf><c:/W
+  indows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-
+  gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/publi
+  c/tex-gyre/texgyretermes-bold.otf><c:/texlive/2025/texmf-dist/fonts/opentype/pu
+  blic/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/
+  lm/lmsans10-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haran
+  oaji/HaranoAjiGothic-Medium.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive/2025/t
+  exmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
+  Output written on input.pdf (23 pages, 747525 bytes).
+  Transcript written on input.log.
+[WARNING] [makePDF] LaTeX Warning: Label `eq:CMDR_rev' multiply defined.
+[WARNING] [makePDF] LaTeX Warning: Reference `eq:eq:humid_exchange_eff' on page
+  4 undefined on input line 266.
+[WARNING] [makePDF] LaTeX Warning: Reference `eq:eq:governing_eq_1' on page 4
+  undefined on input line 286.
+[WARNING] [makePDF] LaTeX Warning: Reference `eq:eq:energy_conservation' on page
+  9 undefined on input line 542.
+[WARNING] [makePDF] LaTeX Warning: Reference `eq:eq:Sh_number' on page 11
+  undefined on input line 632.
+[WARNING] [makePDF] LaTeX Warning: Reference `sec:analytical_assessment' on page
+  12 undefined on input line 690.
+[WARNING] [makePDF] LaTeX Warning: There were undefined references.
+[WARNING] [makePDF] LaTeX Warning: There were multiply-defined labels.
