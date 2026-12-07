@@ -37,6 +37,7 @@ lstPrefix: "Code "
 - [追加対策](#追加対策)
 - [メモ](#メモ)
 - [Destinusへの質問](#destinusへの質問)
+- [APPENDIX A: SO2の吸収](#appendix-a-so2の吸収)
 
 
 # プロジェクト概要
@@ -212,3 +213,111 @@ Water injectorは主に二つの目的で使用される．１）プルーム温
 
 # Destinusへの質問
 * 酸性ミストの生成を防ぐため，水にカルシウムを混ぜるとの記述を見つけた．現状想定しているのはこのようなアルカリ性の水か，それとも純水か．
+
+# APPENDIX A: SO2の吸収
+HClのような酸性気体の水への吸収について，より多くの研究があるSO2を代表例として平衡状態における吸収を考える．酸性気体の水への吸収には物理吸収と電離の2つの物理現象を考える．それぞれの化学式は
+
+$$
+\mathrm{SO_2(g)\rightleftharpoons SO_2(aq)}
+$${#ceq:SO2_absorption}
+
+$$
+\mathrm{SO_2(aq)+H_2O\rightleftharpoons H^+ + HSO_3^-}
+$${#ceq:SO2_ionization1}
+
+である．ここで[@ceq:SO2_absorption]は物理吸収，[@ceq:SO2_ionization1]は第一電離を表し，第二電離以降はここでは考えない．さて，物理吸収はヘンリー則により表される．すなわち，ヘンリー定数 $k_{\mathrm{H}}$ をもちいて
+
+$$
+[\mathrm{SO_2}]_{\mathrm{aq}}=k_H \; p_{\mathrm{SO_2}}
+$$[eq:SO2_henry_equ]
+
+である．ここで $[\mathrm{SO_2}]_{\mathrm{aq}}$ は平衡状態の溶液中のSO2モル濃度, $p_{\mathrm{SO_2}}$ は気相側のSO2分圧である．一方，第一電離は平衡時の液相内モル濃度は以下の関係にある．
+
+$$
+K_1=
+\frac{[\mathrm{HSO_3^-}][\mathrm{H^+}]}
+{[\mathrm{SO_2}]_{\mathrm{aq}}}
+$${eq:SO2_ionization1}
+
+ここで $[\mathrm{X}]$ は分子Xのモル濃度であり，単位は一般に $[\mathrm{mol-SO_2/L-solution}]$ である．もちろん適切な単位変換により $[\mathrm{mol-SO_2/kg-solution}]$ とも表される．式[@ceq:SO2_ionization1]から平衡状態においては $[\mathrm{H^+}] = [\mathrm{HSO_3^-}]$ であることから式[@eq:SO2_ionization1]は
+
+$$
+[\mathrm{HSO_3^-}] = \sqrt{K_1 [\mathrm{SO_2}]_{\mathrm{aq}}}
+$${eq:SO2_ionization1_ver2}
+
+となる．したがって，水に吸収される分子Sの量（ $\mathrm{SO_2}$ ではないことに注意）は
+
+$$
+\begin{aligned}
+[\mathrm{S}] &= [\mathrm{SO_2}]_{\mathrm{aq}} + [\mathrm{HSO_3^-}] \\
+&= k_H \; p_{\mathrm{SO_2}} + \sqrt{K_1 k_H \; p_{\mathrm{SO_2}}}
+\end{aligned}
+$${#eq:absorbed_S}
+
+となる．ここでヘンリー係数 $k_{\mathrm{H}}$ や電離係数 $K_1$ はいくつかのモデルが提案されている．例えばRabeら[@Rabe1963-az]は1963年に以下の式を提案している．
+
+$$
+k_{\mathrm{H}} = \exp \left(\frac{2851.1}{T} - 9.3795 \right)
+$${eq:Rabe_Henry_constant}
+
+$$
+K_1 = \exp \left(\frac{1972.5}{T} - 10.9670 \right)
+$${eq:Rabe_K1}
+
+また，Amedeoら[@Amoresano2023-vm]は以下の式を使用している．
+
+$$
+k_{\mathrm{H}} = \frac{7.1 \times 10^{-4}}{RT} \exp \left(\frac{3145}{T}\right) [\mathrm{mol \; atm / L}]
+$${eq:Amedeo_Henry_constant}
+
+$$
+K_1 = 1.9 \times 10^{-5} \exp \left(\frac{2022}{T} \right) [\mathrm{kmol/ m^3}]
+$${eq:Amedeo_K1}
+
+いずれの表式においても二つの係数は液相温度 $T$ の関数となっていることが分かる．ここではAmedeoらの表式を用いるとして，単位をそろえる． $R$ はグローバル気体定数であり， $R = 8310 \; [\mathrm{Pa \; L / K \; mol}] = 0.0820574 \;  [\mathrm{atm \; L / K \; mol}]$ なので
+
+$$
+\begin{aligned}
+k_{\mathrm{H}}
+&= \frac{7.1 \times 10^{-4}}{RT} \exp \left(\frac{3145}{T}\right) \; [\mathrm{mol / atm \; L}] \\
+&= \frac{8.65248 \times 10^{-3}}{T} \exp \left(\frac{3145}{T} \right) \; [\mathrm{mol / atm \; L}] \\
+&= \frac{8.65248}{T} \exp \left(\frac{3145}{T} \right) \; [\mathrm{mol / atm \; m^3}]
+\end{aligned}
+$${eq:Amedeo_Henry_constant_ver2}
+
+および
+
+$$
+\begin{aligned}
+K_1
+&= 1.9 \times 10^{-5} \exp \left(\frac{2022}{T} \right) \; [\mathrm{kmol/ m^3}]\\
+&= 1.9 \times 10^{-2} \exp \left(\frac{2022}{T} \right) \; [\mathrm{mol/ m^3}]
+\end{aligned}
+$${eq:Amedeo_K1_ver2}
+
+となる．したがって，平衡状態における水に吸収される $S$ の量は式[@eq:eq:absorbed_S]から
+
+$$
+\begin{aligned}
+[\mathrm{S}]
+&= [\mathrm{SO_2}]_{\mathrm{aq}} + [\mathrm{HSO_3^-}] \\
+&= k_H \; p_{\mathrm{SO_2}} + \sqrt{K_1 k_H \; p_{\mathrm{SO_2}}}\\
+&= \frac{8.5248 p_{\mathrm{SO_2}}}{T}
+\exp\left(\frac{3145}{T}\right) 
++\sqrt{
+\frac{0.164397 p_{\mathrm{SO_2}}}{T}
+\exp\left(\frac{5167}{T}\right)
+}
+\end{aligned}
+$${#eq:absorbed_S2}
+となる．ただし単位は $[\mathrm{mol-SO_2/m3-H_2O}]$ である．また，式中で $p_{\mathrm{SO_2}}$の単位は $\mathrm{atm}$ であることに注意する．したがって，平衡状態においてはSの吸収量は気相側SO2分圧および液相温度で決定されることがわかる．
+
+式[@eq:absorbed_S2]での計算結果および実測データ[@1999-jx]との比較をそれぞれ[@fig:calculated_absorbed_SO2]および[@fig:Relative_error]に示す．20度における最低分圧では59 \% と大きなエラーがあるが，それ以外の区間では±10 \% 程度に収まっており，十分に良い精度であると言える．
+
+![Calculated absorbed SO2 mass by water.](img_Destinus/APPENDIX_Calculated_SO2_absorption.png){#fig:calculated_absorbed_SO2}
+
+![Relative error of calculated SO2 mass fraction against measured data.](img_Destinus/APPENDIX_Error_absorbed_SO2.png){#fig:Relative_error}
+
+ここまでに述べたSO2吸収モデルは完全な平衡状態を仮定しており，平衡に達するまでの時間は別途議論が必要である．Saboniら[@Saboni2001-wc]は垂直風洞を用いて，直径5.76 mmの液滴を浮遊させることで長時間の液滴中のSO2の濃度変化を実験的に調べた．これにより，平衡状態の値が実験的に求められている．ただし，本実験の温度は10度程度であり，本プロジェクトで主としている100度程度の温度ではないことに注意する．本モデルと実験結果との比較を[@fig:comparison_with_measurement]に示す．図より，いずれの場合も平衡状態ではよく結果を推定できていることが分かる．実験平均値との相対誤差はそれぞれのケースで16.4%と17.2%であり，本モデルがSO2の吸収量を過大評価する傾向にあることが分かる．
+
+![Comparison of SO2 mole concentration at equilibrium state between measurement data and estimated number.](img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png){#fig:comparison_with_measurement}
