@@ -41,6 +41,7 @@ lstPrefix: "Code "
 - [メモ](#メモ)
 - [Destinusへの質問](#destinusへの質問)
 - [APPENDIX A: SO2の吸収](#appendix-a-so2の吸収)
+- [APPENDIX B: SO2とHClの違い](#appendix-b-so2とhclの違い)
 
 
 # プロジェクト概要
@@ -228,7 +229,7 @@ $$
 \mathrm{SO_2(aq)+H_2O\rightleftharpoons H^+ + HSO_3^-}
 $${#eq:SO2_ch_ionization1}
 
-である．ここで[@eq:SO2_ch_absorption]は物理吸収，[@eq:SO2_ch_ionization1]は第一電離を表し，第二電離以降はここでは考えない．さて，物理吸収はヘンリー則により表される．すなわち，ヘンリー定数 $k_{\mathrm{H}}$ をもちいて
+である．ここで[@eq:SO2_ch_absorption]は物理吸収，[@eq:SO2_ch_ionization1]は第一電離を表し，第二電離以降は無視できる程度である．さて，物理吸収はヘンリー則により表される．すなわち，ヘンリー定数 $k_{\mathrm{H}}$ をもちいて
 
 $$
 [\mathrm{SO_2}]_{\mathrm{aq}}=k_H \; p_{\mathrm{SO_2}}
@@ -325,3 +326,8 @@ $${#eq:absorbed_S2}
 ここまでに述べたSO2吸収モデルは完全な平衡状態を仮定しており，平衡に達するまでの時間は別途議論が必要である．Saboniら[@Saboni2001-wc]は垂直風洞を用いて，直径5.76 mmの液滴を浮遊させることで長時間の液滴中のSO2の濃度変化を実験的に調べた．これにより，平衡状態の値が実験的に求められている．ただし，本実験の温度は10度程度であり，本プロジェクトで主としている100度程度の温度ではないことに注意する．本モデルと実験結果との比較を[@fig:comparison_with_measurement]に示す．図より，いずれの場合も平衡状態ではよく結果を推定できていることが分かる．実験平均値との相対誤差はそれぞれのケースで16.4%と17.2%であり，本モデルがSO2の吸収量を過大評価する傾向にあることが分かる．
 
 ![Comparison of SO2 mole concentration at equilibrium state between measurement data and estimated number.](img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png){#fig:comparison_with_measurement}
+
+# APPENDIX B: SO2とHClの違い
+SO2はHClに比べて水への溶解度が小さく，理想希薄溶液として扱われる．[@eq:SO2_ionization1]で表される電離定数 $K_{\mathrm{a}}$ （電離の第一，第二などを考えない一般化のために添え字を変えている）は酸解離定数などとも呼ばれ，本来はある化学種 $i$ の活量 $a_i$ により定義される．ただし，SO2のように希薄溶液であればこの活量 $a_i$ はモル濃度により近似される．[@eq:SO2_ionization1]はこの希薄溶液仮定の結果としてモル濃度で表されている．これは溶質（水溶液であればH2O ）の活量が $a_\mathrm{H_2O} \approx 1$ ということである．一方のHClはSO2に比べて溶解度が大きく，希薄溶液仮定が成立しない．そのため，この活量を正しく理解する必要がある．
+
+さて，電離定数 $K_{\mathrm{a}}$ は対数表示により $\mathrm{p} K_{\mathrm{a}}$ が用いられる．$\mathrm{p} K_{\mathrm{a}} < 0$で強酸であり，HClは常温で $\mathrm{p} K_{\mathrm{HCl}} \approx -7$ なので強酸である．ただし，特に強酸の値は求めることが難しく，文献によって値が異なる．また，強酸は水中で水平化されるために電離定数の絶対値そのものの重要性は低い．ちなみにSO2は $\mathrm{p} K_{\mathrm{SO_2}} \approx 1.8$ 程度であり弱酸である．
