@@ -26,11 +26,17 @@ eqnPrefix: "Eq."
 tblPrefix: "Table "
 lstPrefix: "Code "
 ---
+
+::: {.no-pdf}
 - [プロジェクト概要](#プロジェクト概要)
   - [参考文献](#参考文献)
 - [プルーム中汚染物質とその除去](#プルーム中汚染物質とその除去)
   - [HClの除去](#hclの除去)
     - [HCl除去に必要な水量の概算](#hcl除去に必要な水量の概算)
+    - [化学平衡時におけるHClの吸収量](#化学平衡時におけるhclの吸収量)
+      - [近似式 $y\_{\\mathrm{HCl}} = f(T, p\_{\\mathrm{HCl}})$ の取得](#近似式-y_mathrmhcl--ft-p_mathrmhcl-の取得)
+      - [近似式 $y\_{\\mathrm{HCl}} = f(T, p\_{\\mathrm{HCl}})$ の確認](#近似式-y_mathrmhcl--ft-p_mathrmhcl-の確認)
+      - [最終的な近似式 $y\_{\\mathrm{HCl}} = f(T, p\_{\\mathrm{HCl}})$](#最終的な近似式-y_mathrmhcl--ft-p_mathrmhcl)
   - [Al2O3の除去](#al2o3の除去)
 - [システム設計](#システム設計)
   - [ダクト断面積](#ダクト断面積)
@@ -40,9 +46,13 @@ lstPrefix: "Code "
 - [追加対策](#追加対策)
 - [メモ](#メモ)
 - [Destinusへの質問](#destinusへの質問)
-- [APPENDIX A: SO2の吸収](#appendix-a-so2の吸収)
-- [APPENDIX B: SO2とHClの違い](#appendix-b-so2とhclの違い)
+- [APPENDIX](#appendix)
+  - [APPENDIX A: SO2の吸収](#appendix-a-so2の吸収)
+  - [APPENDIX B: SO2とHClの違い](#appendix-b-so2とhclの違い)
+  - [APPENDIX C: HClの物理吸収](#appendix-c-hclの物理吸収)
+- [References](#references)
 
+:::
 
 # プロジェクト概要
 本プロジェクトはDestinus社の固体ロケットモータの地上燃焼試験設備の環境適合性および運用安全性を確認することを主目的とする．確認方法として文献調査，0次元モデル解析，および2D/3D CFD解析が想定される．具体的な検討課題として以下が挙げられる．
@@ -70,46 +80,120 @@ HClは非常に高い水溶性を持つため，純水によってHClを吸収�
 
 ![Ejected water ratio vs. plume density, temperature, and velocity](img_Destinus/Rw_parameters.png){#fig:Rw_parameters}
 
-クエンチング部出口，すなわちスクラブ入口では蒸発した水蒸気の影響でノズル出口と比べてかなりHCl分圧が低下している．スクラブ入口での液相，気相それぞれのHClモル濃度を $x$ ， $y$ とし，添え字にinとoutを用いることとする．入口での気相HCl濃度 $y_{\mathrm{in}}$ のうち除去率を $\eta$ とすれば出口での気相HCl濃度は $y_{\mathrm{out}} = \eta y_{\mathrm{in}}$ である．このとき，HClの気液平衡曲線から出口での液相HCl濃度 $x_{\mathrm{out}} も求められる．この入口・出口でのx,yを結んだ直線の傾きが最小の気相-液相比になる．これを図に整理すれば[@fig:HCL_removal_barbarika]となる．仮にスクラバ入口でx = 0.0，y = 0.024，スクラバ出口でy = 9.6E-5を仮定すればx = 0.006であり，直線の傾きは3.62となる．以上からスクラバ出口での液相HCl濃度が分かり，必要水量が概算される．Barbarikaらの概算ではスクラブ部ではinletの99.6 \% のHClを除去する仮定で $R_{\mathrm{w},>2} = 8.8$ とされている．
+クエンチング部出口，すなわちスクラブ入口では蒸発した水蒸気の影響でノズル出口と比べてかなりHCl分圧が低下している．スクラブ入口での液相，気相それぞれのHClモル濃度を $x$ ， $y$ とし，添え字にinとoutを用いることとする．入口での気相HCl濃度 $y_{\mathrm{in}}$ のうち除去率を $\eta$ とすれば出口での気相HCl濃度は $y_{\mathrm{out}} = \eta y_{\mathrm{in}}$ である．このとき，HClの気液平衡曲線から出口での液相HCl濃度 $x_{\mathrm{out}}$ も求められる．この入口・出口でのx,yを結んだ直線の傾きが最小の気相-液相比になる．これを図に整理すれば[@fig:HCL_removal_barbarika]となる．仮にスクラバ入口でx = 0.0，y = 0.024，スクラバ出口でy = 9.6E-5を仮定すればx = 0.006であり，直線の傾きは3.62となる．以上からスクラバ出口での液相HCl濃度が分かり，必要水量が概算される．Barbarikaらの概算ではスクラブ部ではinletの99.6 \% のHClを除去する仮定で $R_{\mathrm{w},>2} = 8.8$ とされている．
 
 ![Mole fraction of HCl in liquid and gas phase. The dotted line is an equilibrium curve of HCl at T = 100 degC and P = 0.9 atm.](img_Destinus/HCL_removal_barbarika.png){#fig:HCL_removal_barbarika}
 
+### 化学平衡時におけるHClの吸収量
+#### 近似式 $y_{\mathrm{HCl}} = f(T, p_{\mathrm{HCl}})$ の取得
+ここではより詳細なHClの水への吸収を考える．目標は平衡時における液滴内のHCl質量分率 $y_{\mathrm{HCl}} \; [\mathrm{kg-HCl/ kg-H_2O}]$ を気相HCl分圧 $p_{\mathrm{HCl}}$ および液滴温度 $T$ の関数として表すことである．ただし，液相温度は気相温度と同じと仮定する．さて，詳細は後述するが，HClは強酸であり，その液滴への溶解量のモデル化は難しい．物理吸収されたHClが液滴内で即座に電離し水平化するためである．したがって，ここでは物理モデルによる表現は諦め，先行研究によるデータをもとに近似関数を求める．近似関数を求めるための教師データセットを[@tbl:HCl_training]および[@fig:HCl_training]に示す．
 
-さて，ここからはHClの液滴への吸収を考える．気相のHClの液滴水への吸収は境膜モデルで考えることができる．すなわち，HClのモル流量 $N$ は総括移動係数 $k_{\mathrm{g}}$ ，プルーム中のHCl分圧を $p_{\mathrm{g}}$ ，HClの飽和分圧を $p_{\mathrm{e}}$ とすれば
+| Mass ratio [kg-HCl/kg-H2O]| 20°C (293.15 K) | 30°C (303.15 K) | 50°C (323.15 K) | 80°C (353.15 K) | 110°C (383.15 K) |
+| ------------------------: | --------------: | --------------: | --------------: | --------------: | ---------------: |
+|                    0.6670 |        5.25E-01 |        8.25E-01 |               - |               - |                - |
+|                    0.5630 |        1.39E-01 |        2.47E-01 |        7.04E-01 |               - |                - |
+|                    0.4700 |        3.09E-02 |        5.86E-02 |        1.86E-01 |        8.19E-01 |                - |
+|                    0.3890 |        6.45E-03 |        1.30E-02 |        4.70E-02 |        2.47E-01 |         1.00E+00 |
+|                    0.3160 |        1.32E-03 |        2.86E-03 |        1.17E-02 |        7.17E-02 |         3.33E-01 |
+|                    0.2500 |        2.70E-04 |        6.32E-04 |        2.91E-03 |        2.05E-02 |         1.09E-01 |
+|                    0.1905 |        5.63E-05 |        1.39E-04 |        7.24E-04 |        6.13E-03 |         3.68E-02 |
+|                    0.1364 |        1.16E-05 |        3.08E-05 |        1.79E-04 |        1.76E-03 |         1.22E-02 |
+|                    0.0870 |        2.34E-06 |        6.78E-06 |        4.53E-05 |        5.13E-04 |         4.08E-03 |
+|                    0.0417 |        3.16E-07 |        1.01E-06 |        8.42E-06 |        1.25E-04 |         1.22E-03 |
+|                    0.0204 |        5.79E-08 |        1.99E-07 |        1.84E-06 |        3.22E-05 |         3.68E-04 |
 
-$$
-N = k_{\mathrm{g}} \left( p_{\mathrm{g}} - p_{\mathrm{e}}\right)
-$${#fig:molar_flux}
+: Training dataset for the empirical HCl equilibrium solubility model obtained from the Chemical Handbook[@1999-jx]. The tabulated values at each temperature represent the equilibrium partial pressure of HCl in the gas phase [atm]. {#tbl:HCl_training}
 
-である．前述の通りHClの水への溶解度は非常に高いため，液相側の物質移動抵抗は無視でき，気相側の境膜抵抗が総括抵抗として扱われる．境膜モデルで考えられる物質移動を仮に物理移動と呼ぶ．物理移動によって水に吸収されたHClは電離し，液相内HCl濃度は低下する．これにより液滴は多量のHClを吸収することができる．ただし，電離までCFDでのモデル化を行うと計算コストが増加してしまうため，本プロジェクトでは物理移動のみを対象とする．これは安全側の見積もりになる．
-気相流の中に球状粒子が存在し，この粒子に対して気相が溶解することを考える．このような状況での気相の液滴への移動係数はSh数によって表される．Sh数については層流域（ $1 < Re < 500$ ）に対してはFrösslingの式，層流＋乱流域（ $1 < Re < 48000$ ）に対してはGeankoplisの式を用いる．[@Barbarika1978-pn]（1978年発行）ではFrösslingの式を用いているが，これは1972年に報告されたGeankoplisの式の実績が少なかったからと思われる．本プロジェクトではGeankoplisの式を用いる．すなわち，
+![Training dataset of HCl mass fraction in water. [@1999-jx]](img_Destinus/HCl_training_dataset.png){#fig:HCl_training}
 
-$$
-Sh = 2 + 0.552 Re^{0.53}Sc^{1/3}
-$${#eq:Geankoplis_eq}
-
-である．ここでSh，Re，Scはそれぞれシアウッド数，レイノルズ数，シュミット数の無次元数であり，それぞれ以下で定義される．
-
-$$
-Sh = \frac{k_{\mathrm{g}} d_{\mathrm{w}}}{D_{\mathrm{g}}}
-$${#eq:Sh}
-
-$$
-Re = \frac{d_{\mathrm{w}} u_{\mathrm{G}} \rho_{\mathrm{G}}}{\mu_{\mathrm{G}}}
-$${eq:Re}
-
-$$
-Sc = \frac{\mu_{\mathrm{G}}}{\rho_{\mathrm{G}} D_{\mathrm{g}}}
-$$
-
-である．ここで $k_{\mathrm{g}}$ は気相側物質移動係数， $d_{\mathrm{w}}$ は液滴径， $D_{\mathrm{g}}$ は気相拡散係数である．液滴径はNakiyama-Tanasawaの式により
+[@fig:HCl_training]を見てわかる通り，質量分率 $y_{\mathrm{HCl}}$ はHCl分圧 $p_{\mathrm{HCl}}$ の対数に対して放物線に近い形状を取っている．そこで，以下の2数を導入し，2次式でフィッティングを行った．すなわち
 
 $$
-d_{\mathrm{w}} \; \mathrm{[cm]} = \frac{1}{2u_{\mathrm{G}}} + 91.8 \left( \frac{Q_{\mathrm{L}}}{Q_{\mathrm{G}}} \right)^{1.5}
-$${#eq:nakiyama-tanasawa}
+\begin{aligned}
+\alpha &= \log_{10}{\frac{p_{\mathrm{HCl}}}{p_{\mathrm{ref}}}} \\
+p_{\mathrm{ref}} &= 0.01 [\mathrm{atm}] 
+\end{aligned}
+$${#eq:alpha}
 
-である．ここで $u$ は流速 $\mathrm{[m/s]}$ ， $Q$ は体積流量 $\mathrm{[m^3/s]}$ である．また，添え字 $L$ ， $G$ はそれぞれバルク液体，バルク気体を表す．これらのうち，問題になるのはHClのプルーム内での拡散係数 $D_{\mathrm{g}}$ である．このような混合気体の輸送特性はCanteraというオープンソフトウェアによって計算が可能である．
-最後にHClの液滴中での飽和分圧を求める．このために必要なヘンリー定数はいまだに信頼性の高い値はなく，また参照可能な値としてT = 273-303 Kのものしかない[@Sander2023-ki] [@UnknownUnknown-aq]．本プロジェクトではヘンリー定数として $H = 19 \; [\mathrm{mol/kg/bar}]$ を定数として用いる．定性的には温度が上がるほどにヘンリー定数は下がるため，これは溶解するHCl量を過大評価してしまうことに注意が必要である．
+$$
+\begin{aligned}
+\theta &= \frac{T}{T_{\mathrm{ref}}} \\
+T_{\mathrm{ref}} &= 298.15 [\mathrm{K}] 
+\end{aligned}
+$${#eq:theta}
+
+をもちいて
+
+$$
+\begin{aligned}
+y_{\mathrm{HCl}} &= f(\alpha, \; \theta)\\
+  &=a_0 + a_1\alpha + a_2\theta + a_3\alpha^2 + a_4\theta^2 + a_5\alpha\theta + a_6\alpha^2\theta + a_7\alpha\theta^2 + a_8\alpha^2\theta^2
+\end{aligned}
+$${#eq:y_HCl_fitting_function}
+
+である．近似関数はエクセルの組込関数であるLINESTを用いて求めた．結果を[@tbl:regression_coefficients]および[@tbl:regression_statistics]に示す．本近似結果は決定係数が0.99と十分に良い値を示している．
+
+| Coefficient | Fitted value | Standard error |
+|:-----------:|-------------:|---------------:|
+| $a_0$       |     2.14182  |      0.139365  |
+| $a_1$       |     0.0723733|      0.0950015 |
+| $a_2$       |    -2.36098  |      0.248642  |
+| $a_3$       |     0.0217841|      0.0370958 |
+| $a_4$       |     0.617017 |      0.109947  |
+| $a_5$       |     0.152737 |      0.169785  |
+| $a_6$       |    -0.0386878|      0.0680502 |
+| $a_7$       |    -0.101789 |      0.0752667 |
+| $a_8$       |     0.0264014|      0.0310637 |
+
+: Fitted regression coefficients and their standard errors. {#tbl:regression_coefficients}
+
+| Statistical parameter                  | Symbol         | Value       |
+|:---------------------------------------|:--------------:|------------:|
+| Coefficient of determination           | $R^2$          | 0.999302    |
+| Standard error of the estimate         | $SE_y$         | 0.00536221  |
+| F-statistic                            | $F$            | 7161.63     |
+| Residual degrees of freedom            | $df$           | 40          |
+| Regression sum of squares              | $SS_{\rm reg}$ | 1.64736     |
+| Residual sum of squares                | $SS_{\rm res}$ | 0.00115013  |
+
+: Statistical performance of the regression model. {#tbl:regression_statistics}
+
+#### 近似式 $y_{\mathrm{HCl}} = f(T, p_{\mathrm{HCl}})$ の確認
+前節で得られた近似式[@eq:y_HCl_fitting_function]に対して，テストデータとして[@noauthor_1981-aw]に掲載されている温度60度と100度のデータを用いた．これらの温度は教師データには含まれていない．テストデータセットと近似式による推定値を[@fig:HCL_test_comparison]に示す．図よりおおむねよいフィッティングができていることがわかる．各温度の最も低い分圧においては10 \% 程度の誤差が見られるが，それ以外の点での誤差は1 \% 前後に留まる．この原因として教師データに低圧領域が少ないこと，および最小二乗法による近似式は低圧領域での相対誤差が大きくなりやすいことなどがある．特に後者については重み付き最小二乗法を用いることで小さくすることができるが，この場合は低圧領域の教師データの誤差を過学習する恐れもある．今回は最小二乗法をそのままもちい，最終的な数値計算の結果を見て判断することとする．
+
+![Comparison between test data and estimated mass fraction.](img_Destinus/HCl_fitting_comparison.png){#fig:HCl_test_comparison}
+
+#### 最終的な近似式 $y_{\mathrm{HCl}} = f(T, p_{\mathrm{HCl}})$
+ここまでで教師データとテストデータを用いて近似式の有用性を確認した．最後に近似式の精度を高めるため，教師データとテストデータ両者を用いて再度係数を求めた．最終版の係数を[@tbl:HCl_fitted_coefficients]および[@tbl:HCl_regression_statistics]に示す．以降，この近似式を用いて平衡状態における液滴中のHCl質量を計算する．
+
+| Coefficient | Fitted value | Standard error |
+| :---------: | -----------: | -------------: |
+| $a_0$       |  2.150933073 |    0.124650647 |
+| $a_1$       |  0.077623972 |    0.086456929 |
+| $a_2$       | -2.376346618 |    0.222157399 |
+| $a_3$       |  0.021375300 |    0.034636800 |
+| $a_4$       |  0.623293104 |    0.098195365 |
+| $a_5$       |  0.141762263 |    0.154411005 |
+| $a_6$       | -0.037721431 |    0.063561135 |
+| $a_7$       | -0.096090079 |    0.068444504 |
+| $a_8$       |  0.025836033 |    0.029028009 |
+
+: Fitted coefficients and their standard errors for the final empirical HCl equilibrium solubility model. {#tbl:HCl_fitted_coefficients}
+
+| Statistical parameter                         |       Value |
+| :-------------------------------------------- | ----------: |
+| Number of data points, $N$                    |          56 |
+| Number of fitted coefficients                 |           9 |
+| Coefficient of determination, $R^2$           | 0.999301638 |
+| Adjusted $R^2$                                | 0.999182768 |
+| Root mean square error (RMSE)                  | 0.004713044 |
+| Standard error of regression (SEy)             |  0.00514454 |
+| F-statistic                                   | 8406.669246 |
+| Degrees of freedom, $df$                      |          47 |
+| Regression sum of squares ($SS_{\mathrm{reg}}$) | 1.779946684 |
+| Residual sum of squares ($SS_{\mathrm{res}}$)    | 0.001243916 |
+
+: Regression statistics of the final empirical HCl equilibrium solubility model fitted to the combined training and test datasets. {#tbl:HCl_regression_statistics}
 
 ## Al2O3の除去
 Al2O3は融点が2345K，沸点が3250Kである．一般にSRMノズル出口における火炎温度は2500 K前後であるためノズル出口では液相で存在し，その後プルーム温度の低下に従って凝縮し固相となる．プルーム内でのAl2O3粒子の粒形は初期粒径や流れ場に依存するが，一般に10-100um程度のオーダー感のようである．
@@ -218,7 +302,8 @@ Water injectorは主に二つの目的で使用される．１）プルーム温
 # Destinusへの質問
 * 酸性ミストの生成を防ぐため，水にカルシウムを混ぜるとの記述を見つけた．現状想定しているのはこのようなアルカリ性の水か，それとも純水か．
 
-# APPENDIX A: SO2の吸収
+# APPENDIX
+## APPENDIX A: SO2の吸収
 HClのような酸性気体の水への吸収について，より多くの研究があるSO2を代表例として平衡状態における吸収を考える．酸性気体の水への吸収には物理吸収と電離の2つの物理現象を考える．それぞれの化学式は
 
 $$
@@ -327,7 +412,49 @@ $${#eq:absorbed_S2}
 
 ![Comparison of SO2 mole concentration at equilibrium state between measurement data and estimated number.](img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png){#fig:comparison_with_measurement}
 
-# APPENDIX B: SO2とHClの違い
+## APPENDIX B: SO2とHClの違い
 SO2はHClに比べて水への溶解度が小さく，理想希薄溶液として扱われる．[@eq:SO2_ionization1]で表される電離定数 $K_{\mathrm{a}}$ （電離の第一，第二などを考えない一般化のために添え字を変えている）は酸解離定数などとも呼ばれ，本来はある化学種 $i$ の活量 $a_i$ により定義される．ただし，SO2のように希薄溶液であればこの活量 $a_i$ はモル濃度により近似される．[@eq:SO2_ionization1]はこの希薄溶液仮定の結果としてモル濃度で表されている．これは溶質（水溶液であればH2O ）の活量が $a_\mathrm{H_2O} \approx 1$ ということである．一方のHClはSO2に比べて溶解度が大きく，希薄溶液仮定が成立しない．そのため，この活量を正しく理解する必要がある．
 
 さて，電離定数 $K_{\mathrm{a}}$ は対数表示により $\mathrm{p} K_{\mathrm{a}}$ が用いられる．$\mathrm{p} K_{\mathrm{a}} < 0$で強酸であり，HClは常温で $\mathrm{p} K_{\mathrm{HCl}} \approx -7$ なので強酸である．ただし，特に強酸の値は求めることが難しく，文献によって値が異なる．また，強酸は水中で水平化されるために電離定数の絶対値そのものの重要性は低い．ちなみにSO2は $\mathrm{p} K_{\mathrm{SO_2}} \approx 1.8$ 程度であり弱酸である．
+
+## APPENDIX C: HClの物理吸収
+ここではHClの液滴への物理吸収のみを考える．気相のHClの液滴水への吸収は境膜モデルで考えることができる．すなわち，HClのモル流量 $N$ は総括移動係数 $k_{\mathrm{g}}$ ，プルーム中のHCl分圧を $p_{\mathrm{g}}$ ，HClの飽和分圧を $p_{\mathrm{e}}$ とすれば
+
+$$
+N = k_{\mathrm{g}} \left( p_{\mathrm{g}} - p_{\mathrm{e}}\right)
+$${#fig:molar_flux}
+
+である．前述の通りHClの水への溶解度は非常に高いため，液相側の物質移動抵抗は無視でき，気相側の境膜抵抗が総括抵抗として扱われる．境膜モデルで考えられる物質移動を仮に物理移動と呼ぶ．物理移動によって水に吸収されたHClは電離し，液相内HCl濃度は低下する．これにより液滴は多量のHClを吸収することができる．ただし，電離までCFDでのモデル化を行うと計算コストが増加してしまうため，本プロジェクトでは物理移動のみを対象とする．これは安全側の見積もりになる．
+気相流の中に球状粒子が存在し，この粒子に対して気相が溶解することを考える．このような状況での気相の液滴への移動係数はSh数によって表される．Sh数については層流域（ $1 < Re < 500$ ）に対してはFrösslingの式，層流＋乱流域（ $1 < Re < 48000$ ）に対してはGeankoplisの式を用いる．[@Barbarika1978-pn]（1978年発行）ではFrösslingの式を用いているが，これは1972年に報告されたGeankoplisの式の実績が少なかったからと思われる．本プロジェクトではGeankoplisの式を用いる．すなわち，
+
+$$
+Sh = 2 + 0.552 Re^{0.53}Sc^{1/3}
+$${#eq:Geankoplis_eq}
+
+である．ここでSh，Re，Scはそれぞれシアウッド数，レイノルズ数，シュミット数の無次元数であり，それぞれ以下で定義される．
+
+$$
+Sh = \frac{k_{\mathrm{g}} d_{\mathrm{w}}}{D_{\mathrm{g}}}
+$${#eq:Sh}
+
+$$
+Re = \frac{d_{\mathrm{w}} u_{\mathrm{G}} \rho_{\mathrm{G}}}{\mu_{\mathrm{G}}}
+$${eq:Re}
+
+$$
+Sc = \frac{\mu_{\mathrm{G}}}{\rho_{\mathrm{G}} D_{\mathrm{g}}}
+$$
+
+である．ここで $k_{\mathrm{g}}$ は気相側物質移動係数， $d_{\mathrm{w}}$ は液滴径， $D_{\mathrm{g}}$ は気相拡散係数である．液滴径はNakiyama-Tanasawaの式により
+
+$$
+d_{\mathrm{w}} \; \mathrm{[cm]} = \frac{1}{2u_{\mathrm{G}}} + 91.8 \left( \frac{Q_{\mathrm{L}}}{Q_{\mathrm{G}}} \right)^{1.5}
+$${#eq:nakiyama-tanasawa}
+
+である．ここで $u$ は流速 $\mathrm{[m/s]}$ ， $Q$ は体積流量 $\mathrm{[m^3/s]}$ である．また，添え字 $L$ ， $G$ はそれぞれバルク液体，バルク気体を表す．これらのうち，問題になるのはHClのプルーム内での拡散係数 $D_{\mathrm{g}}$ である．このような混合気体の輸送特性はCanteraというオープンソフトウェアによって計算が可能である．
+最後にHClの液滴中での飽和分圧を求める．このために必要なヘンリー定数はいまだに信頼性の高い値はなく，また参照可能な値としてT = 273-303 Kのものしかない[@Sander2023-ki] [@UnknownUnknown-aq]．この理由として，特に低濃度域においては物理吸収されたHClは液滴内で即座に電離するため，測定が非常に困難であるためである．そのため，物理吸収と電離を含めた総括ヘンリー定数の導入が推奨されている．
+
+# References
+
+::: {#refs}
+:::

@@ -1,31 +1,39 @@
 [INFO] Loaded C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\header.tex from C:\Users\Masaya\Documents\00_Private_work\02_CFD\build\header.tex
 [INFO] Running filter pandoc-crossref
 [INFO] Completed filter pandoc-crossref in 0 ms
+[INFO] Running filter remove_no_pdf.lua
+[INFO] Completed filter remove_no_pdf.lua in 0 ms
 [INFO] Running filter citeproc
 [INFO] Loaded refs_Destinus.bib from ..\refs_Destinus.bib
-[INFO] Completed filter citeproc in 31 ms
+[INFO] Completed filter citeproc in 62 ms
 [INFO] Loaded img_Destinus/Rw_parameters.png from ..\img_Destinus/Rw_parameters.png
+[INFO] Loaded img_Destinus/HCL_removal_barbarika.png from ..\img_Destinus/HCL_removal_barbarika.png
+[INFO] Loaded img_Destinus/HCl_training_dataset.png from ..\img_Destinus/HCl_training_dataset.png
+[INFO] Loaded img_Destinus/HCl_fitting_comparison.png from ..\img_Destinus/HCl_fitting_comparison.png
 [INFO] Loaded img_Destinus/alumina_diameter.png from ..\img_Destinus/alumina_diameter.png
 [INFO] Loaded img_Destinus/duct_size.png from ..\img_Destinus/duct_size.png
 [INFO] Loaded img_Destinus/Reduction_sound_SST.png from ..\img_Destinus/Reduction_sound_SST.png
 [INFO] Loaded img_Destinus/APPENDIX_Calculated_SO2_absorption.png from ..\img_Destinus/APPENDIX_Calculated_SO2_absorption.png
 [INFO] Loaded img_Destinus/APPENDIX_Error_absorbed_SO2.png from ..\img_Destinus/APPENDIX_Error_absorbed_SO2.png
 [INFO] Loaded img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png from ..\img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\APPENDIX_Calculated_SO2_absorption.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\APPENDIX_Error_absorbed_SO2.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\APPENDIX_SO2_absorption_comparision_Saboni.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\Reduction_sound_SST.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\Rw_parameters.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\alumina_diameter.png...
-[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-b3ff19c0ccbafd6f\img_Destinus\duct_size.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\APPENDIX_Calculated_SO2_absorption.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\APPENDIX_Error_absorbed_SO2.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\APPENDIX_SO2_absorption_comparision_Saboni.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\HCL_removal_barbarika.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\HCl_fitting_comparison.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\HCl_training_dataset.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\Reduction_sound_SST.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\Rw_parameters.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\alumina_diameter.png...
+[INFO] Extracting C:\Users\Masaya\AppData\Local\Temp\media-0a3fbbe9156aef9a\img_Destinus\duct_size.png...
 [INFO] Not rendering RawBlock (Format "openxml") "<w:tcPr><w:vAlign w:val=\"center\"/></w:tcPr>"
 [INFO] [makePDF] Temp dir:
-  C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f
+  C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a
 [INFO] [makePDF] Command line:
-  lualatex "-halt-on-error" "-interaction" "nonstopmode" "-output-directory" "C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f" "C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.tex"
+  lualatex "-halt-on-error" "-interaction" "nonstopmode" "-output-directory" "C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a" "C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.tex"
 [INFO] [makePDF] Relevant environment variables:
-  ("TEXINPUTS","C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f;")
-  ("TEXMFOUTPUT","C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f")
+  ("TEXINPUTS","C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a;")
+  ("TEXMFOUTPUT","C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a")
   ("USERPROFILE","C:\\Users\\Masaya")
 [INFO] [makePDF] Source:
   % Options for packages loaded elsewhere
@@ -155,7 +163,7 @@
   
   \title{Destinus Project: Test Facility for Solid Motor}
   \author{Masaya MUROHARA}
-  \date{Updated date: 2026-12-07}
+  \date{Updated date: 2026-12-09}
   
   \begin{document}
   \maketitle
@@ -164,60 +172,6 @@
   \setcounter{tocdepth}{3}
   \tableofcontents
   }
-  \begin{itemize}
-  \tightlist
-  \item
-    \hyperref[ux30d7ux30edux30b8ux30a7ux30afux30c8ux6982ux8981]{プロジェクト概要}
-  
-    \begin{itemize}
-    \tightlist
-    \item
-      \hyperref[ux53c2ux8003ux6587ux732e]{参考文献}
-    \end{itemize}
-  \item
-    \hyperref[ux30d7ux30ebux30fcux30e0ux4e2dux6c5aux67d3ux7269ux8ceaux3068ux305dux306eux9664ux53bb]{プルーム中汚染物質とその除去}
-  
-    \begin{itemize}
-    \tightlist
-    \item
-      \hyperref[hclux306eux9664ux53bb]{HClの除去}
-  
-      \begin{itemize}
-      \tightlist
-      \item
-        \hyperref[hclux9664ux53bbux306bux5fc5ux8981ux306aux6c34ux91cfux306eux6982ux7b97]{HCl除去に必要な水量の概算}
-      \end{itemize}
-    \item
-      \hyperref[al2o3ux306eux9664ux53bb]{Al2O3の除去}
-    \end{itemize}
-  \item
-    \hyperref[ux30b7ux30b9ux30c6ux30e0ux8a2dux8a08]{システム設計}
-  
-    \begin{itemize}
-    \tightlist
-    \item
-      \hyperref[ux30c0ux30afux30c8ux65adux9762ux7a4d]{ダクト断面積}
-    \end{itemize}
-  \item
-    \hyperref[ux6ce8ux6c34ux306bux3088ux308bux30ceux30a4ux30baux306eux4f4eux6e1b]{注水によるノイズの低減}
-  
-    \begin{itemize}
-    \tightlist
-    \item
-      \hyperref[ux6ce8ux6c34ux306eux8a2dux8a08]{注水の設計}
-    \end{itemize}
-  \item
-    \hyperref[cfd]{CFD}
-  \item
-    \hyperref[ux8ffdux52a0ux5bfeux7b56]{追加対策}
-  \item
-    \hyperref[ux30e1ux30e2]{メモ}
-  \item
-    \hyperref[destinusux3078ux306eux8ceaux554f]{Destinusへの質問}
-  \item
-    \hyperref[appendix-a-so2ux306eux5438ux53ce]{APPENDIX A: SO2の吸収}
-  \end{itemize}
-  
   \section{プロジェクト概要}\label{ux30d7ux30edux30b8ux30a7ux30afux30c8ux6982ux8981}
   
   本プロジェクトはDestinus社の固体ロケットモータの地上燃焼試験設備の環境適合性および運用安全性を確認することを主目的とする．確認方法として文献調査，0次元モデル解析，および2D/3D
@@ -255,85 +209,284 @@
   
   \subsection{HClの除去}\label{hclux306eux9664ux53bb}
   
-  HClは非常に高い水溶性を持つため，純水によってHClを吸収することができる．ただし単なる吸収では蒸発の際に放出される可能性があるため，アルカリ性水溶液を噴射することが有効と考えられる．本プロジェクトでは純水を用いてCFD計算を行い，アルカリ性水溶液の利用については追加対策として整理する．さて，HCl吸収のためにはプルーム中に液相の水が存在する必要があり，すなわちプルーム温度が100度以下に下がっている必要がある．そのため，イジェクタを多段とし，1段目はプルーム冷却用，2段目以降がHCl吸収用とするのが合理的である．この構成では1段目をクエンチング部，2段目以降をスクラブ部と考える．Fig.~\ref{fig:Rw_parameters}に示すように，ロケット出口における質量流量を
+  \subsubsection{HCl除去に必要な水量の概算}\label{hclux9664ux53bbux306bux5fc5ux8981ux306aux6c34ux91cfux306eux6982ux7b97}
+  
+  HClは非常に高い水溶性を持つため，純水によってHClを吸収することができる．ただし単なる吸収では蒸発の際に放出される可能性があるため，アルカリ性水溶液を噴射することが有効と考えられる．本プロジェクトでは純水を用いて計算を行い，アルカリ性水溶液の利用については追加対策として整理する．さて，HCl吸収のためにはプルーム中に液相の水が存在する必要があり，すなわちプルーム温度が100度以下に下がっている必要がある．そのため，イジェクタを多段とし，1段目はプルーム冷却用，2段目以降がHCl吸収用とするのが合理的である．この構成では1段目をクエンチング部，2段目以降をスクラブ部と考える．Fig.~\ref{fig:Rw_parameters}に示すように，ロケット出口における質量流量を
   \(\dot{m}_{\mathrm{e}}\) ， \(i\) 段目の注水量を
   \(\dot{m}_{\mathrm{w}, i}\) として注水率を
   \(R_{\mathrm{w},i} = \dot{m}_{\mathrm{w}, i} / \dot{m}_{\mathrm{e}}\)
   と定義すれば \(R_{\mathrm{w},1} > 5.6\)
   でプルーム温度は100度以下になっており，十分に冷却できている．(Barbarika
   and Calvert 1978) したがって，1段目での水噴射量は
-  \(R_{\mathrm{w},1} = 5.6\) とする．
+  \(R_{\mathrm{w},1} = 5.6\)
+  とする．ただし，この冷却においてはプルームにより引き込まれた空気に含まれる酸素が完全に燃焼することが想定されており，保守的な見積もりになっていることに注意する．
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Ejected water ratio vs.~plume density, temperature, and velocity}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Rw_parameters.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Ejected water ratio vs.~plume density, temperature, and velocity}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Rw_parameters.png}}
   \caption{Ejected water ratio vs.~plume density, temperature, and
   velocity}\label{fig:Rw_parameters}
   \end{figure}
   
-  一方，スクラブ部ではinletの99.6\%のHClを除去する仮定で
-  \(R_{\mathrm{w},>2} = 8.8\) とされている．
+  クエンチング部出口，すなわちスクラブ入口では蒸発した水蒸気の影響でノズル出口と比べてかなりHCl分圧が低下している．スクラブ入口での液相，気相それぞれのHClモル濃度を
+  \(x\) ， \(y\)
+  とし，添え字にinとoutを用いることとする．入口での気相HCl濃度
+  \(y_{\mathrm{in}}\) のうち除去率を \(\eta\)
+  とすれば出口での気相HCl濃度は
+  \(y_{\mathrm{out}} = \eta y_{\mathrm{in}}\)
+  である．このとき，HClの気液平衡曲線から出口での液相HCl濃度
+  \(x_{\mathrm{out}}\)
+  も求められる．この入口・出口でのx,yを結んだ直線の傾きが最小の気相-液相比になる．これを図に整理すればFig.~\ref{fig:HCL_removal_barbarika}となる．仮にスクラバ入口でx
+  = 0.0，y = 0.024，スクラバ出口でy = 9.6E-5を仮定すればx =
+  0.006であり，直線の傾きは3.62となる．以上からスクラバ出口での液相HCl濃度が分かり，必要水量が概算される．Barbarikaらの概算ではスクラブ部ではinletの99.6
+  \% のHClを除去する仮定で \(R_{\mathrm{w},>2} = 8.8\) とされている．
   
-  さて，ここからはHClの液滴への吸収を考える．気相のHClの液滴水への吸収は境膜モデルで考えることができる．すなわち，HClのモル流量
-  \(N\) は総括移動係数 \(k_{\mathrm{g}}\) ，プルーム中のHCl分圧を
-  \(p_{\mathrm{g}}\) ，HClの飽和分圧を \(p_{\mathrm{e}}\) とすれば
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Mole fraction of HCl in liquid and gas phase. The dotted line is an equilibrium curve of HCl at T = 100 degC and P = 0.9 atm.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCL_removal_barbarika.png}}
+  \caption{Mole fraction of HCl in liquid and gas phase. The dotted line
+  is an equilibrium curve of HCl at T = 100 degC and P = 0.9
+  atm.}\label{fig:HCL_removal_barbarika}
+  \end{figure}
   
-  \begin{equation}{
-  N = k_{\mathrm{g}} \left( p_{\mathrm{g}} - p_{\mathrm{e}}\right)
-  }\end{equation}\{\#fig:molar\_flux\}
+  \subsubsection{化学平衡時におけるHClの吸収量}\label{ux5316ux5b66ux5e73ux8861ux6642ux306bux304aux3051ux308bhclux306eux5438ux53ceux91cf}
   
-  である．前述の通りHClの水への溶解度は非常に高いため，液相側の物質移動抵抗は無視でき，気相側の境膜抵抗が総括抵抗として扱われる．境膜モデルで考えられる物質移動を仮に物理移動と呼ぶ．物理移動によって水に吸収されたHClは電離し，液相内HCl濃度は低下する．これにより液滴は多量のHClを吸収することができる．ただし，電離までCFDでのモデル化を行うと計算コストが増加してしまうため，本プロジェクトでは物理移動のみを対象とする．これは安全側の見積もりになる．
-  気相流の中に球状粒子が存在し，この粒子に対して気相が溶解することを考える．このような状況での気相の液滴への移動係数はSh数によって表される．Sh数については層流域（
-  \(1 < Re < 500\) ）に対してはFrösslingの式，層流＋乱流域（
-  \(1 < Re < 48000\) ）に対してはGeankoplisの式を用いる．(Barbarika and
-  Calvert
-  1978)（1978年発行）ではFrösslingの式を用いているが，これは1972年に報告されたGeankoplisの式の実績が少なかったからと思われる．本プロジェクトではGeankoplisの式を用いる．すなわち，
+  \paragraph{\texorpdfstring{近似式
+  \(y_{\mathrm{HCl}} = f(T, p_{\mathrm{HCl}})\)
+  の取得}{近似式 y\_\{\textbackslash mathrm\{HCl\}\} = f(T, p\_\{\textbackslash mathrm\{HCl\}\}) の取得}}\label{ux8fd1ux4f3cux5f0f-y_mathrmhcl-ft-p_mathrmhcl-ux306eux53d6ux5f97}
   
-  \begin{equation}\protect\phantomsection\label{eq:Geankoplis_eq}{
-  Sh = 2 + 0.552 Re^{0.53}Sc^{1/3}
+  ここではより詳細なHClの水への吸収を考える．目標は平衡時における液滴内のHCl質量分率
+  \(y_{\mathrm{HCl}} \; [\mathrm{kg-HCl/ kg-H_2O}]\) を気相HCl分圧
+  \(p_{\mathrm{HCl}}\) および液滴温度 \(T\)
+  の関数として表すことである．ただし，液相温度は気相温度と同じと仮定する．さて，詳細は後述するが，HClは強酸であり，その液滴への溶解量のモデル化は難しい．物理吸収されたHClが液滴内で即座に電離し水平化するためである．したがって，ここでは物理モデルによる表現は諦め，先行研究によるデータをもとに近似関数を求める．近似関数を求めるための教師データセットをTable~\ref{tbl:HCl_training}およびFig.~\ref{fig:HCl_training}に示す．
+  
+  \begin{longtable}[]{@{}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2475}}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1485}}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1485}}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1485}}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1485}}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1584}}@{}}
+  \caption{Training dataset for the empirical HCl equilibrium solubility
+  model obtained from the Chemical Handbook(化学工学会 1999). The
+  tabulated values at each temperature represent the equilibrium partial
+  pressure of HCl in the gas phase
+  {[}atm{]}.}\label{tbl:HCl_training}\tabularnewline
+  \toprule\noalign{}
+  \begin{minipage}[b]{\linewidth}\raggedleft
+  Mass ratio {[}kg-HCl/kg-H2O{]}
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  20°C (293.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  30°C (303.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  50°C (323.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  80°C (353.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  110°C (383.15 K)
+  \end{minipage} \\
+  \midrule\noalign{}
+  \endfirsthead
+  \toprule\noalign{}
+  \begin{minipage}[b]{\linewidth}\raggedleft
+  Mass ratio {[}kg-HCl/kg-H2O{]}
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  20°C (293.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  30°C (303.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  50°C (323.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  80°C (353.15 K)
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  110°C (383.15 K)
+  \end{minipage} \\
+  \midrule\noalign{}
+  \endhead
+  \bottomrule\noalign{}
+  \endlastfoot
+  0.6670 & 5.25E-01 & 8.25E-01 & - & - & - \\
+  0.5630 & 1.39E-01 & 2.47E-01 & 7.04E-01 & - & - \\
+  0.4700 & 3.09E-02 & 5.86E-02 & 1.86E-01 & 8.19E-01 & - \\
+  0.3890 & 6.45E-03 & 1.30E-02 & 4.70E-02 & 2.47E-01 & 1.00E+00 \\
+  0.3160 & 1.32E-03 & 2.86E-03 & 1.17E-02 & 7.17E-02 & 3.33E-01 \\
+  0.2500 & 2.70E-04 & 6.32E-04 & 2.91E-03 & 2.05E-02 & 1.09E-01 \\
+  0.1905 & 5.63E-05 & 1.39E-04 & 7.24E-04 & 6.13E-03 & 3.68E-02 \\
+  0.1364 & 1.16E-05 & 3.08E-05 & 1.79E-04 & 1.76E-03 & 1.22E-02 \\
+  0.0870 & 2.34E-06 & 6.78E-06 & 4.53E-05 & 5.13E-04 & 4.08E-03 \\
+  0.0417 & 3.16E-07 & 1.01E-06 & 8.42E-06 & 1.25E-04 & 1.22E-03 \\
+  0.0204 & 5.79E-08 & 1.99E-07 & 1.84E-06 & 3.22E-05 & 3.68E-04 \\
+  \end{longtable}
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Training dataset of HCl mass fraction in water. (化学工学会 1999)}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCl_training_dataset.png}}
+  \caption{Training dataset of HCl mass fraction in water. (化学工学会
+  1999)}\label{fig:HCl_training}
+  \end{figure}
+  
+  Fig.~\ref{fig:HCl_training}を見てわかる通り，質量分率
+  \(y_{\mathrm{HCl}}\) はHCl分圧 \(p_{\mathrm{HCl}}\)
+  の対数に対して放物線に近い形状を取っている．そこで，以下の2数を導入し，2次式でフィッティングを行った．すなわち
+  
+  \begin{equation}\protect\phantomsection\label{eq:alpha}{
+  \begin{aligned}
+  \alpha &= \log_{10}{\frac{p_{\mathrm{HCl}}}{p_{\mathrm{ref}}}} \\
+  p_{\mathrm{ref}} &= 0.01 [\mathrm{atm}] 
+  \end{aligned}
   }\end{equation}
   
-  である．ここでSh，Re，Scはそれぞれシアウッド数，レイノルズ数，シュミット数の無次元数であり，それぞれ以下で定義される．
-  
-  \begin{equation}\protect\phantomsection\label{eq:Sh}{
-  Sh = \frac{k_{\mathrm{g}} d_{\mathrm{w}}}{D_{\mathrm{g}}}
+  \begin{equation}\protect\phantomsection\label{eq:theta}{
+  \begin{aligned}
+  \theta &= \frac{T}{T_{\mathrm{ref}}} \\
+  T_{\mathrm{ref}} &= 298.15 [\mathrm{K}] 
+  \end{aligned}
   }\end{equation}
   
-  \begin{equation}{
-  Re = \frac{d_{\mathrm{w}} u_{\mathrm{G}} \rho_{\mathrm{G}}}{\mu_{\mathrm{G}}}
-  }\end{equation}\{eq:Re\}
+  をもちいて
   
-  \begin{equation}{
-  Sc = \frac{\mu_{\mathrm{G}}}{\rho_{\mathrm{G}} D_{\mathrm{g}}}
+  \begin{equation}\protect\phantomsection\label{eq:y_HCl_fitting_function}{
+  \begin{aligned}
+  y_{\mathrm{HCl}} &= f(\alpha, \; \theta)\\
+    &=a_0 + a_1\alpha + a_2\theta + a_3\alpha^2 + a_4\theta^2 + a_5\alpha\theta + a_6\alpha^2\theta + a_7\alpha\theta^2 + a_8\alpha^2\theta^2
+  \end{aligned}
   }\end{equation}
   
-  である．ここで \(k_{\mathrm{g}}\) は気相側物質移動係数，
-  \(d_{\mathrm{w}}\) は液滴径， \(D_{\mathrm{g}}\)
-  は気相拡散係数である．液滴径はNakiyama-Tanasawaの式により
+  である．近似関数はエクセルの組込関数であるLINESTを用いて求めた．結果をTable~\ref{tbl:regression_coefficients}およびTable~\ref{tbl:regression_statistics}に示す．本近似結果は決定係数が0.99と十分に良い値を示している．
   
-  \begin{equation}\protect\phantomsection\label{eq:nakiyama-tanasawa}{
-  d_{\mathrm{w}} \; \mathrm{[cm]} = \frac{1}{2u_{\mathrm{G}}} + 91.8 \left( \frac{Q_{\mathrm{L}}}{Q_{\mathrm{G}}} \right)^{1.5}
-  }\end{equation}
+  \begin{longtable}[]{@{}crr@{}}
+  \caption{Fitted regression coefficients and their standard
+  errors.}\label{tbl:regression_coefficients}\tabularnewline
+  \toprule\noalign{}
+  Coefficient & Fitted value & Standard error \\
+  \midrule\noalign{}
+  \endfirsthead
+  \toprule\noalign{}
+  Coefficient & Fitted value & Standard error \\
+  \midrule\noalign{}
+  \endhead
+  \bottomrule\noalign{}
+  \endlastfoot
+  \(a_0\) & 2.14182 & 0.139365 \\
+  \(a_1\) & 0.0723733 & 0.0950015 \\
+  \(a_2\) & -2.36098 & 0.248642 \\
+  \(a_3\) & 0.0217841 & 0.0370958 \\
+  \(a_4\) & 0.617017 & 0.109947 \\
+  \(a_5\) & 0.152737 & 0.169785 \\
+  \(a_6\) & -0.0386878 & 0.0680502 \\
+  \(a_7\) & -0.101789 & 0.0752667 \\
+  \(a_8\) & 0.0264014 & 0.0310637 \\
+  \end{longtable}
   
-  である．ここで \(u\) は流速 \(\mathrm{[m/s]}\) ， \(Q\) は体積流量
-  \(\mathrm{[m^3/s]}\) である．また，添え字 \(L\) ， \(G\)
-  はそれぞれバルク液体，バルク気体を表す．これらのうち，問題になるのはHClのプルーム内での拡散係数
-  \(D_{\mathrm{g}}\)
-  である．このような混合気体の輸送特性はCanteraというオープンソフトウェアによって計算が可能である．
-  最後にHClの液滴中での飽和分圧を求める．このために必要なヘンリー定数はいまだに信頼性の高い値はなく，また参照可能な値としてT
-  = 273-303 Kのものしかない(Sander 2023) (\emph{Hydrogen Chloride},
-  n.d.)．本プロジェクトではヘンリー定数として
-  \(H = 19 \; [\mathrm{mol/kg/bar}]\)
-  を定数として用いる．定性的には温度が上がるほどにヘンリー定数は下がるため，これは溶解するHCl量を過大評価してしまうことに注意が必要である．
+  \begin{longtable}[]{@{}
+    >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5797}}
+    >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2319}}
+    >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1884}}@{}}
+  \caption{Statistical performance of the regression
+  model.}\label{tbl:regression_statistics}\tabularnewline
+  \toprule\noalign{}
+  \begin{minipage}[b]{\linewidth}\raggedright
+  Statistical parameter
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+  Symbol
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  Value
+  \end{minipage} \\
+  \midrule\noalign{}
+  \endfirsthead
+  \toprule\noalign{}
+  \begin{minipage}[b]{\linewidth}\raggedright
+  Statistical parameter
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+  Symbol
+  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+  Value
+  \end{minipage} \\
+  \midrule\noalign{}
+  \endhead
+  \bottomrule\noalign{}
+  \endlastfoot
+  Coefficient of determination & \(R^2\) & 0.999302 \\
+  Standard error of the estimate & \(SE_y\) & 0.00536221 \\
+  F-statistic & \(F\) & 7161.63 \\
+  Residual degrees of freedom & \(df\) & 40 \\
+  Regression sum of squares & \(SS_{\rm reg}\) & 1.64736 \\
+  Residual sum of squares & \(SS_{\rm res}\) & 0.00115013 \\
+  \end{longtable}
   
-  \subsubsection{HCl除去に必要な水量の概算}\label{hclux9664ux53bbux306bux5fc5ux8981ux306aux6c34ux91cfux306eux6982ux7b97}
+  \paragraph{\texorpdfstring{近似式
+  \(y_{\mathrm{HCl}} = f(T, p_{\mathrm{HCl}})\)
+  の確認}{近似式 y\_\{\textbackslash mathrm\{HCl\}\} = f(T, p\_\{\textbackslash mathrm\{HCl\}\}) の確認}}\label{ux8fd1ux4f3cux5f0f-y_mathrmhcl-ft-p_mathrmhcl-ux306eux78baux8a8d}
   
-  ノズル出口部，すなわちバンカー入口部におけるガス相のHClのモル分率を
-  \(y_\mathrm{in}\)，バンカー出口におけるモル分率を
-  \(y_\mathrm{out}\)，除去率を \(\eta_{\mathrm{HCl}}\) とすれば
-  \(y_\mathrm{out} = (1-\eta_{\mathrm{HCl}}) y_\mathrm{in}\)
-  である．また，同様に液相のHClのモル分率を \(x\)
-  で表すこととする．HClの100度,0.9気圧における平衡曲線は
+  前節で得られた近似式Eq.~\ref{eq:y_HCl_fitting_function}に対して，テストデータとして(\emph{Hydrogen
+  Chloride}
+  1981)に掲載されている温度60度と100度のデータを用いた．これらの温度は教師データには含まれていない．テストデータセットと近似式による推定値をFig.~\ref{fig:HCL_test_comparison}に示す．図よりおおむねよいフィッティングができていることがわかる．各温度の最も低い分圧においては10
+  \% 程度の誤差が見られるが，それ以外の点での誤差は1 \%
+  前後に留まる．この原因として教師データに低圧領域が少ないこと，および最小二乗法による近似式は低圧領域での相対誤差が大きくなりやすいことなどがある．特に後者については重み付き最小二乗法を用いることで小さくすることができるが，この場合は低圧領域の教師データの誤差を過学習する恐れもある．今回は最小二乗法をそのままもちい，最終的な数値計算の結果を見て判断することとする．
+  
+  \begin{figure}
+  \centering
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Comparison between test data and estimated mass fraction.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCl_fitting_comparison.png}}
+  \caption{Comparison between test data and estimated mass
+  fraction.}\label{fig:HCl_test_comparison}
+  \end{figure}
+  
+  \paragraph{\texorpdfstring{最終的な近似式
+  \(y_{\mathrm{HCl}} = f(T, p_{\mathrm{HCl}})\)}{最終的な近似式 y\_\{\textbackslash mathrm\{HCl\}\} = f(T, p\_\{\textbackslash mathrm\{HCl\}\})}}\label{ux6700ux7d42ux7684ux306aux8fd1ux4f3cux5f0f-y_mathrmhcl-ft-p_mathrmhcl}
+  
+  ここまでで教師データとテストデータを用いて近似式の有用性を確認した．最後に近似式の精度を高めるため，教師データとテストデータ両者を用いて再度係数を求めた．最終版の係数をTable~\ref{tbl:HCl_fitted_coefficients}およびTable~\ref{tbl:HCl_regression_statistics}に示す．以降，この近似式を用いて平衡状態における液滴中のHCl質量を計算する．
+  
+  \begin{longtable}[]{@{}crr@{}}
+  \caption{Fitted coefficients and their standard errors for the final
+  empirical HCl equilibrium solubility
+  model.}\label{tbl:HCl_fitted_coefficients}\tabularnewline
+  \toprule\noalign{}
+  Coefficient & Fitted value & Standard error \\
+  \midrule\noalign{}
+  \endfirsthead
+  \toprule\noalign{}
+  Coefficient & Fitted value & Standard error \\
+  \midrule\noalign{}
+  \endhead
+  \bottomrule\noalign{}
+  \endlastfoot
+  \(a_0\) & 2.150933073 & 0.124650647 \\
+  \(a_1\) & 0.077623972 & 0.086456929 \\
+  \(a_2\) & -2.376346618 & 0.222157399 \\
+  \(a_3\) & 0.021375300 & 0.034636800 \\
+  \(a_4\) & 0.623293104 & 0.098195365 \\
+  \(a_5\) & 0.141762263 & 0.154411005 \\
+  \(a_6\) & -0.037721431 & 0.063561135 \\
+  \(a_7\) & -0.096090079 & 0.068444504 \\
+  \(a_8\) & 0.025836033 & 0.029028009 \\
+  \end{longtable}
+  
+  \begin{longtable}[]{@{}lr@{}}
+  \caption{Regression statistics of the final empirical HCl equilibrium
+  solubility model fitted to the combined training and test
+  datasets.}\label{tbl:HCl_regression_statistics}\tabularnewline
+  \toprule\noalign{}
+  Statistical parameter & Value \\
+  \midrule\noalign{}
+  \endfirsthead
+  \toprule\noalign{}
+  Statistical parameter & Value \\
+  \midrule\noalign{}
+  \endhead
+  \bottomrule\noalign{}
+  \endlastfoot
+  Number of data points, \(N\) & 56 \\
+  Number of fitted coefficients & 9 \\
+  Coefficient of determination, \(R^2\) & 0.999301638 \\
+  Adjusted \(R^2\) & 0.999182768 \\
+  Root mean square error (RMSE) & 0.004713044 \\
+  Standard error of regression (SEy) & 0.00514454 \\
+  F-statistic & 8406.669246 \\
+  Degrees of freedom, \(df\) & 47 \\
+  Regression sum of squares (\(SS_{\mathrm{reg}}\)) & 1.779946684 \\
+  Residual sum of squares (\(SS_{\mathrm{res}}\)) & 0.001243916 \\
+  \end{longtable}
   
   \subsection{Al2O3の除去}\label{al2o3ux306eux9664ux53bb}
   
@@ -362,7 +515,7 @@
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Nozzle throat diameter vs.~Alumina mean mass diameter.}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/alumina_diameter.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Nozzle throat diameter vs.~Alumina mean mass diameter.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/alumina_diameter.png}}
   \caption{Nozzle throat diameter vs.~Alumina mean mass
   diameter.}\label{fig:alumina_diameter}
   \end{figure}
@@ -388,7 +541,7 @@
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={thrust vs.~duct\_size.}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/duct_size.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={thrust vs.~duct\_size.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/duct_size.png}}
   \caption{thrust vs.~duct\_size.}\label{fig:duct_size}
   \end{figure}
   
@@ -444,7 +597,7 @@
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Water injection ratio vs.~Reduction overall sound pressure level. It should be noted that the tested engines were 6.4\%-scale SSME+SRM.}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Reduction_sound_SST.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Water injection ratio vs.~Reduction overall sound pressure level. It should be noted that the tested engines were 6.4\%-scale SSME+SRM.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Reduction_sound_SST.png}}
   \caption{Water injection ratio vs.~Reduction overall sound pressure
   level. It should be noted that the tested engines were 6.4\%-scale
   SSME+SRM.}\label{fig:acoustic_reduction_level}
@@ -537,7 +690,10 @@
     酸性ミストの生成を防ぐため，水にカルシウムを混ぜるとの記述を見つけた．現状想定しているのはこのようなアルカリ性の水か，それとも純水か．
   \end{itemize}
   
-  \section{APPENDIX A: SO2の吸収}\label{appendix-a-so2ux306eux5438ux53ce}
+  \section{APPENDIX}\label{appendix}
+  
+  \subsection{APPENDIX A:
+  SO2の吸収}\label{appendix-a-so2ux306eux5438ux53ce}
   
   HClのような酸性気体の水への吸収について，より多くの研究があるSO2を代表例として平衡状態における吸収を考える．酸性気体の水への吸収には物理吸収と電離の2つの物理現象を考える．それぞれの化学式は
   
@@ -549,7 +705,7 @@
   \mathrm{SO_2(aq)+H_2O\rightleftharpoons H^+ + HSO_3^-}
   }\end{equation}
   
-  である．ここでEq.~\ref{eq:SO2_ch_absorption}は物理吸収，Eq.~\ref{eq:SO2_ch_ionization1}は第一電離を表し，第二電離以降はここでは考えない．さて，物理吸収はヘンリー則により表される．すなわち，ヘンリー定数
+  である．ここでEq.~\ref{eq:SO2_ch_absorption}は物理吸収，Eq.~\ref{eq:SO2_ch_ionization1}は第一電離を表し，第二電離以降は無視できる程度である．さて，物理吸収はヘンリー則により表される．すなわち，ヘンリー定数
   \(k_{\mathrm{H}}\) をもちいて
   
   \begin{equation}{
@@ -662,14 +818,14 @@
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Calculated absorbed SO2 mass by water.}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_Calculated_SO2_absorption.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Calculated absorbed SO2 mass by water.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_Calculated_SO2_absorption.png}}
   \caption{Calculated absorbed SO2 mass by
   water.}\label{fig:calculated_absorbed_SO2}
   \end{figure}
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Relative error of calculated SO2 mass fraction against measured data.}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_Error_absorbed_SO2.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Relative error of calculated SO2 mass fraction against measured data.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_Error_absorbed_SO2.png}}
   \caption{Relative error of calculated SO2 mass fraction against measured
   data.}\label{fig:Relative_error}
   \end{figure}
@@ -680,11 +836,85 @@
   
   \begin{figure}
   \centering
-  \pandocbounded{\includegraphics[keepaspectratio,alt={Comparison of SO2 mole concentration at equilibrium state between measurement data and estimated number.}]{C:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png}}
+  \pandocbounded{\includegraphics[keepaspectratio,alt={Comparison of SO2 mole concentration at equilibrium state between measurement data and estimated number.}]{C:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_SO2_absorption_comparision_Saboni.png}}
   \caption{Comparison of SO2 mole concentration at equilibrium state
   between measurement data and estimated
   number.}\label{fig:comparison_with_measurement}
   \end{figure}
+  
+  \subsection{APPENDIX B:
+  SO2とHClの違い}\label{appendix-b-so2ux3068hclux306eux9055ux3044}
+  
+  SO2はHClに比べて水への溶解度が小さく，理想希薄溶液として扱われる．Eq.~\ref{eq:SO2_ionization1}で表される電離定数
+  \(K_{\mathrm{a}}\)
+  （電離の第一，第二などを考えない一般化のために添え字を変えている）は酸解離定数などとも呼ばれ，本来はある化学種
+  \(i\) の活量 \(a_i\)
+  により定義される．ただし，SO2のように希薄溶液であればこの活量 \(a_i\)
+  はモル濃度により近似される．Eq.~\ref{eq:SO2_ionization1}はこの希薄溶液仮定の結果としてモル濃度で表されている．これは溶質（水溶液であればH2O
+  ）の活量が \(a_\mathrm{H_2O} \approx 1\)
+  ということである．一方のHClはSO2に比べて溶解度が大きく，希薄溶液仮定が成立しない．そのため，この活量を正しく理解する必要がある．
+  
+  さて，電離定数 \(K_{\mathrm{a}}\) は対数表示により
+  \(\mathrm{p} K_{\mathrm{a}}\)
+  が用いられる．\(\mathrm{p} K_{\mathrm{a}} < 0\)で強酸であり，HClは常温で
+  \(\mathrm{p} K_{\mathrm{HCl}} \approx -7\)
+  なので強酸である．ただし，特に強酸の値は求めることが難しく，文献によって値が異なる．また，強酸は水中で水平化されるために電離定数の絶対値そのものの重要性は低い．ちなみにSO2は
+  \(\mathrm{p} K_{\mathrm{SO_2}} \approx 1.8\) 程度であり弱酸である．
+  
+  \subsection{APPENDIX C:
+  HClの物理吸収}\label{appendix-c-hclux306eux7269ux7406ux5438ux53ce}
+  
+  ここではHClの液滴への物理吸収のみを考える．気相のHClの液滴水への吸収は境膜モデルで考えることができる．すなわち，HClのモル流量
+  \(N\) は総括移動係数 \(k_{\mathrm{g}}\) ，プルーム中のHCl分圧を
+  \(p_{\mathrm{g}}\) ，HClの飽和分圧を \(p_{\mathrm{e}}\) とすれば
+  
+  \begin{equation}{
+  N = k_{\mathrm{g}} \left( p_{\mathrm{g}} - p_{\mathrm{e}}\right)
+  }\end{equation}\{\#fig:molar\_flux\}
+  
+  である．前述の通りHClの水への溶解度は非常に高いため，液相側の物質移動抵抗は無視でき，気相側の境膜抵抗が総括抵抗として扱われる．境膜モデルで考えられる物質移動を仮に物理移動と呼ぶ．物理移動によって水に吸収されたHClは電離し，液相内HCl濃度は低下する．これにより液滴は多量のHClを吸収することができる．ただし，電離までCFDでのモデル化を行うと計算コストが増加してしまうため，本プロジェクトでは物理移動のみを対象とする．これは安全側の見積もりになる．
+  気相流の中に球状粒子が存在し，この粒子に対して気相が溶解することを考える．このような状況での気相の液滴への移動係数はSh数によって表される．Sh数については層流域（
+  \(1 < Re < 500\) ）に対してはFrösslingの式，層流＋乱流域（
+  \(1 < Re < 48000\) ）に対してはGeankoplisの式を用いる．(Barbarika and
+  Calvert
+  1978)（1978年発行）ではFrösslingの式を用いているが，これは1972年に報告されたGeankoplisの式の実績が少なかったからと思われる．本プロジェクトではGeankoplisの式を用いる．すなわち，
+  
+  \begin{equation}\protect\phantomsection\label{eq:Geankoplis_eq}{
+  Sh = 2 + 0.552 Re^{0.53}Sc^{1/3}
+  }\end{equation}
+  
+  である．ここでSh，Re，Scはそれぞれシアウッド数，レイノルズ数，シュミット数の無次元数であり，それぞれ以下で定義される．
+  
+  \begin{equation}\protect\phantomsection\label{eq:Sh}{
+  Sh = \frac{k_{\mathrm{g}} d_{\mathrm{w}}}{D_{\mathrm{g}}}
+  }\end{equation}
+  
+  \begin{equation}{
+  Re = \frac{d_{\mathrm{w}} u_{\mathrm{G}} \rho_{\mathrm{G}}}{\mu_{\mathrm{G}}}
+  }\end{equation}\{eq:Re\}
+  
+  \begin{equation}{
+  Sc = \frac{\mu_{\mathrm{G}}}{\rho_{\mathrm{G}} D_{\mathrm{g}}}
+  }\end{equation}
+  
+  である．ここで \(k_{\mathrm{g}}\) は気相側物質移動係数，
+  \(d_{\mathrm{w}}\) は液滴径， \(D_{\mathrm{g}}\)
+  は気相拡散係数である．液滴径はNakiyama-Tanasawaの式により
+  
+  \begin{equation}\protect\phantomsection\label{eq:nakiyama-tanasawa}{
+  d_{\mathrm{w}} \; \mathrm{[cm]} = \frac{1}{2u_{\mathrm{G}}} + 91.8 \left( \frac{Q_{\mathrm{L}}}{Q_{\mathrm{G}}} \right)^{1.5}
+  }\end{equation}
+  
+  である．ここで \(u\) は流速 \(\mathrm{[m/s]}\) ， \(Q\) は体積流量
+  \(\mathrm{[m^3/s]}\) である．また，添え字 \(L\) ， \(G\)
+  はそれぞれバルク液体，バルク気体を表す．これらのうち，問題になるのはHClのプルーム内での拡散係数
+  \(D_{\mathrm{g}}\)
+  である．このような混合気体の輸送特性はCanteraというオープンソフトウェアによって計算が可能である．
+  最後にHClの液滴中での飽和分圧を求める．このために必要なヘンリー定数はいまだに信頼性の高い値はなく，また参照可能な値としてT
+  = 273-303 Kのものしかない(Sander 2023) (\emph{Hydrogen Chloride},
+  n.d.)．この理由として，特に低濃度域においては物理吸収されたHClは液滴内で即座に電離するため，測定が非常に困難であるためである．そのため，物理吸収と電離を含めた総括ヘンリー定数の導入が推奨されている．
+  
+  \section{References}\label{references}
   
   \protect\phantomsection\label{refs}
   \begin{CSLReferences}{1}{1}
@@ -705,6 +935,10 @@
   \bibitem[\citeproctext]{ref-UnknownUnknown-aq}
   \emph{Hydrogen Chloride}. n.d. National Institute of Standards;
   Technology.
+  
+  \bibitem[\citeproctext]{ref-noauthor_1981-aw}
+  \emph{Hydrogen Chloride: Report 4 Occupational Hazard Assessment}. 1981.
+  Nos. PB83-105296. National Institute for Occupational Safety; Health.
   
   \bibitem[\citeproctext]{ref-Keegan2001-pu}
   Keegan, W Brian. 2001. \emph{Dynamic Environmental Criteria}. National
@@ -740,7 +974,7 @@
 [INFO] [makePDF] LaTeX output
   This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
    restricted system commands enabled.
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.tex
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.tex
   LaTeX2e <2025-11-01>
   L3 programming layer <2026-01-19>
    (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
@@ -1097,151 +1331,168 @@
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
   No file input.toc.
   
-  LaTeX Warning: Hyper reference `ux30d7ux30edux30b8ux30a7ux30afux30c8ux6982ux898
-  1' on page 1 undefined on input line 140.
-  
-  
-  LaTeX Warning: Hyper reference `ux53c2ux8003ux6587ux732e' on page 1 undefined o
-  n input line 145.
-  
-  
-  LaTeX Warning: Hyper reference `ux30d7ux30ebux30fcux30e0ux4e2dux6c5aux67d3ux726
-  9ux8ceaux3068ux305dux306eux9664ux53bb' on page 1 undefined on input line 148.
-  
-  
-  LaTeX Warning: Hyper reference `hclux306eux9664ux53bb' on page 1 undefined on i
-  nput line 153.
-  
-  
-  LaTeX Warning: Hyper reference `hclux9664ux53bbux306bux5fc5ux8981ux306aux6c34ux
-  91cfux306eux6982ux7b97' on page 1 undefined on input line 158.
-  
-  
-  LaTeX Warning: Hyper reference `al2o3ux306eux9664ux53bb' on page 1 undefined on
-   input line 161.
-  
-  
-  LaTeX Warning: Hyper reference `ux30b7ux30b9ux30c6ux30e0ux8a2dux8a08' on page 1
-   undefined on input line 164.
-  
-  
-  LaTeX Warning: Hyper reference `ux30c0ux30afux30c8ux65adux9762ux7a4d' on page 1
-   undefined on input line 169.
-  
-  
-  LaTeX Warning: Hyper reference `ux6ce8ux6c34ux306bux3088ux308bux30ceux30a4ux30b
-  aux306eux4f4eux6e1b' on page 1 undefined on input line 172.
-  
-  
-  LaTeX Warning: Hyper reference `ux6ce8ux6c34ux306eux8a2dux8a08' on page 1 undef
-  ined on input line 177.
-  
-  
-  LaTeX Warning: Hyper reference `cfd' on page 1 undefined on input line 180.
-  
-  
-  LaTeX Warning: Hyper reference `ux8ffdux52a0ux5bfeux7b56' on page 1 undefined o
-  n input line 182.
-  
-  
-  LaTeX Warning: Hyper reference `ux30e1ux30e2' on page 1 undefined on input line
-   184.
-  
-  
-  LaTeX Warning: Hyper reference `destinusux3078ux306eux8ceaux554f' on page 1 und
-  efined on input line 186.
-  
-  
-  LaTeX Warning: Hyper reference `appendix-a-so2ux306eux5438ux53ce' on page 1 und
-  efined on input line 188.
+  LaTeX Warning: Reference `fig:Rw_parameters' on page 1 undefined on input line 
+  176.
   
   [1{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
   
-  LaTeX Warning: Reference `fig:Rw_parameters' on page 2 undefined on input line 
-  228.
+  LaTeX Warning: Reference `fig:HCL_removal_barbarika' on page 2 undefined on inp
+  ut line 201.
   
-  [2<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Rw_pa
-  rameters.png>] [3]
+  
+  LaTeX Warning: Reference `tbl:HCl_training' on page 2 undefined on input line 2
+  23.
+  
+  
+  LaTeX Warning: Reference `fig:HCl_training' on page 2 undefined on input line 2
+  23.
+  
+  [2<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Rw_pa
+  rameters.png>]
+  
+  LaTeX Warning: Reference `fig:HCl_training' on page 3 undefined on input line 2
+  91.
+  
+  
+  Overfull \vbox (250.42026pt too high) has occurred while \output is active
+  [3<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCL_r
+  emoval_barbarika.png><c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a
+  /img_Destinus/HCl_training_dataset.png>]
+  
+  LaTeX Warning: Reference `tbl:regression_coefficients' on page 4 undefined on i
+  nput line 318.
+  
+  
+  LaTeX Warning: Reference `tbl:regression_statistics' on page 4 undefined on inp
+  ut line 318.
+  
+  
+  Class ltjsarticle Warning: deprecated old font command `\rm' used.
+  (ltjsarticle)              You should note, that since 1994 LaTeX2e provides a
+  (ltjsarticle)              new font selection scheme called NFSS2 with several
+  (ltjsarticle)              new, combinable font commands. This ltjsarticle
+  (ltjsarticle)              class has defined the old font commands like
+  (ltjsarticle)              `\rm' only for compatibility on input line 376.
+  
+  
+  LaTeX Warning: Reference `eq:y_HCl_fitting_function' on page 4 undefined on inp
+  ut line 384.
+  
+  
+  LaTeX Warning: Reference `fig:HCL_test_comparison' on page 4 undefined on input
+   line 386.
+  
+  
+  LaTeX Warning: Reference `tbl:HCl_fitted_coefficients' on page 4 undefined on i
+  nput line 400.
+  
+  
+  LaTeX Warning: Reference `tbl:HCl_regression_statistics' on page 4 undefined on
+   input line 400.
+  
+  [4]
+  
+  Package longtable Warning: Column widths have changed
+  (longtable)                in table 4 on input line 425.
+  
+  
+  Package longtable Warning: Column widths have changed
+  (longtable)                in table 5 on input line 451.
+  
+  [5<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCl_f
+  itting_comparison.png>]
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
   
-  LaTeX Warning: Reference `fig:alumina_diameter' on page 4 undefined on input li
-  ne 331.
+  LaTeX Warning: Reference `fig:alumina_diameter' on page 6 undefined on input li
+  ne 476.
+  
+  [6<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/alumi
+  na_diameter.png>]
+  
+  LaTeX Warning: Reference `fig:duct_size' on page 7 undefined on input line 502.
   
   
-  LaTeX Warning: Reference `fig:duct_size' on page 4 undefined on input line 357.
+  [7<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/duct_
+  size.png>]
+  
+  LaTeX Warning: Reference `fig:acoustic_reduction_level' on page 8 undefined on 
+  input line 581.
   
   
-  [4<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/alumi
-  na_diameter.png>] [5<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/
-  img_Destinus/duct_size.png>]
+  LaTeX Warning: Reference `fig:acoustic_reduction_level' on page 8 undefined on 
+  input line 581.
   
-  LaTeX Warning: Reference `fig:acoustic_reduction_level' on page 6 undefined on 
-  input line 436.
+  [8<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Reduc
+  tion_sound_SST.png>] [9]
   
-  
-  LaTeX Warning: Reference `fig:acoustic_reduction_level' on page 6 undefined on 
-  input line 436.
-  
-  [6<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Reduc
-  tion_sound_SST.png>] [7]
-  
-  LaTeX Warning: Reference `eq:SO2_ch_absorption' on page 8 undefined on input li
-  ne 522.
+  LaTeX Warning: Reference `eq:SO2_ch_absorption' on page 10 undefined on input l
+  ine 670.
   
   
-  LaTeX Warning: Reference `eq:SO2_ch_ionization1' on page 8 undefined on input l
-  ine 522.
+  LaTeX Warning: Reference `eq:SO2_ch_ionization1' on page 10 undefined on input 
+  line 670.
   
   
-  LaTeX Warning: Reference `eq:SO2_ch_ionization1' on page 8 undefined on input l
-  ine 542.
+  LaTeX Warning: Reference `eq:SO2_ch_ionization1' on page 10 undefined on input 
+  line 690.
   
   
-  LaTeX Warning: Reference `eq:SO2_ionization1' on page 8 undefined on input line
-   544.
-  
-  
-  Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
-  (amsmath)                It could be a misspelled positional argument.
-  (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 555.
-  
-  [8]
-  
-  LaTeX Warning: Reference `eq:absorbed_S' on page 9 undefined on input line 608.
-  
+  LaTeX Warning: Reference `eq:SO2_ionization1' on page 10 undefined on input lin
+  e 692.
   
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 612.
+  (amsmath)                front to hide it on input line 703.
   
+  [10]
   
-  LaTeX Warning: Reference `eq:absorbed_S2' on page 9 undefined on input line 628
+  LaTeX Warning: Reference `eq:absorbed_S' on page 11 undefined on input line 756
   .
   
   
-  LaTeX Warning: Reference `fig:calculated_absorbed_SO2' on page 9 undefined on i
-  nput line 629.
+  Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
+  (amsmath)                It could be a misspelled positional argument.
+  (amsmath)                If it belongs to the formula add a \relax in
+  (amsmath)                front to hide it on input line 760.
   
   
-  LaTeX Warning: Reference `fig:Relative_error' on page 9 undefined on input line
-   629.
+  LaTeX Warning: Reference `eq:absorbed_S2' on page 11 undefined on input line 77
+  6.
   
   
-  LaTeX Warning: Reference `fig:comparison_with_measurement' on page 9 undefined 
-  on input line 649.
+  LaTeX Warning: Reference `fig:calculated_absorbed_SO2' on page 11 undefined on 
+  input line 777.
   
-  [9<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPEN
-  DIX_Calculated_SO2_absorption.png>] [10<c:/Users/Masaya/AppData/Local/Temp/medi
-  a-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_Error_absorbed_SO2.png><c:/Users/Masay
-  a/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_SO2_absorptio
-  n_comparision_Saboni.png>] [11]
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux)
+  
+  LaTeX Warning: Reference `fig:Relative_error' on page 11 undefined on input lin
+  e 777.
+  
+  
+  LaTeX Warning: Reference `fig:comparison_with_measurement' on page 11 undefined
+   on input line 797.
+  
+  
+  LaTeX Warning: Reference `eq:SO2_ionization1' on page 11 undefined on input lin
+  e 810.
+  
+  
+  LaTeX Warning: Reference `eq:SO2_ionization1' on page 11 undefined on input lin
+  e 815.
+  
+  [11] [12<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus
+  /APPENDIX_Calculated_SO2_absorption.png><c:/Users/Masaya/AppData/Local/Temp/med
+  ia-0a3fbbe9156aef9a/img_Destinus/APPENDIX_Error_absorbed_SO2.png><c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_SO2_absorpti
+  on_comparision_Saboni.png>] [13]
+  
+  Package longtable Warning: Table widths have changed. Rerun LaTeX.
+  
+  [14] (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
   
   LaTeX Warning: There were undefined references.
   
@@ -1249,32 +1500,34 @@
   LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
   
   )
-   2457 words of node memory still in use:
+  (see the transcript file for additional information)
+   2606 words of node memory still in use:
      11 hlist, 2 vlist, 5 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_
-  kern, 3 glyph, 799 attribute, 64 glue_spec, 85 attribute_list, 1 write, 14 user
+  kern, 3 glyph, 865 attribute, 65 glue_spec, 91 attribute_list, 1 write, 14 user
   _defined nodes
-     avail lists: 1:22,2:51342,3:567,4:525,5:213,6:92,7:5700,8:78,9:2376,10:43,11
-  :143
-  <c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmsans10-regular.otf><c:/t
-  exlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-italic.otf>
-  <c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/public
-  /lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public
-  /tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/
-  public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/
-  public/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/publi
-  c/tex-gyre/texgyretermes-bold.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive/2025
+     avail lists: 1:31,2:63075,3:554,4:699,5:336,6:178,7:7030,8:78,9:2862,10:50,1
+  1:266
+  <c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-italic
+  .otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/p
+  ublic/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/p
+  ublic/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/open
+  type/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/open
+  type/public/tex-gyre/texgyretermes-bold.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm/lmsans10-regular.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
+  /2025/texmf-dist/fonts/opentype/public/lm/lmsans12-regular.otf><c:/texlive/2025
   /texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texl
   ive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
-  Output written on input.pdf (11 pages, 850344 bytes).
+  Output written on input.pdf (14 pages, 1133339 bytes).
   Transcript written on input.log.
 [INFO] [makePDF] Rerun needed
+  Package longtable Warning: Table widths have changed. Rerun LaTeX.
   LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
   TOC is present
 [INFO] [makePDF] LaTeX run number 2
 [INFO] [makePDF] LaTeX output
   This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
    restricted system commands enabled.
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.tex
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.tex
   LaTeX2e <2025-11-01>
   L3 programming layer <2026-01-19>
    (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
@@ -1614,7 +1867,7 @@
   (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
   (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux)
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
   (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
   [Loading MPS to PDF converter (version 2006.09.02).]
   ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
@@ -1629,57 +1882,79 @@
   *geometry* detected driver: luatex
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.toc) [1{c:/tex
-  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2] [3<c:/Users/Masaya
-  /AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Rw_parameters.png>]
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.toc) [1{c:/tex
+  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2]
+  ignored error Infinite glue shrinkage found in box being split [3<c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Rw_parameters.png><c:
+  /Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCL_remova
+  l_barbarika.png>] [4<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/
+  img_Destinus/HCl_training_dataset.png>]
+  
+  Class ltjsarticle Warning: deprecated old font command `\rm' used.
+  (ltjsarticle)              You should note, that since 1994 LaTeX2e provides a
+  (ltjsarticle)              new font selection scheme called NFSS2 with several
+  (ltjsarticle)              new, combinable font commands. This ltjsarticle
+  (ltjsarticle)              class has defined the old font commands like
+  (ltjsarticle)              `\rm' only for compatibility on input line 376.
+  
+  
+  LaTeX Warning: Reference `fig:HCL_test_comparison' on page 5 undefined on input
+   line 386.
+  
+  ignored error Infinite glue shrinkage found in box being split [5]
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
-  [4<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/alumi
-  na_diameter.png>] [5<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/
-  img_Destinus/duct_size.png>] [6<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19
-  c0ccbafd6f/img_Destinus/Reduction_sound_SST.png>] [7]
+  [6] [7<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/H
+  Cl_fitting_comparison.png><c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156
+  aef9a/img_Destinus/alumina_diameter.png>] [8<c:/Users/Masaya/AppData/Local/Temp
+  /media-0a3fbbe9156aef9a/img_Destinus/duct_size.png>] [9<c:/Users/Masaya/AppData
+  /Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Reduction_sound_SST.png>]
+  [10]
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 555.
+  (amsmath)                front to hide it on input line 703.
   
-  [8]
+  [11]
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 612.
+  (amsmath)                front to hide it on input line 760.
   
-  [9] [10<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/
-  APPENDIX_Calculated_SO2_absorption.png><c:/Users/Masaya/AppData/Local/Temp/medi
-  a-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_Error_absorbed_SO2.png>] [11<c:/Users/
-  Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_SO2_abso
-  rption_comparision_Saboni.png>]
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux)
+  [12<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPE
+  NDIX_Calculated_SO2_absorption.png>] [13<c:/Users/Masaya/AppData/Local/Temp/med
+  ia-0a3fbbe9156aef9a/img_Destinus/APPENDIX_Error_absorbed_SO2.png><c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_SO2_absorpti
+  on_comparision_Saboni.png>] [14] [15]
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
   
   LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
   
   )
-   2457 words of node memory still in use:
+   2630 words of node memory still in use:
      11 hlist, 2 vlist, 5 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_
-  kern, 3 glyph, 799 attribute, 64 glue_spec, 85 attribute_list, 1 write, 14 user
+  kern, 3 glyph, 876 attribute, 65 glue_spec, 92 attribute_list, 1 write, 14 user
   _defined nodes
-     avail lists: 1:52,2:64756,3:593,4:657,5:289,6:135,7:6757,8:78,9:2842,10:43,1
-  1:182
+     avail lists: 1:52,2:90581,3:674,4:599,5:318,6:181,7:9258,8:78,9:3679,10:50,1
+  1:256
   <c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-italic
-  .otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/p
-  ublic/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/p
-  ublic/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/open
-  type/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/open
-  type/public/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/
-  public/tex-gyre/texgyretermes-bold.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
+  .otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-b
+  old.otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentyp
+  e/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentyp
+  e/public/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm/lmsans12-regular.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
   /2025/texmf-dist/fonts/opentype/public/lm/lmsans10-regular.otf><c:/texlive/2025
   /texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texl
   ive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
-  Output written on input.pdf (11 pages, 854088 bytes).
+  Output written on input.pdf (15 pages, 1138382 bytes).
   Transcript written on input.log.
 [INFO] [makePDF] Rerun needed
   LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
@@ -1688,7 +1963,7 @@
 [INFO] [makePDF] LaTeX output
   This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
    restricted system commands enabled.
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.tex
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.tex
   LaTeX2e <2025-11-01>
   L3 programming layer <2026-01-19>
    (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
@@ -2028,7 +2303,7 @@
   (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
   (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux)
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
   (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
   [Loading MPS to PDF converter (version 2006.09.02).]
   ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
@@ -2043,53 +2318,76 @@
   *geometry* detected driver: luatex
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.toc) [1{c:/tex
-  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2] [3<c:/Users/Masaya
-  /AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Rw_parameters.png>]
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.toc) [1{c:/tex
+  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2]
+  ignored error Infinite glue shrinkage found in box being split [3<c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Rw_parameters.png><c:
+  /Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCL_remova
+  l_barbarika.png>] [4<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/
+  img_Destinus/HCl_training_dataset.png>]
+  
+  Class ltjsarticle Warning: deprecated old font command `\rm' used.
+  (ltjsarticle)              You should note, that since 1994 LaTeX2e provides a
+  (ltjsarticle)              new font selection scheme called NFSS2 with several
+  (ltjsarticle)              new, combinable font commands. This ltjsarticle
+  (ltjsarticle)              class has defined the old font commands like
+  (ltjsarticle)              `\rm' only for compatibility on input line 376.
+  
+  
+  LaTeX Warning: Reference `fig:HCL_test_comparison' on page 5 undefined on input
+   line 386.
+  
+  ignored error Infinite glue shrinkage found in box being split [5]
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
-  [4<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/alumi
-  na_diameter.png>] [5<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/
-  img_Destinus/duct_size.png>] [6<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19
-  c0ccbafd6f/img_Destinus/Reduction_sound_SST.png>] [7]
+  [6] [7<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/H
+  Cl_fitting_comparison.png><c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156
+  aef9a/img_Destinus/alumina_diameter.png>] [8<c:/Users/Masaya/AppData/Local/Temp
+  /media-0a3fbbe9156aef9a/img_Destinus/duct_size.png>] [9<c:/Users/Masaya/AppData
+  /Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Reduction_sound_SST.png>]
+  [10]
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 555.
+  (amsmath)                front to hide it on input line 703.
   
-  [8]
+  [11]
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 612.
+  (amsmath)                front to hide it on input line 760.
   
-  [9] [10<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/
-  APPENDIX_Calculated_SO2_absorption.png><c:/Users/Masaya/AppData/Local/Temp/medi
-  a-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_Error_absorbed_SO2.png>] [11<c:/Users/
-  Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_SO2_abso
-  rption_comparision_Saboni.png>]
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux))
-   2457 words of node memory still in use:
+  [12<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPE
+  NDIX_Calculated_SO2_absorption.png>] [13<c:/Users/Masaya/AppData/Local/Temp/med
+  ia-0a3fbbe9156aef9a/img_Destinus/APPENDIX_Error_absorbed_SO2.png><c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_SO2_absorpti
+  on_comparision_Saboni.png>] [14] [15]
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
+  )
+   2630 words of node memory still in use:
      11 hlist, 2 vlist, 5 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_
-  kern, 3 glyph, 799 attribute, 64 glue_spec, 85 attribute_list, 1 write, 14 user
+  kern, 3 glyph, 876 attribute, 65 glue_spec, 92 attribute_list, 1 write, 14 user
   _defined nodes
-     avail lists: 1:52,2:64756,3:595,4:648,5:289,6:135,7:6757,8:78,9:2842,10:43,1
-  1:182
+     avail lists: 1:52,2:90581,3:674,4:599,5:318,6:181,7:9258,8:78,9:3679,10:50,1
+  1:256
   <c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-italic
-  .otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/p
-  ublic/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/p
-  ublic/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/open
-  type/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/open
-  type/public/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/
-  public/tex-gyre/texgyretermes-bold.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
+  .otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-b
+  old.otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentyp
+  e/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentyp
+  e/public/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm/lmsans12-regular.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
   /2025/texmf-dist/fonts/opentype/public/lm/lmsans10-regular.otf><c:/texlive/2025
   /texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texl
   ive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
-  Output written on input.pdf (11 pages, 854098 bytes).
+  Output written on input.pdf (15 pages, 1138381 bytes).
   Transcript written on input.log.
 [INFO] [makePDF] Rerun needed
   TOC is present
@@ -2097,7 +2395,7 @@
 [INFO] [makePDF] LaTeX output
   This is LuaHBTeX, Version 1.22.0 (TeX Live 2025) 
    restricted system commands enabled.
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.tex
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.tex
   LaTeX2e <2025-11-01>
   L3 programming layer <2026-01-19>
    (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/ltjsarticle.cls
@@ -2437,7 +2735,7 @@
   (c:/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
   (c:/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty)
   (c:/texlive/2025/texmf-dist/tex/luatex/luatexja/patches/lltjp-array.sty)
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux)
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
   (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
   [Loading MPS to PDF converter (version 2006.09.02).]
   ) (c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
@@ -2452,53 +2750,79 @@
   *geometry* detected driver: luatex
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg)
   (c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.toc) [1{c:/tex
-  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2] [3<c:/Users/Masaya
-  /AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/Rw_parameters.png>]
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.toc) [1{c:/tex
+  live/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2]
+  ignored error Infinite glue shrinkage found in box being split [3<c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Rw_parameters.png><c:
+  /Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/HCL_remova
+  l_barbarika.png>] [4<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/
+  img_Destinus/HCl_training_dataset.png>]
+  
+  Class ltjsarticle Warning: deprecated old font command `\rm' used.
+  (ltjsarticle)              You should note, that since 1994 LaTeX2e provides a
+  (ltjsarticle)              new font selection scheme called NFSS2 with several
+  (ltjsarticle)              new, combinable font commands. This ltjsarticle
+  (ltjsarticle)              class has defined the old font commands like
+  (ltjsarticle)              `\rm' only for compatibility on input line 376.
+  
+  
+  LaTeX Warning: Reference `fig:HCL_test_comparison' on page 5 undefined on input
+   line 386.
+  
+  ignored error Infinite glue shrinkage found in box being split [5]
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
   Missing character: There is no 𝜇 (U+1D707) in font "name:TeX Gyre Termes:mod
   e=base;script=latn;language=dflt;"!
-  [4<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/alumi
-  na_diameter.png>] [5<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/
-  img_Destinus/duct_size.png>] [6<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19
-  c0ccbafd6f/img_Destinus/Reduction_sound_SST.png>] [7]
+  [6] [7<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/H
+  Cl_fitting_comparison.png><c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156
+  aef9a/img_Destinus/alumina_diameter.png>] [8<c:/Users/Masaya/AppData/Local/Temp
+  /media-0a3fbbe9156aef9a/img_Destinus/duct_size.png>] [9<c:/Users/Masaya/AppData
+  /Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/Reduction_sound_SST.png>]
+  [10]
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 555.
+  (amsmath)                front to hide it on input line 703.
   
-  [8]
+  [11]
   
   Package amsmath Warning: Bracket group [\mathrm {S}] at formula start!
   (amsmath)                It could be a misspelled positional argument.
   (amsmath)                If it belongs to the formula add a \relax in
-  (amsmath)                front to hide it on input line 612.
+  (amsmath)                front to hide it on input line 760.
   
-  [9] [10<c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/
-  APPENDIX_Calculated_SO2_absorption.png><c:/Users/Masaya/AppData/Local/Temp/medi
-  a-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_Error_absorbed_SO2.png>] [11<c:/Users/
-  Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/img_Destinus/APPENDIX_SO2_abso
-  rption_comparision_Saboni.png>]
-  (c:/Users/Masaya/AppData/Local/Temp/media-b3ff19c0ccbafd6f/input.aux))
-   2457 words of node memory still in use:
+  [12<c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPE
+  NDIX_Calculated_SO2_absorption.png>] [13<c:/Users/Masaya/AppData/Local/Temp/med
+  ia-0a3fbbe9156aef9a/img_Destinus/APPENDIX_Error_absorbed_SO2.png><c:/Users/Masa
+  ya/AppData/Local/Temp/media-0a3fbbe9156aef9a/img_Destinus/APPENDIX_SO2_absorpti
+  on_comparision_Saboni.png>] [14] [15]
+  (c:/Users/Masaya/AppData/Local/Temp/media-0a3fbbe9156aef9a/input.aux)
+  
+  LaTeX Warning: There were undefined references.
+  
+  )
+   2630 words of node memory still in use:
      11 hlist, 2 vlist, 5 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_
-  kern, 3 glyph, 799 attribute, 64 glue_spec, 85 attribute_list, 1 write, 14 user
+  kern, 3 glyph, 876 attribute, 65 glue_spec, 92 attribute_list, 1 write, 14 user
   _defined nodes
-     avail lists: 1:52,2:64756,3:595,4:648,5:289,6:135,7:6757,8:78,9:2842,10:43,1
-  1:182
+     avail lists: 1:52,2:90581,3:674,4:599,5:318,6:181,7:9258,8:78,9:3679,10:50,1
+  1:256
   <c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-italic
-  .otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentype/p
-  ublic/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentype/p
-  ublic/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/open
-  type/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/open
-  type/public/lm/lmsans12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/
-  public/tex-gyre/texgyretermes-bold.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
+  .otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-b
+  old.otf><c:/Windows/Fonts/meiryob.ttc><c:/texlive/2025/texmf-dist/fonts/opentyp
+  e/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/opentyp
+  e/public/tex-gyre/texgyretermes-regular.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm-math/latinmodern-math.otf><c:/texlive/2025/texmf-dist/fonts/o
+  pentype/public/lm/lmsans12-regular.otf><c:/Windows/Fonts/meiryo.ttc><c:/texlive
   /2025/texmf-dist/fonts/opentype/public/lm/lmsans10-regular.otf><c:/texlive/2025
   /texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texl
   ive/2025/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf>
-  Output written on input.pdf (11 pages, 854098 bytes).
+  Output written on input.pdf (15 pages, 1138381 bytes).
   Transcript written on input.log.
+[WARNING] [makePDF] LaTeX Warning: Reference `fig:HCL_test_comparison' on page 5
+  undefined on input line 386.
+[WARNING] [makePDF] LaTeX Warning: There were undefined references.
 [WARNING] Missing character: There is no 𝜇 (U+1D707) (U+1D707) in font "name:TeX Gyre Termes:mode
 [WARNING] Missing character: There is no 𝜇 (U+1D707) (U+1D707) in font "name:TeX Gyre Termes:mode

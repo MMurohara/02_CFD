@@ -30,6 +30,7 @@ pandoc "%IN%" -o "%OUT%" ^
   --pdf-engine=lualatex ^
   --include-in-header="%HEADER%" ^
   --filter pandoc-crossref ^
+  --lua-filter=remove_no_pdf.lua ^
   --toc ^
   --toc-depth=3 ^
   -N ^
