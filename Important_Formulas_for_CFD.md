@@ -151,3 +151,63 @@ $${#eq:uplus}
 
 
 ![Law of wall](img/Law_of_wall.png){#fig:Law_of_wall}
+
+# 重要な設定
+## Speices transferモデル
+質量の移動はFrom phase, To phaseを設定する．Multiphaseモデルにより，液相ー気相間の質量流量を設定する際は　To phaseに気相，From phaseに液相を設定する．
+
+# Report DefinitionにおけるExpression
+
+## 質量流量の計算
+### MassFlowAveとMassFlowAveAbsについて
+どちらもある物理量 $\phi$ の質量加重平均を返すが，質量流量の計算に符号を含めるか否かが異なる．Fluentの符号規則に従いある面に流入する質量流量を $\dot{m}_{\mathrm{f}} \geq 0$ ，流出する質量流量を $\dot{m}_{\mathrm{r}} \leq 0$ とする．ここでそれぞれは符号込みである．このとき，MassFlowAveとMassFlowAveAbsの返り値はそれぞれ
+
+$$
+\langle \phi\rangle_{\dot{m}} =
+\frac{\sum \left( \phi_{\mathrm{f}}\dot{m}_{\mathrm{f}} + \phi_{\mathrm{r}}\dot{m}_{\mathrm{r}} \right) }
+{\dot{m}_{\mathrm{f}} +\dot{m}_{\mathrm{r}}}
+$${#eq:def_MassFlowAve}
+
+$$
+\langle | \phi |\rangle_{\dot{m}} =
+\frac{\sum \left( \phi_{\mathrm{f}} |\dot{m}_{\mathrm{f}}| + \phi_{\mathrm{r}} |\dot{m}_{\mathrm{r}}| \right) }
+{|\dot{m}_{\mathrm{f}}| + |\dot{m}_{\mathrm{r}}|}
+$${#eq:def_MassFlowAveAbs}
+
+となる．
+
+### Sumの使い方
+加重平均ではなく総和を取りたい場合，Sum関数を用いる．文法は以下の通りである．
+
+$$
+\mathtt{Sum}
+\left(\phi,\ \mathtt{['Surface']},\
+\mathtt{Weight} = \phi_\mathrm{w}\right)
+\equiv
+\sum_{\mathtt{Surface}} \phi \phi_{\mathrm{w}}
+$${#eq:def_sum}
+
+ここで，例えば質量流量の総和を取りたい場合，加重平均と同様にAbsで分岐させることができて，WeightにMassFlowRateを指定すれば符号付質量流量，MassFlowRateAbsを指定すれば絶対値質量流量で重みづけされる．これによって順流・逆流それぞれの物理量の流入を計算できる．例えばある面を横切る正味の質量流量を $\dot{m}_\mathrm{net}$，絶対値で総和を取った質量流量を $\dot{m}_\mathrm{abs}$ とすれば，
+
+$$
+\dot{m}_\mathrm{net} = \dot{m}_\mathrm{f} + \dot{m}_\mathrm{r}
+$$
+
+$$
+\dot{m}_\mathrm{abs} = |\dot{m}_\mathrm{f}| + |\dot{m}_\mathrm{r}|
+$$
+
+である．そのため，ある面での物理量の流入・流出を分離したい場合は
+
+$$
+\dot{m}_\mathrm{f} = \frac{\dot{m}_\mathrm{net} + \dot{m}_\mathrm{abs}} {2}
+$$
+
+
+$$
+\dot{m}_\mathrm{r} = - \frac{\dot{m}_\mathrm{net} - \dot{m}_\mathrm{abs}} {2}
+$$
+
+として求められる．
+
+例えば質量流量を分離したい場合は，Sum関数で $\phi = 1$，$\phi_\mathrm{w} = \mathtt{['MassFlowRate'] OR ['AbsMassFlowRate']}$とすればよい．
